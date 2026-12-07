@@ -174,8 +174,6 @@
      "note": "Graduate advising room 110. Yvonne Wu's staff listing gives HDSI 212 for the Data Science and Engineering MAS. Live school profile identifies the new host, while some catalog/engineering pages still list the former engineering relationship.",
      "blast": [
       "dscgradinfo@ucsd.edu",
-      "mas-dse@ucsd.edu",
-      "yvwu@ucsd.edu",
       "hsdsc@ucsd.edu"
      ]
     }
@@ -214,8 +212,6 @@
      "note": "Materials Science and Engineering explicitly uses shared MAE/MATS Student Affairs. Convergent Systems Engineering is housed in MAE in partnership with Rady and Engineering Executive Education. MAE general contact is the Student Affairs director. Suite number unverified.",
      "blast": [
       "mae-gradadvising@ucsd.edu",
-      "mats-advising@ucsd.edu",
-      "coseadvising@ucsd.edu",
       "aalpaslan@ucsd.edu"
      ]
     }
@@ -359,7 +355,6 @@
      "note": "MCC 124C is the verified undergraduate advising office and a fallback for routing cards. Graduate coordinator room and main reception room are unverified. Department email is the published feedback contact. Science Studies uses the home department. Current office hours unpublished.",
      "blast": [
       "commgradadvising@ucsd.edu",
-      "acelada@ucsd.edu",
       "communication@ucsd.edu"
      ]
     }
@@ -470,8 +465,6 @@
      "note": "Biochemistry and Molecular Biophysics is a separate department with its own advising inbox. Chemistry's current Student Affairs directory assigns both PhD programs to the same manager in 4010D. A separate public drop-off could not be confirmed.",
      "blast": [
       "acresap@ucsd.edu",
-      "jrances@ucsd.edu",
-      "bmb-gradadvising@ucsd.edu",
       "jrware@ucsd.edu"
      ]
     }
@@ -580,8 +573,6 @@
      "note": "The Pharmacy school academically manages the Drug Development and Product Management MS. Extended Studies administers advising. A current separate physical program office and Student Affairs room number could not be confirmed. The joint PhD uses the Biomedical Sciences office.",
      "blast": [
       "sspps-studentaffairs@health.ucsd.edu",
-      "pharmd@health.ucsd.edu",
-      "ddpm@ucsd.edu",
       "pharmacy@ucsd.edu"
      ]
     }
@@ -883,7 +874,6 @@
      "note": "Second floor, graduate coordinator. Writing MFA and Literature PhD use the same office. Hybrid staffing; general mailbox is published as the departmental feedback contact. Current office hours unpublished.",
      "blast": [
       "litgrad@ucsd.edu",
-      "mfawriting@ucsd.edu",
       "litinfo@ucsd.edu"
      ]
     },
@@ -952,8 +942,6 @@
      "note": "Room 0503 is listed for undergraduate advising and can route cards. A separate graduate reception room was unverified. Mathematics and Science Education PhD advising is hosted by Mathematics in Applied Physics and Mathematics, with the Mathematics graduate office at 7402 as the verified referral point (Jackie Beaudoin, msed-advising-g@ucsd.edu). A standalone MSED drop-off desk was unverified. Current office hours unpublished. Approximate point from the UC San Diego program location map for this wing.",
      "blast": [
       "arieder@ucsd.edu",
-      "gvanluit@ucsd.edu",
-      "mawolf@ucsd.edu",
       "edsinfo@ucsd.edu"
      ]
     },
@@ -977,7 +965,6 @@
      "note": "Department spans floors 2–4. University directory places the department on the third floor and lists 0322 as the advising contact. A separate graduate reception room was unverified. Coordinator direct address is m3read@ucsd.edu. Approximate point from the UC San Diego program location map for this wing.",
      "blast": [
       "dusp-murp@ucsd.edu",
-      "dusp-phd@ucsd.edu",
       "usp@ucsd.edu"
      ]
     }
@@ -1073,7 +1060,6 @@
      "note": "Department front desk. The Computational Science, Mathematics, and Engineering program publishes this same room for its administrative contact. Mathematics and Science Education is a joint doctoral group with SDSU and multiple UCSD units. Mathematics includes it in graduate orientation, and Mathematics staff directory lists Beaudoin at Humanities and Social Sciences 6086B. No separate program front desk confirmed.",
      "blast": [
       "math-gradadvising-g@ucsd.edu",
-      "jbeaudoin@ucsd.edu",
       "frdesk@math.ucsd.edu"
      ]
     }
@@ -1204,7 +1190,6 @@
      "note": "Third-floor Student Affairs Suite 340. Business Office is Suite 341. General email in CSV is the Student Affairs inbox.",
      "blast": [
       "se-sa-grad@ucsd.edu",
-      "lverfaillie@ucsd.edu",
       "se-sa@ucsd.edu"
      ]
     }
@@ -1244,9 +1229,6 @@
      "note": "Verified public location is specifically the UCSD joint doctoral coordinator's office on floor 2. A separate public MPH, Biostatistics, or Public Health PhD office could not be confirmed. General contact is the dean's executive assistant. Room number unverified.",
      "blast": [
       "mphinfo@health.ucsd.edu",
-      "hsris@health.ucsd.edu",
-      "publichealthjdp@health.ucsd.edu",
-      "biostatistics@health.ucsd.edu",
       "vsegall@health.ucsd.edu"
      ]
     }
