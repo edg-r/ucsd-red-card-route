@@ -9,11 +9,11 @@
    "GO GPS meeting, Robinson 1301, 1 to 2 p.m."
   ],
   "am_end": "11:56 a.m.",
-  "ride_min": 123,
+  "ride_min": 120,
   "ride_km": 10.4,
-  "inside_min": 228,
-  "n_stops": 28,
-  "n_offices": 37,
+  "inside_min": 222,
+  "n_stops": 27,
+  "n_offices": 36,
   "reserve": {
    "300": 30,
    "350": 35,
@@ -213,7 +213,7 @@
    ]
   ],
   "routing": "Travel times and lines follow real campus paths from OpenStreetMap bike routing (bike lanes and roads; footpaths at walking pace).",
-  "tue_finish": "1:27 p.m.",
+  "tue_finish": "1:19 p.m.",
   "replanned": true
  },
  "start": {
@@ -2109,96 +2109,13 @@
   },
   {
    "type": "stop",
-   "name": "Media Center & Communication",
-   "building": "MCC",
-   "lat": 32.88149,
-   "lon": -117.24026,
-   "arrive": "Tue 9:15 a.m.",
-   "ride_min": 3.4,
-   "ride_m": 165,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Communication",
-     "room": "124C",
-     "grad": 41,
-     "ugrad": 638,
-     "weight": 1.26,
-     "cards": {
-      "300": 5,
-      "350": 5,
-      "400": 6
-     },
-     "emails": [
-      "commgradadvising@ucsd.edu",
-      "acelada@ucsd.edu",
-      "communication@ucsd.edu"
-     ],
-     "hours": "",
-     "note": "MCC 124C is the verified undergraduate advising office and a fallback for routing cards. Graduate coordinator room and main reception room are unverified. Department email is the published feedback contact. Science Studies uses the home department. Current office hours unpublished.",
-     "blast": [
-      "commgradadvising@ucsd.edu",
-      "communication@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88149,-117.24026&travelmode=bicycling",
-   "path": [
-    [
-     32.880223,
-     -117.23956
-    ],
-    [
-     32.880212,
-     -117.239637
-    ],
-    [
-     32.880211,
-     -117.239688
-    ],
-    [
-     32.880223,
-     -117.239746
-    ],
-    [
-     32.880225,
-     -117.23995
-    ],
-    [
-     32.880292,
-     -117.239946
-    ],
-    [
-     32.880766,
-     -117.239953
-    ],
-    [
-     32.880898,
-     -117.239997
-    ],
-    [
-     32.881224,
-     -117.239985
-    ],
-    [
-     32.881206,
-     -117.240163
-    ],
-    [
-     32.881206,
-     -117.240163
-    ]
-   ]
-  },
-  {
-   "type": "stop",
    "name": "Ridge Walk Academic Complex",
    "building": "Arts & Humanities Bldg + Social Sciences Public Engagement Bldg",
    "lat": 32.8804,
    "lon": -117.2413,
-   "arrive": "Tue 9:24 a.m.",
-   "ride_min": 3.4,
-   "ride_m": 166,
+   "arrive": "Tue 9:15 a.m.",
+   "ride_min": 4.2,
+   "ride_m": 278,
    "inside_min": 10,
    "offices": [
     {
@@ -2228,51 +2145,135 @@
    "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8804,-117.2413&travelmode=bicycling",
    "path": [
     [
-     32.881206,
-     -117.240163
+     32.880223,
+     -117.23956
     ],
     [
-     32.881156,
-     -117.240321
+     32.880212,
+     -117.239637
     ],
     [
-     32.881161,
-     -117.240442
+     32.880211,
+     -117.239688
     ],
     [
-     32.881069,
-     -117.240701
+     32.880223,
+     -117.239746
     ],
     [
-     32.881015,
-     -117.240701
+     32.880225,
+     -117.23995
     ],
     [
-     32.88098,
-     -117.240817
+     32.880169,
+     -117.23995
     ],
     [
-     32.880913,
-     -117.241042
+     32.880093,
+     -117.23994
     ],
     [
-     32.880838,
-     -117.24121
+     32.880015,
+     -117.239907
     ],
     [
-     32.880777,
-     -117.241326
+     32.879967,
+     -117.239903
     ],
     [
-     32.880568,
-     -117.241324
+     32.879894,
+     -117.239903
     ],
     [
-     32.880531,
-     -117.241323
+     32.879852,
+     -117.239883
     ],
     [
-     32.880431,
+     32.879805,
+     -117.239939
+    ],
+    [
+     32.879788,
+     -117.23995
+    ],
+    [
+     32.879771,
+     -117.239953
+    ],
+    [
+     32.879726,
+     -117.239951
+    ],
+    [
+     32.879722,
+     -117.240155
+    ],
+    [
+     32.879721,
+     -117.240263
+    ],
+    [
+     32.879718,
+     -117.240524
+    ],
+    [
+     32.879723,
+     -117.240581
+    ],
+    [
+     32.879725,
+     -117.240619
+    ],
+    [
+     32.879736,
+     -117.240715
+    ],
+    [
+     32.879762,
+     -117.240826
+    ],
+    [
+     32.879763,
+     -117.240932
+    ],
+    [
+     32.879803,
+     -117.240943
+    ],
+    [
+     32.879818,
+     -117.240945
+    ],
+    [
+     32.879861,
+     -117.24096
+    ],
+    [
+     32.879897,
+     -117.240974
+    ],
+    [
+     32.88006,
+     -117.241041
+    ],
+    [
+     32.880065,
+     -117.241054
+    ],
+    [
+     32.880089,
+     -117.24112
+    ],
+    [
+     32.880111,
+     -117.241179
+    ],
+    [
+     32.880154,
+     -117.241293
+    ],
+    [
+     32.880169,
      -117.241334
     ],
     [
@@ -2288,7 +2289,7 @@
    "building": "Mandler Hall",
    "lat": 32.8793,
    "lon": -117.24214,
-   "arrive": "Tue 9:38 a.m.",
+   "arrive": "Tue 9:30 a.m.",
    "ride_min": 4.1,
    "ride_m": 243,
    "inside_min": 6,
@@ -2450,7 +2451,7 @@
    "building": "Robinson Building Complex",
    "lat": 32.88461,
    "lon": -117.24111,
-   "arrive": "Tue 9:50 a.m.",
+   "arrive": "Tue 9:42 a.m.",
    "ride_min": 6.3,
    "ride_m": 776,
    "inside_min": 6,
@@ -2683,7 +2684,7 @@
    "building": "Social Sciences Building",
    "lat": 32.88404,
    "lon": -117.24047,
-   "arrive": "Tue 9:59 a.m.",
+   "arrive": "Tue 9:50 a.m.",
    "ride_min": 2.2,
    "ride_m": 126,
    "inside_min": 20,
@@ -2850,7 +2851,7 @@
    "building": "Powell-Focht Hall",
    "lat": 32.88162,
    "lon": -117.23436,
-   "arrive": "Tue 10:24 a.m.",
+   "arrive": "Tue 10:15 a.m.",
    "ride_min": 5.1,
    "ride_m": 695,
    "inside_min": 6,
@@ -3044,7 +3045,7 @@
    "building": "Jacobs Hall (EBU I)",
    "lat": 32.88166,
    "lon": -117.23528,
-   "arrive": "Tue 10:34 a.m.",
+   "arrive": "Tue 10:25 a.m.",
    "ride_min": 4.2,
    "ride_m": 155,
    "inside_min": 6,
@@ -3157,7 +3158,7 @@
    "building": "CSE Building",
    "lat": 32.88187,
    "lon": -117.23348,
-   "arrive": "Tue 10:46 a.m.",
+   "arrive": "Tue 10:37 a.m.",
    "ride_min": 5.6,
    "ride_m": 250,
    "inside_min": 6,
@@ -3312,7 +3313,7 @@
    "building": "EBU II",
    "lat": 32.88116,
    "lon": -117.23302,
-   "arrive": "Tue 10:54 a.m.",
+   "arrive": "Tue 10:45 a.m.",
    "ride_min": 2.1,
    "ride_m": 92,
    "inside_min": 6,
@@ -3401,7 +3402,7 @@
    "building": "HDSI",
    "lat": 32.88056,
    "lon": -117.23381,
-   "arrive": "Tue 11:03 a.m.",
+   "arrive": "Tue 10:54 a.m.",
    "ride_min": 3.3,
    "ride_m": 152,
    "inside_min": 6,
@@ -3509,7 +3510,7 @@
    "building": "SME",
    "lat": 32.87982,
    "lon": -117.23303,
-   "arrive": "Tue 11:13 a.m.",
+   "arrive": "Tue 11:05 a.m.",
    "ride_min": 4.2,
    "ride_m": 396,
    "inside_min": 12,
@@ -3722,7 +3723,7 @@
    "building": "Science & Engineering Research Facility",
    "lat": 32.87961,
    "lon": -117.23503,
-   "arrive": "Tue 11:28 a.m.",
+   "arrive": "Tue 11:19 a.m.",
    "ride_min": 2.6,
    "ride_m": 191,
    "inside_min": 8,
@@ -3796,7 +3797,7 @@
    "building": "Pepper Canyon Hall",
    "lat": 32.87835,
    "lon": -117.23374,
-   "arrive": "Tue 11:39 a.m.",
+   "arrive": "Tue 11:31 a.m.",
    "ride_min": 3.6,
    "ride_m": 224,
    "inside_min": 6,
@@ -3905,7 +3906,7 @@
    "building": "Prebys Music Center",
    "lat": 32.87804,
    "lon": -117.23467,
-   "arrive": "Tue 11:49 a.m.",
+   "arrive": "Tue 11:40 a.m.",
    "ride_min": 3.7,
    "ride_m": 176,
    "inside_min": 6,
@@ -4015,7 +4016,7 @@
    "building": "MTF",
    "lat": 32.87594,
    "lon": -117.23543,
-   "arrive": "Tue 12:01 p.m.",
+   "arrive": "Tue 11:52 a.m.",
    "ride_min": 6.0,
    "ride_m": 404,
    "inside_min": 6,
@@ -4195,7 +4196,7 @@
    "building": "BSB",
    "lat": 32.87565,
    "lon": -117.23616,
-   "arrive": "Tue 12:08 p.m.",
+   "arrive": "Tue 11:59 a.m.",
    "ride_min": 1.0,
    "ride_m": 48,
    "inside_min": 8,
@@ -4247,7 +4248,7 @@
    "building": "MET",
    "lat": 32.87532,
    "lon": -117.23474,
-   "arrive": "Tue 12:20 p.m.",
+   "arrive": "Tue 12:11 p.m.",
    "ride_min": 3.9,
    "ride_m": 225,
    "inside_min": 8,
@@ -4323,7 +4324,7 @@
    "building": "Skaggs Pharmaceutical Sciences Bldg",
    "lat": 32.87422,
    "lon": -117.23571,
-   "arrive": "Tue 12:31 p.m.",
+   "arrive": "Tue 12:23 p.m.",
    "ride_min": 3.4,
    "ride_m": 236,
    "inside_min": 6,
@@ -4411,7 +4412,7 @@
    "building": "CNCB",
    "lat": 32.87553,
    "lon": -117.23837,
-   "arrive": "Tue 12:42 p.m.",
+   "arrive": "Tue 12:33 p.m.",
    "ride_min": 4.4,
    "ride_m": 359,
    "inside_min": 6,
@@ -4571,7 +4572,7 @@
    "building": "York Hall",
    "lat": 32.87451,
    "lon": -117.24,
-   "arrive": "Tue 12:53 p.m.",
+   "arrive": "Tue 12:45 p.m.",
    "ride_min": 5.5,
    "ride_m": 605,
    "inside_min": 8,
@@ -4799,7 +4800,7 @@
    "building": "Galbraith Hall (Revelle)",
    "lat": 32.87383,
    "lon": -117.24093,
-   "arrive": "Tue 1:04 p.m.",
+   "arrive": "Tue 12:55 p.m.",
    "ride_min": 2.7,
    "ride_m": 200,
    "inside_min": 6,
@@ -4895,7 +4896,7 @@
    "building": "Mandeville Center",
    "lat": 32.87779,
    "lon": -117.23998,
-   "arrive": "Tue 1:17 p.m.",
+   "arrive": "Tue 1:08 p.m.",
    "ride_min": 6.8,
    "ride_m": 1088,
    "inside_min": 6,
