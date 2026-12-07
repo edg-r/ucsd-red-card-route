@@ -164,7 +164,7 @@ function renderBag() {
   p.firstElementChild.style.width = (n / stops.length * 100) + "%";
   const planned = stops.reduce((a, s) => a + cardsAt(s), 0);
   const later = extra.reduce((a, o) => a + o.cards[size], 0);
-  $("#reserve").textContent = `${planned} cards for ${data.summary.n_offices} offices on the route, ${later} for ${extra.length} offices that did not fit, ${data.summary.reserve[size]} in reserve.`;
+  $("#reserve").textContent = `${planned} cards for ${data.summary.n_offices} offices on the route, ${extra.length ? `${later} for ${extra.length} offices that did not fit, ` : ""}${data.summary.reserve[size]} in reserve.`;
 }
 
 /* ---------- Stats ---------- */
@@ -233,7 +233,7 @@ function renderContacts() {
   $("#view-contacts").innerHTML = `
     <h2 class="page">Office contacts</h2>
     <button type="button" class="btn go" id="copy" style="width:100%">Copy all blast emails</button>
-    <p class="reserve" id="copy-status" role="status">${list.length} addresses, separated by commas. Offices that did not fit the route are not included.</p>
+    <p class="reserve" id="copy-status" role="status">${list.length} addresses, separated by commas.</p>
     <textarea class="copy-box" id="copy-box" readonly hidden aria-label="Blast email addresses">${esc(list.join(", "))}</textarea>
     ${stops.map(s => s.offices.map(o => `<div class="contact"><h3>${s.n}. ${esc(unitName(o))}</h3>
       ${o.emails.map(e => `<a href="mailto:${esc(e)}">${esc(e)}</a>`).join("")}</div>`).join("")).join("")}
