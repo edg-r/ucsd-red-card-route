@@ -274,8 +274,15 @@ function showMap() {
     L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {maxZoom: 19, crossOrigin: true,
       attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'}).addTo(map);
     const line = [data.start, ...data.stops].map(p => [p.lat, p.lon]);
-    L.polyline(line, {color: "#000", weight: 4, opacity: .8}).addTo(map);
-    L.polyline([line[line.length - 1], line[0]], {color: "#000", weight: 3, dashArray: "6 8", opacity: .7}).addTo(map);
+    const segs = data.stops.filter(s => s.path).map(s => ({pts: s.path, pm: !!s.afternoon}));
+    if (segs.length) {
+      L.polyline(segs.filter(g => !g.pm).map(g => g.pts), {color: "#111", weight: 5, opacity: .85}).addTo(map);
+      L.polyline(segs.filter(g => g.pm).map(g => g.pts), {color: "#c8102e", weight: 5, opacity: .85}).addTo(map);
+      if (data.summary.return_path) L.polyline(data.summary.return_path, {color: "#111", weight: 3, dashArray: "6 8", opacity: .7}).addTo(map);
+    } else {
+      L.polyline(line, {color: "#000", weight: 4, opacity: .8}).addTo(map);
+      L.polyline([line[line.length - 1], line[0]], {color: "#000", weight: 3, dashArray: "6 8", opacity: .7}).addTo(map);
+    }
     markers = L.layerGroup().addTo(map);
     bounds = L.latLngBounds(line).pad(.04);
     map.fitBounds(bounds);
