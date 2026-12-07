@@ -249,7 +249,7 @@ function renderContacts() {
 }
 
 /* ---------- Map ---------- */
-let map, markers, meMarker, meRing, watching = null, bounds;
+let map, markers, meMarker, meRing, watching = null, bounds, follow = true, keyText = "";
 const pin = (cls, label, d = 30) => L.divIcon({className: "", html: `<div class="pin ${cls}" style="width:${d}px;height:${d}px">${label}</div>`, iconSize: [d, d], iconAnchor: [d / 2, d / 2]});
 
 function drawMarkers() {
@@ -281,16 +281,24 @@ function showMap() {
     markers = L.layerGroup().addTo(map);
     bounds = L.latLngBounds(line).pad(.04);
     map.fitBounds(bounds);
+    keyText = $("#map-key").textContent;
+    map.on("dragstart", () => { if (watching !== null) { follow = false; $("#locate").textContent = "Follow me"; } });
     map.on("locationerror", () => $("#map-key").textContent = "Location is unavailable. Allow location access for this site in your phone settings.");
   }
   map.invalidateSize();
   drawMarkers();
+  if (watching === null && navigator.geolocation) locate();
+}
+function distM(a, b) {
+  const r = Math.PI / 180, x = (b[1] - a[1]) * r * Math.cos((a[0] + b[0]) / 2 * r), y = (b[0] - a[0]) * r;
+  return Math.round(Math.hypot(x, y) * 6371000);
 }
 function locate() {
   if (!map) return;
   const fail = () => $("#map-key").textContent = "Location is unavailable. Allow location access for this site in your phone settings.";
   if (!navigator.geolocation) return fail();
-  if (meMarker) map.setView(meMarker.getLatLng(), 17);
+  follow = true;
+  if (meMarker) { map.setView(meMarker.getLatLng(), Math.max(map.getZoom(), 17)); $("#locate").textContent = "Following you"; }
   if (watching !== null) return;
   let first = true;
   $("#locate").textContent = "Finding you";
@@ -301,7 +309,11 @@ function locate() {
       meMarker = L.circleMarker(ll, {radius: 9, color: "#fff", weight: 3, fillColor: "#1550c4", fillOpacity: 1}).addTo(map);
     } else { meMarker.setLatLng(ll); meRing.setLatLng(ll).setRadius(coords.accuracy); }
     if (first) { map.setView(ll, 17); first = false; }
-    $("#locate").textContent = "Center on me";
+    else if (follow) map.panTo(ll, {animate: true});
+    if (follow) $("#locate").textContent = "Following you";
+    const nx = nextUp();
+    if (nx) $("#map-key").textContent = `Next: ${nx.n ? `stop ${nx.n}, ${stopName(nx)}` : `${nx.name}, ${nx.building}`}, about ${distM(ll, [nx.lat, nx.lon])} m away. Drag the map to look around; tap the button to follow again.`;
+    else $("#map-key").textContent = keyText;
   }, () => { navigator.geolocation.clearWatch(watching); watching = null; $("#locate").textContent = "Show my location"; fail(); },
   {enableHighAccuracy: true, maximumAge: 5000, timeout: 15000});
 }
