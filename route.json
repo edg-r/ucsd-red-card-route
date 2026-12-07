@@ -11,9 +11,9 @@
   "am_end": "11:56 a.m.",
   "ride_min": 123,
   "ride_km": 10.4,
-  "inside_min": 232,
+  "inside_min": 228,
   "n_stops": 28,
-  "n_offices": 38,
+  "n_offices": 37,
   "reserve": {
    "300": 30,
    "350": 35,
@@ -213,7 +213,7 @@
    ]
   ],
   "routing": "Travel times and lines follow real campus paths from OpenStreetMap bike routing (bike lanes and roads; footpaths at walking pace).",
-  "tue_finish": "1:31 p.m.",
+  "tue_finish": "1:27 p.m.",
   "replanned": true
  },
  "start": {
@@ -2686,7 +2686,7 @@
    "arrive": "Tue 9:59 a.m.",
    "ride_min": 2.2,
    "ride_m": 126,
-   "inside_min": 24,
+   "inside_min": 20,
    "offices": [
     {
      "unit": "Global Health",
@@ -2730,28 +2730,6 @@
      "blast": [
       "jjwilliams@ucsd.edu",
       "es-asst@ucsd.edu"
-     ]
-    },
-    {
-     "unit": "Political Science",
-     "room": "301",
-     "grad": 64,
-     "ugrad": 1579,
-     "weight": 2.88,
-     "cards": {
-      "300": 7,
-      "350": 9,
-      "400": 10
-     },
-     "emails": [
-      "jhalnez@ucsd.edu",
-      "polireception@ucsd.edu"
-     ],
-     "hours": "Mon–Thu 8:30 a.m.–noon and 1–4 p.m.; Fri remote; graduate coordinator in person Tue and Thu",
-     "note": "Use the department office at 301; graduate coordinator is in 302. Joint Political Science and International Affairs PhD applies through Political Science. Interdisciplinary Environmental Research specialization uses the home department.",
-     "blast": [
-      "jhalnez@ucsd.edu",
-      "polireception@ucsd.edu"
      ]
     },
     {
@@ -2864,7 +2842,7 @@
      -117.240435
     ]
    ],
-   "note": "No staff on Monday afternoon. Sociology was closed. Anthropology got its cards Monday."
+   "note": "No staff on Monday afternoon. Sociology was closed. Anthropology and Political Science got their cards Monday."
   },
   {
    "type": "stop",
@@ -2872,7 +2850,7 @@
    "building": "Powell-Focht Hall",
    "lat": 32.88162,
    "lon": -117.23436,
-   "arrive": "Tue 10:28 a.m.",
+   "arrive": "Tue 10:24 a.m.",
    "ride_min": 5.1,
    "ride_m": 695,
    "inside_min": 6,
@@ -3066,7 +3044,7 @@
    "building": "Jacobs Hall (EBU I)",
    "lat": 32.88166,
    "lon": -117.23528,
-   "arrive": "Tue 10:38 a.m.",
+   "arrive": "Tue 10:34 a.m.",
    "ride_min": 4.2,
    "ride_m": 155,
    "inside_min": 6,
@@ -3179,7 +3157,7 @@
    "building": "CSE Building",
    "lat": 32.88187,
    "lon": -117.23348,
-   "arrive": "Tue 10:50 a.m.",
+   "arrive": "Tue 10:46 a.m.",
    "ride_min": 5.6,
    "ride_m": 250,
    "inside_min": 6,
@@ -3334,7 +3312,7 @@
    "building": "EBU II",
    "lat": 32.88116,
    "lon": -117.23302,
-   "arrive": "Tue 10:58 a.m.",
+   "arrive": "Tue 10:54 a.m.",
    "ride_min": 2.1,
    "ride_m": 92,
    "inside_min": 6,
@@ -3423,7 +3401,7 @@
    "building": "HDSI",
    "lat": 32.88056,
    "lon": -117.23381,
-   "arrive": "Tue 11:07 a.m.",
+   "arrive": "Tue 11:03 a.m.",
    "ride_min": 3.3,
    "ride_m": 152,
    "inside_min": 6,
@@ -3531,7 +3509,7 @@
    "building": "SME",
    "lat": 32.87982,
    "lon": -117.23303,
-   "arrive": "Tue 11:17 a.m.",
+   "arrive": "Tue 11:13 a.m.",
    "ride_min": 4.2,
    "ride_m": 396,
    "inside_min": 12,
@@ -3744,7 +3722,7 @@
    "building": "Science & Engineering Research Facility",
    "lat": 32.87961,
    "lon": -117.23503,
-   "arrive": "Tue 11:32 a.m.",
+   "arrive": "Tue 11:28 a.m.",
    "ride_min": 2.6,
    "ride_m": 191,
    "inside_min": 8,
@@ -3818,7 +3796,7 @@
    "building": "Pepper Canyon Hall",
    "lat": 32.87835,
    "lon": -117.23374,
-   "arrive": "Tue 11:43 a.m.",
+   "arrive": "Tue 11:39 a.m.",
    "ride_min": 3.6,
    "ride_m": 224,
    "inside_min": 6,
@@ -3927,7 +3905,7 @@
    "building": "Prebys Music Center",
    "lat": 32.87804,
    "lon": -117.23467,
-   "arrive": "Tue 11:53 a.m.",
+   "arrive": "Tue 11:49 a.m.",
    "ride_min": 3.7,
    "ride_m": 176,
    "inside_min": 6,
@@ -4037,7 +4015,7 @@
    "building": "MTF",
    "lat": 32.87594,
    "lon": -117.23543,
-   "arrive": "Tue 12:05 p.m.",
+   "arrive": "Tue 12:01 p.m.",
    "ride_min": 6.0,
    "ride_m": 404,
    "inside_min": 6,
@@ -4217,7 +4195,7 @@
    "building": "BSB",
    "lat": 32.87565,
    "lon": -117.23616,
-   "arrive": "Tue 12:12 p.m.",
+   "arrive": "Tue 12:08 p.m.",
    "ride_min": 1.0,
    "ride_m": 48,
    "inside_min": 8,
@@ -4269,7 +4247,7 @@
    "building": "MET",
    "lat": 32.87532,
    "lon": -117.23474,
-   "arrive": "Tue 12:24 p.m.",
+   "arrive": "Tue 12:20 p.m.",
    "ride_min": 3.9,
    "ride_m": 225,
    "inside_min": 8,
@@ -4345,7 +4323,7 @@
    "building": "Skaggs Pharmaceutical Sciences Bldg",
    "lat": 32.87422,
    "lon": -117.23571,
-   "arrive": "Tue 12:35 p.m.",
+   "arrive": "Tue 12:31 p.m.",
    "ride_min": 3.4,
    "ride_m": 236,
    "inside_min": 6,
@@ -4433,7 +4411,7 @@
    "building": "CNCB",
    "lat": 32.87553,
    "lon": -117.23837,
-   "arrive": "Tue 12:46 p.m.",
+   "arrive": "Tue 12:42 p.m.",
    "ride_min": 4.4,
    "ride_m": 359,
    "inside_min": 6,
@@ -4593,7 +4571,7 @@
    "building": "York Hall",
    "lat": 32.87451,
    "lon": -117.24,
-   "arrive": "Tue 12:57 p.m.",
+   "arrive": "Tue 12:53 p.m.",
    "ride_min": 5.5,
    "ride_m": 605,
    "inside_min": 8,
@@ -4821,7 +4799,7 @@
    "building": "Galbraith Hall (Revelle)",
    "lat": 32.87383,
    "lon": -117.24093,
-   "arrive": "Tue 1:08 p.m.",
+   "arrive": "Tue 1:04 p.m.",
    "ride_min": 2.7,
    "ride_m": 200,
    "inside_min": 6,
@@ -4917,7 +4895,7 @@
    "building": "Mandeville Center",
    "lat": 32.87779,
    "lon": -117.23998,
-   "arrive": "Tue 1:21 p.m.",
+   "arrive": "Tue 1:17 p.m.",
    "ride_min": 6.8,
    "ride_m": 1088,
    "inside_min": 6,
