@@ -289,6 +289,37 @@ function showMap() {
   drawMarkers();
   if (watching === null && navigator.geolocation) locate();
 }
+/* Google Maps multi-stop links. Google allows about 9 stops per link, so long halves split into legs. */
+const ll = p => `${p.lat},${p.lon}`;
+function gmLink(points, fromHere) {
+  const pts = points.slice(), dest = pts.pop();
+  const origin = fromHere ? "" : `&origin=${ll(pts.shift())}`;
+  const wp = pts.length ? `&waypoints=${encodeURIComponent(pts.map(ll).join("|"))}` : "";
+  return `https://www.google.com/maps/dir/?api=1${origin}&destination=${ll(dest)}${wp}&travelmode=bicycling`;
+}
+function chunks(points, size = 10) {
+  const out = [];
+  for (let i = 0; i < points.length - 1; i += size - 1) out.push(points.slice(i, i + size));
+  return out;
+}
+function renderGM() {
+  const el = $("#gm");
+  if (!el || !data) return;
+  const rideStops = stops.filter(s => !s.lunch_side);
+  const lunch = stops.find(s => s.lunch);
+  const am = [data.start, ...rideStops.filter(s => !s.afternoon), breakStop];
+  const pm = rideStops.filter(s => s.afternoon);
+  const legs = [...chunks(am).map((c, i) => [`Morning ${i + 1}`, c]), ["Meeting to lunch", [breakStop, lunch]], ...chunks(pm).map((c, i) => [`Afternoon ${i + 1}`, c])];
+  // live path: from where you are through the next open stops in this half of the day
+  const nx = nextUp();
+  let live = [];
+  if (nx === breakStop) live = [...rideStops.filter(s => !s.afternoon && !isDone(s) && !skipped.includes(s.n)), breakStop];
+  else if (nx) live = rideStops.filter(s => s.afternoon === nx.afternoon && !isDone(s) && !skipped.includes(s.n) && s.n >= nx.n);
+  live = live.slice(0, 9);
+  el.innerHTML = (live.length ? `<a class="btn go" href="${esc(gmLink(live, true))}" target="_blank" rel="noopener">Google Maps: next ${live.length} stop${live.length > 1 ? "s" : ""}</a>
+    <p>Starts from where you are and skips stops you checked off. Tap again after a few stops to refresh it.</p>` : "") +
+    `<div class="legs">${legs.map(([name, pts]) => `<a class="btn" href="${esc(gmLink(pts, false))}" target="_blank" rel="noopener">${name}</a>`).join("")}</div>`;
+}
 function distM(a, b) {
   const r = Math.PI / 180, x = (b[1] - a[1]) * r * Math.cos((a[0] + b[0]) / 2 * r), y = (b[0] - a[0]) * r;
   return Math.round(Math.hypot(x, y) * 6371000);
@@ -320,7 +351,7 @@ function locate() {
 
 /* ---------- Wiring ---------- */
 function save() { store.set("done", [...done]); store.set("skipped", skipped); store.set("met", metDone); }
-function update() { save(); renderBag(); renderNext(); renderList(); if (current === "map") drawMarkers(); }
+function update() { save(); renderBag(); renderNext(); renderList(); renderGM(); if (current === "map") drawMarkers(); }
 const scrollTop = () => window.scrollTo(0, 0);
 
 let current = "route";

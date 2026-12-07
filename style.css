@@ -166,3 +166,9 @@ nav{position:fixed;left:0;right:0;bottom:0;z-index:1200;display:grid;grid-templa
   background:var(--paper);border-top:2px solid var(--ink);padding-bottom:env(safe-area-inset-bottom)}
 nav a{min-height:60px;display:grid;place-content:center;text-decoration:none;font:700 21px/1 var(--display)}
 nav a[aria-current=page]{background:var(--ink);color:var(--paper)}
+
+.gm{padding:0 16px 8px;display:grid;gap:8px}
+.gm .btn{width:100%;text-decoration:none}
+.gm .legs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
+.gm .legs .btn{min-height:44px;font-size:15px}
+.gm p{margin:0;font-size:14px;color:var(--soft)}
