@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Red Card Route</title>
+<meta name="description" content="Bike route and card counts for delivering crisis quick-reference cards to graduate department offices, December 8, 2026.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Red Cards">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-180.png">
+<link rel="preload" href="fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="route.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="bag">
+  <div class="bag-row">
+    <p><strong id="bag-left">–</strong> cards in bag</p>
+    <p><strong id="bag-stops">–</strong> stops done</p>
+  </div>
+  <div class="progress" role="progressbar" aria-label="Stops done" aria-valuemin="0" id="progress"><i></i></div>
+</header>
+
+<main>
+  <section id="view-route" class="view">
+    <fieldset class="stack">
+      <legend>Cards in your stack</legend>
+      <label><input type="radio" name="stack" value="300"><span>300</span></label>
+      <label><input type="radio" name="stack" value="350"><span>350</span></label>
+      <label><input type="radio" name="stack" value="400"><span>400</span></label>
+    </fieldset>
+    <p class="reserve" id="reserve"></p>
+    <div id="next" aria-live="polite"><p class="loading">Loading the route.</p></div>
+    <h2 class="list-title">All stops in order</h2>
+    <ol id="list"></ol>
+    <h2 class="list-title">Did not fit today</h2>
+    <p class="reserve" id="extra-note"></p>
+    <ul id="extra"></ul>
+    <button type="button" class="text-btn" id="reset">Clear all checkmarks</button>
+  </section>
+
+  <section id="view-map" class="view" hidden>
+    <div id="map"></div>
+    <div class="map-tools">
+      <button type="button" id="locate" class="btn">Show my location</button>
+      <button type="button" id="fit" class="btn">Whole route</button>
+    </div>
+    <p class="map-key" id="map-key">Numbers are stops. The blue square is the meeting. A plus sign did not fit today. Lines show stop order, not bike paths.</p>
+  </section>
+
+  <section id="view-stats" class="view" hidden></section>
+  <section id="view-contacts" class="view" hidden></section>
+</main>
+
+<nav aria-label="Sections">
+  <a href="#route">Route</a>
+  <a href="#map">Map</a>
+  <a href="#stats">Stats</a>
+  <a href="#contacts">Contacts</a>
+</nav>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" crossorigin defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>

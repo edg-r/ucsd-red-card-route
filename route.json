@@ -1,0 +1,1257 @@
+{
+ "summary": {
+  "date": "Tuesday, December 8, 2026",
+  "start": "8:00 a.m. at Price Center",
+  "finish": "4:15 p.m.",
+  "overflow": [
+   {
+    "building": "Galbraith Hall (Revelle)",
+    "unit": "Theatre and Dance",
+    "room": "202",
+    "lat": 32.87383,
+    "lon": -117.24093,
+    "cards": {
+     "300": 4,
+     "350": 4,
+     "400": 4
+    },
+    "emails": [
+     "cpcaswell@ucsd.edu"
+    ]
+   },
+   {
+    "building": "Prebys Music Center",
+    "unit": "Music",
+    "room": "197 (main office 192)",
+    "lat": 32.87804,
+    "lon": -117.23467,
+    "cards": {
+     "300": 4,
+     "350": 4,
+     "400": 4
+    },
+    "emails": [
+     "mus-grad@ucsd.edu",
+     "garellano@ucsd.edu"
+    ]
+   },
+   {
+    "building": "BSB",
+    "unit": "Biomedical Sciences Graduate Program",
+    "room": "5008",
+    "lat": 32.87565,
+    "lon": -117.23616,
+    "cards": {
+     "300": 5,
+     "350": 5,
+     "400": 6
+    },
+    "emails": [
+     "biomedsci@ucsd.edu"
+    ]
+   },
+   {
+    "building": "MTF",
+    "unit": "Medical Scientist Training Program",
+    "room": "182",
+    "lat": 32.87594,
+    "lon": -117.23543,
+    "cards": {
+     "300": 3,
+     "350": 3,
+     "400": 3
+    },
+    "emails": [
+     "mstp@health.ucsd.edu"
+    ]
+   },
+   {
+    "building": "MET",
+    "unit": "Physician Assistant Program",
+    "room": "330.04",
+    "lat": 32.87532,
+    "lon": -117.23474,
+    "cards": {
+     "300": 4,
+     "350": 4,
+     "400": 4
+    },
+    "emails": [
+     "paeducation@ucsd.edu"
+    ]
+   },
+   {
+    "building": "Science & Engineering Research Facility",
+    "unit": "Astronomy and Astrophysics",
+    "room": "322",
+    "lat": 32.87961,
+    "lon": -117.23503,
+    "cards": {
+     "300": 4,
+     "350": 4,
+     "400": 4
+    },
+    "emails": [
+     "astrophd-inquiry@ucsd.edu",
+     "AstroAdmin@ucsd.edu"
+    ]
+   }
+  ],
+  "breaks": [
+   "Committee on Crisis Mitigation, Center Hall 315, 10:00 a.m. to noon",
+   "GO GPS lunch at the School of Global Policy and Strategy, noon to 2:00 p.m."
+  ],
+  "ride_min": 79,
+  "ride_km": 9.3,
+  "inside_min": 195,
+  "n_stops": 23,
+  "n_offices": 34,
+  "reserve": {
+   "300": 30,
+   "350": 35,
+   "400": 40
+  },
+  "grad_total": 7532,
+  "ugrad_total": 32207,
+  "method": "Cards per office = 3-card floor + share of the rest by blended weight: 50% share of Fall 2026 third-week graduate headcount + 50% share of Fall 2026 undergraduate primary-major headcount (proxy for TA demand). 10% held in reserve.",
+  "sources": [
+   "https://ir.ucsd.edu/third-week/index.html",
+   "https://tableaupublic.ucsd.edu/views/OfficialThirdWeekReports-AllStudents/Graduate?:embed=y",
+   "https://tableaupublic.ucsd.edu/views/OfficialThirdWeekReports-AllStudents/UndergraduatesByMajor?:embed=y",
+   "https://gpsa.ucsd.edu"
+  ],
+  "optional": [
+   {
+    "name": "Clinical Research (MAS)",
+    "where": "8950 Villa La Jolla Dr, A-212",
+    "email": "clre@ucsd.edu",
+    "grad": 39
+   },
+   {
+    "name": "Audiology Joint Doctoral Program",
+    "where": "Perlman Ambulatory Care Unit, lower level Suite A",
+    "email": "ezettner@ucsd.edu",
+    "grad": null
+   }
+  ],
+  "overflow_note": "Not reachable before offices close on Tuesday. Deliver on another day (for example with the Scripps run). These offices received the Tuesday email, so a short follow-up may help."
+ },
+ "start": {
+  "name": "Price Center (GPSA suite)",
+  "lat": 32.87986,
+  "lon": -117.23652
+ },
+ "stops": [
+  {
+   "type": "stop",
+   "name": "Halıcıoğlu Data Science Institute",
+   "building": "HDSI",
+   "lat": 32.88056,
+   "lon": -117.23381,
+   "arrive": "8:03 a.m.",
+   "ride_min": 3.5,
+   "ride_m": 371,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Data Science (HDSI)",
+     "room": "110",
+     "grad": 463,
+     "ugrad": 1301,
+     "weight": 5.09,
+     "cards": {
+      "300": 11,
+      "350": 13,
+      "400": 15
+     },
+     "emails": [
+      "dscgradinfo@ucsd.edu",
+      "mas-dse@ucsd.edu",
+      "yvwu@ucsd.edu",
+      "hsdsc@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Graduate advising room 110. Yvonne Wu's staff listing gives HDSI 212 for the Data Science and Engineering MAS. Live school profile identifies the new host, while some catalog/engineering pages still list the former engineering relationship.",
+     "blast": [
+      "dscgradinfo@ucsd.edu",
+      "mas-dse@ucsd.edu",
+      "yvwu@ucsd.edu",
+      "hsdsc@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88056,-117.23381&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Engineering Building Unit II",
+   "building": "EBU II",
+   "lat": 32.88116,
+   "lon": -117.23302,
+   "arrive": "8:10 a.m.",
+   "ride_min": 1.3,
+   "ride_m": 139,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Mechanical & Aerospace Eng. / Materials Science",
+     "room": "1st floor Student Affairs",
+     "grad": 523,
+     "ugrad": 1162,
+     "weight": 5.28,
+     "cards": {
+      "300": 11,
+      "350": 13,
+      "400": 16
+     },
+     "emails": [
+      "mae-gradadvising@ucsd.edu",
+      "mats-advising@ucsd.edu",
+      "coseadvising@ucsd.edu",
+      "aalpaslan@ucsd.edu"
+     ],
+     "hours": "Student Affairs Mon–Fri 8am–noon and 1–4pm; graduate advising by appointment in person",
+     "note": "Materials Science and Engineering explicitly uses shared MAE/MATS Student Affairs. Convergent Systems Engineering is housed in MAE in partnership with Rady and Engineering Executive Education. MAE general contact is the Student Affairs director. Suite number unverified.",
+     "blast": [
+      "mae-gradadvising@ucsd.edu",
+      "mats-advising@ucsd.edu",
+      "coseadvising@ucsd.edu",
+      "aalpaslan@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88116,-117.23302&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Powell-Focht Bioengineering Hall",
+   "building": "Powell-Focht Hall",
+   "lat": 32.88162,
+   "lon": -117.23436,
+   "arrive": "8:19 a.m.",
+   "ride_min": 2.5,
+   "ride_m": 189,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Bioengineering + Bioinformatics (BISB)",
+     "room": "Suite 141",
+     "grad": 488,
+     "ugrad": 581,
+     "weight": 4.14,
+     "cards": {
+      "300": 9,
+      "350": 11,
+      "400": 13
+     },
+     "emails": [
+      "be-gradinfo@ucsd.edu",
+      "svn001@ucsd.edu"
+     ],
+     "hours": "Graduate open advising via Zoom only, dates shared by email",
+     "note": "Use the Student Affairs entrance in Suite 141. General email is the Director of Student Affairs.",
+     "blast": [
+      "be-gradinfo@ucsd.edu",
+      "svn001@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88162,-117.23436&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Jacobs Hall",
+   "building": "Jacobs Hall (EBU I)",
+   "lat": 32.88166,
+   "lon": -117.23528,
+   "arrive": "8:26 a.m.",
+   "ride_min": 1.2,
+   "ride_m": 120,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Electrical and Computer Engineering",
+     "room": "2700",
+     "grad": 871,
+     "ugrad": 1321,
+     "weight": 7.83,
+     "cards": {
+      "300": 15,
+      "350": 18,
+      "400": 22
+     },
+     "emails": [
+      "ecemsadvising@ucsd.edu"
+     ],
+     "hours": "Walk-ins welcome; see Student Affairs calendars for hours",
+     "note": "Graduate Student Affairs suite on floor 2. General department email unverified.",
+     "blast": [
+      "ecemsadvising@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88166,-117.23528&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Rady School of Management",
+   "building": "Wells Fargo Hall",
+   "lat": 32.88696,
+   "lon": -117.24175,
+   "arrive": "8:40 a.m.",
+   "ride_min": 7.9,
+   "ride_m": 1182,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Rady School of Management",
+     "room": "2N116 (2nd floor front desk)",
+     "grad": 759,
+     "ugrad": 0,
+     "weight": 5.04,
+     "cards": {
+      "300": 10,
+      "350": 13,
+      "400": 15
+     },
+     "emails": [
+      "gradstudentaffairs@rady.ucsd.edu",
+      "radyphd@ucsd.edu"
+     ],
+     "hours": "Mon–Fri 8 a.m.–4:30 p.m. (published student handbook)",
+     "note": "Graduate Student Affairs front desk, second floor. Handbook publishes the front-desk schedule. Dean's office email is the general school administration contact.",
+     "blast": [
+      "gradstudentaffairs@rady.ucsd.edu",
+      "radyphd@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88696,-117.24175&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Media Center & Communication",
+   "building": "MCC",
+   "lat": 32.88149,
+   "lon": -117.24026,
+   "arrive": "8:52 a.m.",
+   "ride_min": 6.3,
+   "ride_m": 874,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Communication",
+     "room": "124C",
+     "grad": 41,
+     "ugrad": 638,
+     "weight": 1.26,
+     "cards": {
+      "300": 5,
+      "350": 5,
+      "400": 6
+     },
+     "emails": [
+      "commgradadvising@ucsd.edu",
+      "acelada@ucsd.edu",
+      "communication@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "MCC 124C is the verified undergraduate advising office and a fallback for routing cards. Graduate coordinator room and main reception room are unverified. Department email is the published feedback contact. Science Studies uses the home department. Current office hours unpublished.",
+     "blast": [
+      "commgradadvising@ucsd.edu",
+      "acelada@ucsd.edu",
+      "communication@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88149,-117.24026&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Mandeville Center",
+   "building": "Mandeville Center",
+   "lat": 32.87779,
+   "lon": -117.23998,
+   "arrive": "9:03 a.m.",
+   "ride_min": 4.6,
+   "ride_m": 577,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Visual Arts",
+     "room": "216",
+     "grad": 54,
+     "ugrad": 643,
+     "weight": 1.36,
+     "cards": {
+      "300": 5,
+      "350": 6,
+      "400": 6
+     },
+     "emails": [
+      "vis-grad@ucsd.edu",
+      "vis-ug@ucsd.edu"
+     ],
+     "hours": "Mon–Fri 8:30 a.m.–noon and 1–4 p.m. (main office)",
+     "note": "Use main office 216. The contact page lists graduate advising at 227 and the coordinator profile lists 228. Department email is the published student services contact at 216.",
+     "blast": [
+      "vis-grad@ucsd.edu",
+      "vis-ug@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87779,-117.23998&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Urey Hall",
+   "building": "Urey Hall",
+   "lat": 32.87555,
+   "lon": -117.24128,
+   "arrive": "9:12 a.m.",
+   "ride_min": 3.6,
+   "ride_m": 388,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Biological Sciences",
+     "room": "1510",
+     "grad": 370,
+     "ugrad": 7005,
+     "weight": 13.33,
+     "cards": {
+      "300": 23,
+      "350": 29,
+      "400": 35
+     },
+     "emails": [
+      "biogradprog@ucsd.edu",
+      "biousis@ucsd.edu"
+     ],
+     "hours": "Published handbook walk-in hours Mon–Thu 9am–noon and 1–3pm",
+     "note": "School-wide office for Cell and Developmental Biology, Ecology, Behavior and Evolution, Molecular Biology, and Neurobiology. No separate graduate drop-off confirmed for those departments. General email is the Student and Instructional Services intake.",
+     "blast": [
+      "biogradprog@ucsd.edu",
+      "biousis@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87555,-117.24128&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "York Hall",
+   "building": "York Hall",
+   "lat": 32.87451,
+   "lon": -117.24,
+   "arrive": "9:21 a.m.",
+   "ride_min": 2.8,
+   "ride_m": 233,
+   "inside_min": 8,
+   "offices": [
+    {
+     "unit": "Chemistry & Biochemistry / BMB",
+     "room": "4010",
+     "grad": 296,
+     "ugrad": 1443,
+     "weight": 4.21,
+     "cards": {
+      "300": 9,
+      "350": 11,
+      "400": 13
+     },
+     "emails": [
+      "acresap@ucsd.edu",
+      "jrances@ucsd.edu",
+      "bmb-gradadvising@ucsd.edu",
+      "jrware@ucsd.edu"
+     ],
+     "hours": "Cresap's published fall on-campus schedule Mon/Wed/Thu 7:30am–4pm",
+     "note": "Biochemistry and Molecular Biophysics is a separate department with its own advising inbox. Chemistry's current Student Affairs directory assigns both PhD programs to the same manager in 4010D. A separate public drop-off could not be confirmed.",
+     "blast": [
+      "acresap@ucsd.edu",
+      "jrances@ucsd.edu",
+      "bmb-gradadvising@ucsd.edu",
+      "jrware@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87451,-117.24&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Mayer Hall Addition",
+   "building": "Mayer Hall Addition",
+   "lat": 32.8754,
+   "lon": -117.23974,
+   "arrive": "9:30 a.m.",
+   "ride_min": 1.3,
+   "ride_m": 143,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Physics",
+     "room": "2551",
+     "grad": 115,
+     "ugrad": 368,
+     "weight": 1.33,
+     "cards": {
+      "300": 5,
+      "350": 6,
+      "400": 6
+     },
+     "emails": [
+      "spoddar@physics.ucsd.edu",
+      "nordesmet@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Campus directory lists 2551 for Graduate Programs and Urey Hall Addition 112 as the Business Office. The graduate office and general admin contacts are in different buildings.",
+     "blast": [
+      "spoddar@physics.ucsd.edu",
+      "nordesmet@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8754,-117.23974&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Center for Neural Circuits & Behavior",
+   "building": "CNCB",
+   "lat": 32.87553,
+   "lon": -117.23837,
+   "arrive": "9:39 a.m.",
+   "ride_min": 2.5,
+   "ride_m": 180,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Neurosciences Graduate Program",
+     "room": "1st floor",
+     "grad": 89,
+     "ugrad": 0,
+     "weight": 0.59,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 4
+     },
+     "emails": [
+      "neurograd@health.ucsd.edu"
+     ],
+     "hours": "In person Tue–Thu; business hours Mon–Fri 9am–5:30pm",
+     "note": "Program invites drop-ins on in-person days. Room and separate department inbox unverified.",
+     "blast": [
+      "neurograd@health.ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87553,-117.23837&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Skaggs Pharmacy",
+   "building": "Skaggs Pharmaceutical Sciences Bldg",
+   "lat": 32.87422,
+   "lon": -117.23571,
+   "arrive": "9:49 a.m.",
+   "ride_min": 3.7,
+   "ride_m": 403,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Skaggs School of Pharmacy",
+     "room": "1st floor",
+     "grad": 316,
+     "ugrad": 0,
+     "weight": 2.1,
+     "cards": {
+      "300": 6,
+      "350": 7,
+      "400": 8
+     },
+     "emails": [
+      "sspps-studentaffairs@health.ucsd.edu",
+      "pharmd@health.ucsd.edu",
+      "ddpm@ucsd.edu",
+      "pharmacy@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "The Pharmacy school academically manages the Drug Development and Product Management MS. Extended Studies administers advising. A current separate physical program office and Student Affairs room number could not be confirmed. The joint PhD uses the Biomedical Sciences office.",
+     "blast": [
+      "sspps-studentaffairs@health.ucsd.edu",
+      "pharmd@health.ucsd.edu",
+      "ddpm@ucsd.edu",
+      "pharmacy@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87422,-117.23571&travelmode=bicycling"
+  },
+  {
+   "type": "break",
+   "name": "Committee on Crisis Mitigation",
+   "building": "Center Hall 315",
+   "lat": 32.87736,
+   "lon": -117.23729,
+   "arrive": "9:59 a.m.",
+   "note": "Meeting 10:00 a.m. to noon.",
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87736,-117.23729&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "School of Global Policy and Strategy",
+   "building": "Robinson Building Complex",
+   "lat": 32.88461,
+   "lon": -117.24111,
+   "arrive": "12:08 p.m.",
+   "ride_min": 8.2,
+   "ride_m": 1234,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "School of Global Policy and Strategy",
+     "room": "1st floor Student Affairs",
+     "grad": 251,
+     "ugrad": 0,
+     "weight": 1.67,
+     "cards": {
+      "300": 5,
+      "350": 6,
+      "400": 7
+     },
+     "emails": [
+      "gps-studentaffairs@ucsd.edu"
+     ],
+     "hours": "Normal business hours; exact hours unpublished",
+     "note": "The exact room is unpublished. Map point is Robinson 1 (Administration) within the complex. Joint PhD also covered by the Political Science stop.",
+     "blast": [
+      "gps-studentaffairs@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88461,-117.24111&travelmode=bicycling",
+   "lunch": true,
+   "note": "GO GPS lunch, noon to 2:00 p.m. Drop the GPS cards at Student Affairs while you are here."
+  },
+  {
+   "type": "stop",
+   "lunch_side": true,
+   "name": "Gildred Latin American Studies",
+   "building": "Gildred LAS Building",
+   "lat": 32.88557,
+   "lon": -117.24135,
+   "arrive": "During lunch window",
+   "ride_min": 0,
+   "ride_m": 120,
+   "inside_min": 5,
+   "note": "Walk 2 minutes from Robinson during the noon to 2 p.m. window. No bike needed.",
+   "offices": [
+    {
+     "unit": "Latin American Studies",
+     "room": "Room 1",
+     "grad": 12,
+     "ugrad": 8,
+     "weight": 0.09,
+     "cards": {
+      "300": 3,
+      "350": 3,
+      "400": 3
+     },
+     "emails": [
+      "clherrer@ucsd.edu",
+      "las@ucsd.edu"
+     ],
+     "blast": [
+      "clherrer@ucsd.edu",
+      "las@ucsd.edu"
+     ],
+     "hours": "",
+     "note": ""
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88557,-117.24135&travelmode=walking"
+  },
+  {
+   "type": "stop",
+   "name": "Social Sciences Building",
+   "building": "Social Sciences Building",
+   "lat": 32.88404,
+   "lon": -117.24047,
+   "arrive": "2:01 p.m.",
+   "ride_min": 1.2,
+   "ride_m": 122,
+   "inside_min": 28,
+   "offices": [
+    {
+     "unit": "Anthropology",
+     "room": "210",
+     "grad": 42,
+     "ugrad": 297,
+     "weight": 0.74,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 5
+     },
+     "emails": [
+      "anthrophd@ucsd.edu",
+      "cnunez@ucsd.edu"
+     ],
+     "hours": "Mon–Thu 9 a.m.–noon and 1–3:30 p.m.; Fri remote; grad by appointment",
+     "note": "Main administration office. Courtney Nunez is the chief administrative officer. Science Studies and Interdisciplinary Environmental Research use the home department. Global Health has its own advising office.",
+     "blast": [
+      "anthrophd@ucsd.edu",
+      "cnunez@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Global Health",
+     "room": "108",
+     "grad": 19,
+     "ugrad": 380,
+     "weight": 0.72,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 5
+     },
+     "emails": [
+      "ma-globalhealth@ucsd.edu",
+      "ghp-director@ucsd.edu"
+     ],
+     "hours": "Graduate hours unpublished; advising contact via email",
+     "note": "Use the current program contact and advising pages for SSB 108. An older indexed contact page still lists Gildred room 1.",
+     "blast": [
+      "ma-globalhealth@ucsd.edu",
+      "ghp-director@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Ethnic Studies",
+     "room": "201",
+     "grad": 30,
+     "ugrad": 27,
+     "weight": 0.24,
+     "cards": {
+      "300": 3,
+      "350": 4,
+      "400": 4
+     },
+     "emails": [
+      "jjwilliams@ucsd.edu",
+      "es-asst@ucsd.edu"
+     ],
+     "hours": "Tue–Wed 8 a.m.–5 p.m.; Thu 8 a.m.–3 p.m.; Fri 9 a.m.–4 p.m.; hybrid staffing",
+     "note": "Use main reception at 201. Graduate coordinator is in 206. Interdisciplinary Environmental Research specialization uses the home department.",
+     "blast": [
+      "jjwilliams@ucsd.edu",
+      "es-asst@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Political Science",
+     "room": "301",
+     "grad": 64,
+     "ugrad": 1579,
+     "weight": 2.88,
+     "cards": {
+      "300": 7,
+      "350": 9,
+      "400": 10
+     },
+     "emails": [
+      "jhalnez@ucsd.edu",
+      "polireception@ucsd.edu"
+     ],
+     "hours": "Mon–Thu 8:30 a.m.–noon and 1–4 p.m.; Fri remote; graduate coordinator in person Tue and Thu",
+     "note": "Use the department office at 301; graduate coordinator is in 302. Joint Political Science and International Affairs PhD applies through Political Science. Interdisciplinary Environmental Research specialization uses the home department.",
+     "blast": [
+      "jhalnez@ucsd.edu",
+      "polireception@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Computational Social Science",
+     "room": "318",
+     "grad": 14,
+     "ugrad": 0,
+     "weight": 0.09,
+     "cards": {
+      "300": 3,
+      "350": 3,
+      "400": 3
+     },
+     "emails": [
+      "css-advising-g@ucsd.edu"
+     ],
+     "hours": "Graduate program staff in person Tue and Wed; advising by appointment",
+     "note": "Use room 318 for the MS program staff. The program contact page lists a distinct advising room at 442. No distinct general email listed. PhD specialization students use their home departments.",
+     "blast": [
+      "css-advising-g@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Sociology",
+     "room": "401",
+     "grad": 48,
+     "ugrad": 571,
+     "weight": 1.21,
+     "cards": {
+      "300": 5,
+      "350": 5,
+      "400": 6
+     },
+     "emails": [
+      "crecke@ucsd.edu",
+      "shanley@ucsd.edu"
+     ],
+     "hours": "Current walk-in schedule unpublished",
+     "note": "Main office and graduate coordinator share the same room. Department email is the management services officer. Science Studies and Interdisciplinary Environmental Research use the home department.",
+     "blast": [
+      "crecke@ucsd.edu",
+      "shanley@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88404,-117.24047&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Malk Hall",
+   "building": "Brian C. Malk Hall",
+   "lat": 32.88311,
+   "lon": -117.24034,
+   "arrive": "2:30 p.m.",
+   "ride_min": 1.3,
+   "ride_m": 146,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Economics",
+     "room": "1st-floor lobby / 161",
+     "grad": 106,
+     "ugrad": 3280,
+     "weight": 5.8,
+     "cards": {
+      "300": 12,
+      "350": 14,
+      "400": 17
+     },
+     "emails": [
+      "econphdadvising@ucsd.edu",
+      "ndaneshvar@ucsd.edu"
+     ],
+     "hours": "Fall 2026 lobby Mon 9 a.m.–1 p.m.; Tue–Thu 9 a.m.–4 p.m.; Fri 9 a.m.–4:30 p.m.",
+     "note": "Lobby is on the first floor. Graduate advising is generally virtual, with in-person or Zoom appointments offered Mon 9 a.m.–noon. Interdisciplinary Environmental Research specialization uses the home department.",
+     "blast": [
+      "econphdadvising@ucsd.edu",
+      "ndaneshvar@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88311,-117.24034&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Ridge Walk Academic Complex",
+   "building": "Arts & Humanities Bldg + Social Sciences Public Engagement Bldg",
+   "lat": 32.8804,
+   "lon": -117.2413,
+   "arrive": "2:40 p.m.",
+   "ride_min": 3.9,
+   "ride_m": 440,
+   "inside_min": 26,
+   "offices": [
+    {
+     "unit": "Literature",
+     "room": "AHB 0251",
+     "grad": 59,
+     "ugrad": 302,
+     "weight": 0.86,
+     "cards": {
+      "300": 4,
+      "350": 5,
+      "400": 5
+     },
+     "emails": [
+      "litgrad@ucsd.edu",
+      "mfawriting@ucsd.edu",
+      "litinfo@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Second floor, graduate coordinator. Writing MFA and Literature PhD use the same office. Hybrid staffing; general mailbox is published as the departmental feedback contact. Current office hours unpublished.",
+     "blast": [
+      "litgrad@ucsd.edu",
+      "mfawriting@ucsd.edu",
+      "litinfo@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Philosophy",
+     "room": "AHB 0475",
+     "grad": 38,
+     "ugrad": 135,
+     "weight": 0.46,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 4
+     },
+     "emails": [
+      "c4wells@ucsd.edu",
+      "philsw@ucsd.edu"
+     ],
+     "hours": "Graduate advising by email arrangement; CAO Mon–Fri 9:30 a.m.–6 p.m.",
+     "note": "Front office 0475; graduate coordinator 0477. Philosophy staff Caroline Wells and Cami Koepke support Science Studies (ssadmin@ucsd.edu) for Anthropology, Communication, History, Philosophy and Sociology. Interdisciplinary Environmental Research is a specialization coordinated through Scripps and participating home departments. Tri-campus Classics is closed to admission, with administration at UC Irvine.",
+     "blast": [
+      "c4wells@ucsd.edu",
+      "philsw@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "History",
+     "room": "AHB 8th floor",
+     "grad": 47,
+     "ugrad": 290,
+     "weight": 0.76,
+     "cards": {
+      "300": 4,
+      "350": 5,
+      "400": 5
+     },
+     "emails": [
+      "historygradadviser@ucsd.edu",
+      "s3aziz@ucsd.edu"
+     ],
+     "hours": "Hybrid schedule; Friday remote; in-person by arrangement",
+     "note": "The 8th-floor department contact number is assigned to the events office (0860). The History MA includes Judaic/Jewish Studies. Science Studies uses the home department and Philosophy program staff.",
+     "blast": [
+      "historygradadviser@ucsd.edu",
+      "s3aziz@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Education Studies",
+     "room": "SSPEB 0503 (5th floor)",
+     "grad": 121,
+     "ugrad": 199,
+     "weight": 1.11,
+     "cards": {
+      "300": 5,
+      "350": 5,
+      "400": 6
+     },
+     "emails": [
+      "arieder@ucsd.edu",
+      "gvanluit@ucsd.edu",
+      "mawolf@ucsd.edu",
+      "edsinfo@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Room 0503 is listed for undergraduate advising and can route cards. A separate graduate reception room was unverified. Mathematics and Science Education PhD advising is hosted by Mathematics in Applied Physics and Mathematics, with the Mathematics graduate office at 7402 as the verified referral point (Jackie Beaudoin, msed-advising-g@ucsd.edu). A standalone MSED drop-off desk was unverified. Current office hours unpublished. Approximate point from the UC San Diego program location map for this wing.",
+     "blast": [
+      "arieder@ucsd.edu",
+      "gvanluit@ucsd.edu",
+      "mawolf@ucsd.edu",
+      "edsinfo@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Urban Studies and Planning",
+     "room": "SSPEB 0322 (3rd floor)",
+     "grad": 0,
+     "ugrad": 0,
+     "weight": 0.0,
+     "cards": {
+      "300": 3,
+      "350": 3,
+      "400": 3
+     },
+     "emails": [
+      "dusp-murp@ucsd.edu",
+      "dusp-phd@ucsd.edu",
+      "usp@ucsd.edu"
+     ],
+     "hours": "Coordinator Mon–Fri 7:30 a.m.–4 p.m.; walk-in hours unpublished",
+     "note": "Department spans floors 2–4. University directory places the department on the third floor and lists 0322 as the advising contact. A separate graduate reception room was unverified. Coordinator direct address is m3read@ucsd.edu. Approximate point from the UC San Diego program location map for this wing.",
+     "blast": [
+      "dusp-murp@ucsd.edu",
+      "dusp-phd@ucsd.edu",
+      "usp@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8804,-117.2413&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Mandler Hall",
+   "building": "Mandler Hall",
+   "lat": 32.8793,
+   "lon": -117.24214,
+   "arrive": "3:08 p.m.",
+   "ride_min": 2.6,
+   "ride_m": 203,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Psychology",
+     "room": "1533 student services",
+     "grad": 70,
+     "ugrad": 3056,
+     "weight": 5.21,
+     "cards": {
+      "300": 11,
+      "350": 13,
+      "400": 15
+     },
+     "emails": [
+      "jhelfond@ucsd.edu",
+      "cnunez@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Administrative office is McGill Hall 5217. Clinical Psychology is a separate joint doctorate through UC San Diego Psychiatry and San Diego State University, with its published program office at San Diego State University. Department email is the chief administrative officer. Current office hours unpublished.",
+     "blast": [
+      "jhelfond@ucsd.edu",
+      "cnunez@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8793,-117.24214&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Applied Physics & Mathematics",
+   "building": "AP&M",
+   "lat": 32.87901,
+   "lon": -117.24135,
+   "arrive": "3:16 p.m.",
+   "ride_min": 1.1,
+   "ride_m": 113,
+   "inside_min": 14,
+   "offices": [
+    {
+     "unit": "Linguistics",
+     "room": "3216",
+     "grad": 20,
+     "ugrad": 182,
+     "weight": 0.42,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 4
+     },
+     "emails": [
+      "linginfo-g@ucsd.edu",
+      "cknerr@ucsd.edu"
+     ],
+     "hours": "Advising by appointment via phone or Zoom",
+     "note": "Graduate and undergraduate advising share the listed coordinator room. The chief administrative officer is in 4161. Linguistics is in Social Sciences.",
+     "blast": [
+      "linginfo-g@ucsd.edu",
+      "cknerr@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Mathematics (incl. CSME, Math & Science Ed)",
+     "room": "7409",
+     "grad": 132,
+     "ugrad": 1868,
+     "weight": 3.78,
+     "cards": {
+      "300": 9,
+      "350": 10,
+      "400": 12
+     },
+     "emails": [
+      "math-gradadvising-g@ucsd.edu",
+      "jbeaudoin@ucsd.edu",
+      "frdesk@math.ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Department front desk. The Computational Science, Mathematics, and Engineering program publishes this same room for its administrative contact. Mathematics and Science Education is a joint doctoral group with SDSU and multiple UCSD units. Mathematics includes it in graduate orientation, and Mathematics staff directory lists Beaudoin at Humanities and Social Sciences 6086B. No separate program front desk confirmed.",
+     "blast": [
+      "math-gradadvising-g@ucsd.edu",
+      "jbeaudoin@ucsd.edu",
+      "frdesk@math.ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87901,-117.24135&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Cognitive Science Building",
+   "building": "Cognitive Science Bldg",
+   "lat": 32.88048,
+   "lon": -117.23961,
+   "arrive": "3:33 p.m.",
+   "ride_min": 3.3,
+   "ride_m": 323,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Cognitive Science (incl. Lang. & Comm. Disorders)",
+     "room": "145",
+     "grad": 82,
+     "ugrad": 1610,
+     "weight": 3.04,
+     "cards": {
+      "300": 7,
+      "350": 9,
+      "400": 10
+     },
+     "emails": [
+      "cogsphd@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Host stop for Language and Communicative Disorders. Merge with the standard Cognitive Science stop if it is already in the master route. The graduate advisor inbox serves both programs. Coordinator and general department inbox unverified for the joint program.",
+     "blast": [
+      "cogsphd@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88048,-117.23961&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "CSE Building",
+   "building": "CSE Building",
+   "lat": 32.88187,
+   "lon": -117.23348,
+   "arrive": "3:45 p.m.",
+   "ride_min": 6.0,
+   "ride_m": 830,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Computer Science and Engineering",
+     "room": "1200",
+     "grad": 1126,
+     "ugrad": 1791,
+     "weight": 10.26,
+     "cards": {
+      "300": 18,
+      "350": 23,
+      "400": 28
+     },
+     "emails": [
+      "cse-phd-advisors@ucsd.edu",
+      "cse-ms-advisors@ucsd.edu",
+      "cse-grad-wes@ucsd.edu"
+     ],
+     "hours": "Advising hours vary by published calendar",
+     "note": "Use first-floor west-wing Student Affairs. Wireless Embedded Systems uses the CSE master's advising office. The CSE site has a renovation notice, and the active advising page still lists room 1200. General department inbox unverified.",
+     "blast": [
+      "cse-phd-advisors@ucsd.edu",
+      "cse-ms-advisors@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88187,-117.23348&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Structural & Materials Engineering",
+   "building": "SME",
+   "lat": 32.87982,
+   "lon": -117.23303,
+   "arrive": "3:54 p.m.",
+   "ride_min": 3.3,
+   "ride_m": 325,
+   "inside_min": 12,
+   "offices": [
+    {
+     "unit": "Chemical and Nano Engineering",
+     "room": "240",
+     "grad": 154,
+     "ugrad": 828,
+     "weight": 2.31,
+     "cards": {
+      "300": 6,
+      "350": 8,
+      "400": 8
+     },
+     "emails": [
+      "ne-gradinfo@ucsd.edu",
+      "tbongiovanne@ucsd.edu"
+     ],
+     "hours": "Graduate advising drop-in Mon 1–2pm, Tue 10am–noon by appointment",
+     "note": "Use main office 240 or Graduate Affairs 240A. Teal Bongiovanne is the listed business office assistant.",
+     "blast": [
+      "ne-gradinfo@ucsd.edu",
+      "tbongiovanne@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Structural Engineering",
+     "room": "340",
+     "grad": 209,
+     "ugrad": 930,
+     "weight": 2.83,
+     "cards": {
+      "300": 7,
+      "350": 9,
+      "400": 10
+     },
+     "emails": [
+      "se-sa-grad@ucsd.edu",
+      "lverfaillie@ucsd.edu",
+      "se-sa@ucsd.edu"
+     ],
+     "hours": "In-person graduate advising by appointment Wed/Thu",
+     "note": "Third-floor Student Affairs Suite 340. Business Office is Suite 341. General email in CSV is the Student Affairs inbox.",
+     "blast": [
+      "se-sa-grad@ucsd.edu",
+      "lverfaillie@ucsd.edu",
+      "se-sa@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87982,-117.23303&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Pepper Canyon Hall",
+   "building": "Pepper Canyon Hall",
+   "lat": 32.87835,
+   "lon": -117.23374,
+   "arrive": "4:09 p.m.",
+   "ride_min": 2.8,
+   "ride_m": 247,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Public Health",
+     "room": "2nd floor",
+     "grad": 174,
+     "ugrad": 0,
+     "weight": 1.16,
+     "cards": {
+      "300": 5,
+      "350": 5,
+      "400": 6
+     },
+     "emails": [
+      "mphinfo@health.ucsd.edu",
+      "hsris@health.ucsd.edu",
+      "publichealthjdp@health.ucsd.edu",
+      "biostatistics@health.ucsd.edu",
+      "vsegall@health.ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Verified public location is specifically the UCSD joint doctoral coordinator's office on floor 2. A separate public MPH, Biostatistics, or Public Health PhD office could not be confirmed. General contact is the dean's executive assistant. Room number unverified.",
+     "blast": [
+      "mphinfo@health.ucsd.edu",
+      "hsris@health.ucsd.edu",
+      "publichealthjdp@health.ucsd.edu",
+      "biostatistics@health.ucsd.edu",
+      "vsegall@health.ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87835,-117.23374&travelmode=bicycling"
+  }
+ ]
+}
