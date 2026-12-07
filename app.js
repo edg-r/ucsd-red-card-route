@@ -215,7 +215,7 @@ function renderStats() {
       <h2 class="sec">Sources</h2>
       <ul>${m.sources.map((u, i) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(SOURCE_NAMES[i] || u)}</a></li>`).join("")}</ul>
       <h2 class="sec">Not on this route</h2>
-      <p>${extra.length} offices did not fit today: ${extra.map(o => esc(unitName(o))).join(", ")}. Their cards stay allocated, and they are listed under the route.</p>
+      ${extra.length ? `<p>${extra.length} offices did not fit today: ${extra.map(o => esc(unitName(o))).join(", ")}. Their cards stay allocated, and they are listed under the route.</p>` : "<p>Every central-campus office is on today's route. Scripps Institution of Oceanography is a separate day.</p>"}
       <p>Optional add-on stops, if you have time and cards:</p>
       <ul>${m.optional.map(o => `<li><strong>${esc(plain(o.name))}</strong><br>${esc(o.where)}<br><a href="mailto:${esc(o.email)}">${esc(o.email)}</a></li>`).join("")}</ul>
       <p>Scripps Institution of Oceanography is a separate day.</p>
