@@ -1,4 +1,4 @@
-const CACHE = "rcr-v8", TILES = "rcr-tiles";
+const CACHE = "rcr-v9", TILES = "rcr-tiles";
 const LEAF = "https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.";
 const SHELL = ["./", "index.html", "style.css", "app.js", "route.json", "manifest.webmanifest", "icons/icon-180.png",
   ...["barlow-latin-500", "barlow-latin-700", "barlow-condensed-latin-700", "barlow-latin-ext-500", "barlow-latin-ext-700", "barlow-condensed-latin-ext-700"].map(f => `fonts/${f}-normal.woff2`),
