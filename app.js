@@ -44,10 +44,8 @@ const ABBR = [
 const plain = s => ABBR.reduce((t, [re, to]) => t.replace(re, to), String(s || ""))
   .replace(/Merge with the standard Cognitive Science stop if it is already in the master route\.\s*/, "");
 
-/* Posted office hours that conflict, or nearly conflict, with the Tuesday arrival estimate. */
-const HEADS_UP = {
-  "Public Health": t => `You arrive about ${t}, close to the 4:30 p.m. end of the day.`
-};
+/* Posted office hours that conflict, or nearly conflict, with the arrival estimate. */
+const HEADS_UP = {};
 /* Graduate headcounts for offices that did not fit the route (route.json omits them there). */
 const OVERFLOW_GRAD = {"Latin American Studies": 12, "Theatre and Dance": 42, "Music": 36,
   "Biomedical Sciences Graduate Program": 163, "Medical Scientist Training Program": 0, "Physician Assistant Program": 59, "Astronomy and Astrophysics": 29};
@@ -103,10 +101,10 @@ function renderNext() {
     return;
   }
   if (s.type === "break") {
-    box.innerHTML = `<div class="hero meeting"><p class="hero-when">Next: meeting, 10 a.m. to noon</p>
+    box.innerHTML = `<div class="hero meeting"><p class="hero-when">Next: ${esc(s.when)}</p>
       <h1>${esc(s.name)}</h1><p class="hero-where">${esc(s.building)}</p>
       <div class="actions"><a class="btn go" href="${esc(mapsFor(s))}" target="_blank" rel="noopener">Directions</a>
-      <button type="button" class="btn" data-met>Meeting is over, resume route</button></div></div>`;
+      <button type="button" class="btn" data-met>Lunch and GO GPS done, resume route</button></div></div>`;
     return;
   }
   const left = s.offices.filter(o => !done.has(key(s, o))).reduce((a, o) => a + o.cards[size], 0);
@@ -131,10 +129,10 @@ function renderList() {
   const open = new Set([...document.querySelectorAll("#list details[open]")].map(d => d.dataset.info));
   const nxt = nextUp();
   $("#list").innerHTML = data.stops.map(s => {
-    if (s.type === "break") return `<li class="break"><h3>10 a.m. to noon: ${esc(s.name)}</h3>
+    if (s.type === "break") return `<li class="break"><h3>${esc(s.when)}: ${esc(s.name)}</h3>
       <p>${esc(s.building)}. ${esc(s.note)}</p>
-      <a class="btn" href="${esc(mapsFor(s))}" target="_blank" rel="noopener">Directions to meeting</a>
-      <label><input type="checkbox" data-metbox ${meetingOver() ? "checked" : ""}>Meeting done</label></li>`;
+      <a class="btn" href="${esc(mapsFor(s))}" target="_blank" rel="noopener">Directions</a>
+      <label><input type="checkbox" data-metbox ${meetingOver() ? "checked" : ""}>Lunch and GO GPS done</label></li>`;
     const d = isDone(s);
     return `<li class="stop${d ? " done" : ""}${s === nxt ? " is-next" : ""}" id="stop-${s.n}">
       <div class="stop-head"><span class="num">${s.n}</span>
@@ -189,14 +187,14 @@ function renderStats() {
   ];
   $("#view-stats").innerHTML = `
     <h2 class="page">Done by about ${esc(m.finish)}</h2>
-    <p class="warn">Only ${hrs(buffer)} of slack before offices close at 4:30 p.m. Leave lunch by 2:00 p.m. sharp.</p>
-    <div class="timeline" role="img" aria-label="Of ${hrs(total)}: riding ${m.ride_min} minutes, inside buildings ${m.inside_min} minutes, meeting ${meet} minutes, lunch ${lunch} minutes">
+    <p class="warn">${hrs(buffer)} of buffer before offices close at 4:30 p.m. Leave Robinson by 2:00 p.m.</p>
+    <div class="timeline" role="img" aria-label="Of ${hrs(total)}: riding ${m.ride_min} minutes, inside buildings ${m.inside_min} minutes, lunch and GO GPS ${meet} minutes, slack ${lunch} minutes">
       <i class="k-ride" style="flex:${m.ride_min}"></i><i class="k-in" style="flex:${m.inside_min}"></i><i class="k-meet" style="flex:${meet}"></i><i class="k-lunch" style="flex:${lunch}"></i></div>
     <table class="times">
       <tr><th><span class="swatch k-ride"></span>Riding, ${m.ride_km} kilometers</th><td>${hrs(m.ride_min)}</td></tr>
       <tr><th><span class="swatch k-in"></span>Walking inside buildings</th><td>${hrs(m.inside_min)}</td></tr>
-      <tr><th><span class="swatch k-meet"></span>Committee meeting</th><td>${hrs(meet)}</td></tr>
-      <tr><th><span class="swatch k-lunch"></span>Global Policy and Strategy (GPS) lunch, apart from drops nearby</th><td>${hrs(lunch)}</td></tr>
+      <tr><th><span class="swatch k-meet"></span>Finals Week Lunch and GO GPS meeting</th><td>${hrs(meet)}</td></tr>
+      <tr><th><span class="swatch k-lunch"></span>Slack (waiting before lunch)</th><td>${hrs(lunch)}</td></tr>
       <tr><th>Total, from ${esc(m.start)}</th><td>${hrs(total)}</td></tr>
       <tr><th>Finish, including the ride back</th><td>${esc(m.finish)}</td></tr>
       <tr><th>Buffer before 4:30 p.m.</th><td>${hrs(buffer)}</td></tr>
@@ -261,7 +259,7 @@ function drawMarkers() {
   data.stops.forEach(s => {
     const brk = s.type === "break", d = !brk && isDone(s), is = s === nxt;
     const icon = brk ? pin("meet", "M", is ? 40 : 32) : pin(d ? "done" : is ? "next" : "", s.n, is ? 42 : 30);
-    const body = brk ? `<b>Meeting, 10 a.m. to noon</b><br>${esc(s.building)}`
+    const body = brk ? `<b>${esc(s.when)}: ${esc(s.name)}</b><br>${esc(s.building)}`
       : `<b>${s.n}. ${esc(stopName(s))}</b><br>${esc(timed(s) ? s.arrive : "During lunch")}, drop ${cardsAt(s)} cards`;
     L.marker([s.lat, s.lon], {icon, zIndexOffset: is ? 1000 : brk ? 500 : d ? -100 : 0})
       .bindPopup(`${body}<br><a href="${esc(mapsFor(s))}" target="_blank" rel="noopener">Directions</a>`).addTo(markers);
@@ -309,7 +307,7 @@ function renderGM() {
   const lunch = stops.find(s => s.lunch);
   const am = [data.start, ...rideStops.filter(s => !s.afternoon), breakStop];
   const pm = rideStops.filter(s => s.afternoon);
-  const legs = [...chunks(am).map((c, i) => [`Morning ${i + 1}`, c]), ["Meeting to lunch", [breakStop, lunch]], ...chunks(pm).map((c, i) => [`Afternoon ${i + 1}`, c])];
+  const legs = [...chunks(am).map((c, i) => [`Morning ${i + 1}`, c]), ...(lunch ? [["Meeting to lunch", [breakStop, lunch]]] : []), ...chunks(pm).map((c, i) => [`Afternoon ${i + 1}`, c])];
   // live path: from where you are through the next open stops in this half of the day
   const nx = nextUp();
   let live = [];
