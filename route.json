@@ -1,19 +1,19 @@
 {
  "summary": {
-  "date": "Monday, December 7, 2026",
-  "start": "8:00 a.m. at Price Center",
-  "finish": "4:12 p.m.",
+  "date": "Monday, December 7 (afternoon) and Tuesday, December 8, 2026",
+  "start": "3:00 p.m. at Gildred Latin American Studies",
+  "finish": "4:39 p.m.",
   "overflow": [],
   "breaks": [
    "Finals Week Lunch, Robinson 3106, noon to 1 p.m.",
    "GO GPS meeting, Robinson 1301, 1 to 2 p.m."
   ],
   "am_end": "11:56 a.m.",
-  "ride_min": 126,
-  "ride_km": 10.8,
-  "inside_min": 238,
+  "ride_min": 124,
+  "ride_km": 10.5,
+  "inside_min": 240,
   "n_stops": 29,
-  "n_offices": 40,
+  "n_offices": 39,
   "reserve": {
    "300": 30,
    "350": 35,
@@ -44,3784 +44,194 @@
   ],
   "return_path": [
    [
-    32.87539,
-    -117.24104
+    32.877914,
+    -117.239905
    ],
    [
-    32.8755,
-    -117.24095
+    32.878253,
+    -117.239893
    ],
    [
-    32.8755,
-    -117.2408
+    32.878314,
+    -117.239852
    ],
    [
-    32.8755,
-    -117.2407
+    32.878339,
+    -117.239761
    ],
    [
-    32.8757,
-    -117.2407
+    32.878355,
+    -117.239602
    ],
    [
-    32.87572,
-    -117.24071
+    32.878361,
+    -117.239284
    ],
    [
-    32.87575,
-    -117.24072
+    32.878275,
+    -117.239298
    ],
    [
-    32.87578,
-    -117.24072
+    32.878231,
+    -117.23929
    ],
    [
-    32.87582,
-    -117.24072
+    32.878205,
+    -117.239255
    ],
    [
-    32.87591,
-    -117.24072
+    32.878181,
+    -117.239205
    ],
    [
-    32.87602,
-    -117.24074
+    32.87817,
+    -117.239129
    ],
    [
-    32.87644,
-    -117.24073
+    32.878169,
+    -117.23906
    ],
    [
-    32.87654,
-    -117.24074
+    32.878167,
+    -117.238998
    ],
    [
-    32.87678,
-    -117.24074
+    32.878171,
+    -117.238935
    ],
    [
-    32.8769,
-    -117.24084
+    32.878178,
+    -117.238787
    ],
    [
-    32.87693,
-    -117.24067
+    32.87825,
+    -117.238678
    ],
    [
-    32.87698,
-    -117.24056
+    32.878294,
+    -117.238625
    ],
    [
-    32.87709,
-    -117.24038
+    32.878539,
+    -117.238322
    ],
    [
-    32.87717,
-    -117.24036
-   ],
-   [
-    32.8772,
-    -117.24036
-   ],
-   [
-    32.87728,
-    -117.24046
-   ],
-   [
-    32.87734,
-    -117.24066
-   ],
-   [
-    32.87737,
-    -117.24071
-   ],
-   [
-    32.8774,
-    -117.24074
-   ],
-   [
-    32.87747,
-    -117.24083
-   ],
-   [
-    32.87752,
-    -117.24094
-   ],
-   [
-    32.8777,
-    -117.24105
-   ],
-   [
-    32.87773,
-    -117.24106
-   ],
-   [
-    32.87778,
-    -117.24107
-   ],
-   [
-    32.87783,
-    -117.24106
-   ],
-   [
-    32.8779,
-    -117.241
-   ],
-   [
-    32.87794,
-    -117.24089
-   ],
-   [
-    32.87799,
-    -117.24081
-   ],
-   [
-    32.87803,
-    -117.24078
-   ],
-   [
-    32.87807,
-    -117.24077
-   ],
-   [
-    32.87812,
-    -117.24076
-   ],
-   [
-    32.87823,
-    -117.24074
-   ],
-   [
-    32.87828,
-    -117.24073
-   ],
-   [
-    32.87836,
-    -117.24072
-   ],
-   [
-    32.87857,
-    -117.24072
-   ],
-   [
-    32.87862,
-    -117.24071
-   ],
-   [
-    32.87866,
-    -117.2407
-   ],
-   [
-    32.8787,
-    -117.24066
-   ],
-   [
-    32.87875,
-    -117.2406
-   ],
-   [
-    32.87879,
-    -117.24057
-   ],
-   [
-    32.87884,
-    -117.24054
-   ],
-   [
-    32.87891,
-    -117.24052
-   ],
-   [
-    32.87897,
-    -117.24051
-   ],
-   [
-    32.87907,
-    -117.24051
-   ],
-   [
-    32.87908,
-    -117.24051
-   ],
-   [
-    32.8791,
-    -117.2405
-   ],
-   [
-    32.87914,
-    -117.24046
-   ],
-   [
-    32.87915,
-    -117.24042
-   ],
-   [
-    32.87915,
-    -117.24038
-   ],
-   [
-    32.87907,
-    -117.24022
-   ],
-   [
-    32.87901,
-    -117.24003
-   ],
-   [
-    32.87897,
-    -117.23994
-   ],
-   [
-    32.87892,
-    -117.23985
-   ],
-   [
-    32.87886,
-    -117.23974
-   ],
-   [
-    32.87879,
-    -117.23963
-   ],
-   [
-    32.87868,
-    -117.23949
-   ],
-   [
-    32.87858,
-    -117.23938
-   ],
-   [
-    32.87855,
-    -117.23933
-   ],
-   [
-    32.87852,
-    -117.23928
-   ],
-   [
-    32.8785,
-    -117.23922
-   ],
-   [
-    32.87849,
-    -117.23915
-   ],
-   [
-    32.87848,
-    -117.23905
-   ],
-   [
-    32.87846,
-    -117.23895
-   ],
-   [
-    32.87844,
-    -117.23883
-   ],
-   [
-    32.8784,
-    -117.23877
-   ],
-   [
-    32.87837,
-    -117.23872
-   ],
-   [
-    32.87829,
-    -117.23862
-   ],
-   [
-    32.87854,
-    -117.23832
-   ],
-   [
-    32.87864,
-    -117.23821
+    32.878639,
+    -117.238209
    ],
    [
     32.87877,
-    -117.23804
+    -117.238042
    ],
    [
     32.87904,
-    -117.23775
+    -117.237753
    ],
    [
-    32.87909,
-    -117.2377
+    32.879093,
+    -117.237696
    ],
    [
     32.87916,
-    -117.23762
+    -117.237617
    ],
    [
-    32.87917,
-    -117.23756
+    32.879166,
+    -117.237555
    ],
    [
-    32.87924,
-    -117.23756
+    32.879235,
+    -117.237556
    ],
    [
-    32.87931,
-    -117.23756
+    32.879313,
+    -117.237557
    ],
    [
     32.87935,
-    -117.23751
+    -117.237509
    ],
    [
-    32.8794,
-    -117.23744
+    32.879398,
+    -117.237445
    ],
    [
-    32.8794,
-    -117.23739
+    32.879396,
+    -117.237389
    ],
    [
-    32.87941,
-    -117.23737
+    32.879409,
+    -117.237372
    ],
    [
-    32.87953,
+    32.879529,
     -117.23722
    ],
    [
-    32.87953,
-    -117.23719
+    32.879531,
+    -117.237195
+   ],
+   [
+    32.879555,
+    -117.237167
    ],
    [
     32.87956,
-    -117.23717
+    -117.236812
    ],
    [
     32.87956,
-    -117.23681
+    -117.236794
    ],
    [
-    32.87956,
-    -117.23679
+    32.879601,
+    -117.236795
    ],
    [
-    32.8796,
-    -117.2368
+    32.879627,
+    -117.236787
    ],
    [
-    32.87963,
-    -117.23679
+    32.879659,
+    -117.236765
    ],
    [
-    32.87966,
-    -117.23677
+    32.879679,
+    -117.236734
    ],
    [
-    32.87968,
-    -117.23673
+    32.879692,
+    -117.236696
    ],
    [
-    32.87969,
-    -117.2367
+    32.879696,
+    -117.236639
    ],
    [
-    32.8797,
-    -117.23664
-   ],
-   [
-    32.87986,
-    -117.23664
+    32.879861,
+    -117.236637
    ]
   ],
-  "routing": "Travel times and lines follow real campus paths from OpenStreetMap bike routing (bike lanes and roads; footpaths at walking pace)."
+  "routing": "Travel times and lines follow real campus paths from OpenStreetMap bike routing (bike lanes and roads; footpaths at walking pace).",
+  "tue_finish": "1:29 p.m.",
+  "replanned": true
  },
  "start": {
-  "name": "Price Center (GPSA suite)",
-  "lat": 32.87986,
-  "lon": -117.23652
+  "name": "Gildred Latin American Studies (you are here)",
+  "lat": 32.88557,
+  "lon": -117.24135
  },
  "stops": [
-  {
-   "type": "stop",
-   "name": "Mandeville Center",
-   "building": "Mandeville Center",
-   "lat": 32.87779,
-   "lon": -117.23998,
-   "arrive": "8:04 a.m.",
-   "ride_min": 4.5,
-   "ride_m": 459,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Visual Arts",
-     "room": "216",
-     "grad": 54,
-     "ugrad": 643,
-     "weight": 1.36,
-     "cards": {
-      "300": 5,
-      "350": 6,
-      "400": 6
-     },
-     "emails": [
-      "vis-grad@ucsd.edu",
-      "vis-ug@ucsd.edu"
-     ],
-     "hours": "Mon–Fri 8:30 a.m.–noon and 1–4 p.m. (main office)",
-     "note": "Use main office 216. The contact page lists graduate advising at 227 and the coordinator profile lists 228. Department email is the published student services contact at 216.",
-     "blast": [
-      "vis-grad@ucsd.edu",
-      "vis-ug@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87779,-117.23998&travelmode=bicycling",
-   "path": [
-    [
-     32.87986,
-     -117.23664
-    ],
-    [
-     32.8797,
-     -117.23664
-    ],
-    [
-     32.87969,
-     -117.2367
-    ],
-    [
-     32.87968,
-     -117.23673
-    ],
-    [
-     32.87966,
-     -117.23677
-    ],
-    [
-     32.87963,
-     -117.23679
-    ],
-    [
-     32.8796,
-     -117.2368
-    ],
-    [
-     32.87956,
-     -117.23679
-    ],
-    [
-     32.87956,
-     -117.23681
-    ],
-    [
-     32.87956,
-     -117.23717
-    ],
-    [
-     32.87953,
-     -117.23719
-    ],
-    [
-     32.87953,
-     -117.23722
-    ],
-    [
-     32.87941,
-     -117.23737
-    ],
-    [
-     32.8794,
-     -117.23739
-    ],
-    [
-     32.8794,
-     -117.23744
-    ],
-    [
-     32.87935,
-     -117.23751
-    ],
-    [
-     32.87931,
-     -117.23756
-    ],
-    [
-     32.87924,
-     -117.23756
-    ],
-    [
-     32.87917,
-     -117.23756
-    ],
-    [
-     32.87916,
-     -117.23762
-    ],
-    [
-     32.87909,
-     -117.2377
-    ],
-    [
-     32.87904,
-     -117.23775
-    ],
-    [
-     32.87877,
-     -117.23804
-    ],
-    [
-     32.87864,
-     -117.23821
-    ],
-    [
-     32.87854,
-     -117.23832
-    ],
-    [
-     32.87829,
-     -117.23862
-    ],
-    [
-     32.87825,
-     -117.23868
-    ],
-    [
-     32.87818,
-     -117.23879
-    ],
-    [
-     32.87823,
-     -117.23879
-    ],
-    [
-     32.87827,
-     -117.23881
-    ],
-    [
-     32.87832,
-     -117.23889
-    ],
-    [
-     32.87834,
-     -117.23896
-    ],
-    [
-     32.87836,
-     -117.23902
-    ],
-    [
-     32.87838,
-     -117.23911
-    ],
-    [
-     32.87838,
-     -117.23921
-    ],
-    [
-     32.87836,
-     -117.23928
-    ],
-    [
-     32.87835,
-     -117.2396
-    ],
-    [
-     32.87834,
-     -117.23976
-    ],
-    [
-     32.87831,
-     -117.23985
-    ],
-    [
-     32.87825,
-     -117.23989
-    ],
-    [
-     32.87791,
-     -117.2399
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Mayer Hall Addition",
-   "building": "Mayer Hall Addition",
-   "lat": 32.8754,
-   "lon": -117.23974,
-   "arrive": "8:14 a.m.",
-   "ride_min": 4.4,
-   "ride_m": 604,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Physics",
-     "room": "2551",
-     "grad": 115,
-     "ugrad": 368,
-     "weight": 1.33,
-     "cards": {
-      "300": 5,
-      "350": 6,
-      "400": 6
-     },
-     "emails": [
-      "spoddar@physics.ucsd.edu",
-      "nordesmet@ucsd.edu"
-     ],
-     "hours": "",
-     "note": "Campus directory lists 2551 for Graduate Programs and Urey Hall Addition 112 as the Business Office. The graduate office and general admin contacts are in different buildings.",
-     "blast": [
-      "spoddar@physics.ucsd.edu",
-      "nordesmet@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8754,-117.23974&travelmode=bicycling",
-   "path": [
-    [
-     32.87791,
-     -117.2399
-    ],
-    [
-     32.87825,
-     -117.23989
-    ],
-    [
-     32.87831,
-     -117.23985
-    ],
-    [
-     32.87834,
-     -117.23976
-    ],
-    [
-     32.87835,
-     -117.2396
-    ],
-    [
-     32.87836,
-     -117.23928
-    ],
-    [
-     32.87828,
-     -117.2393
-    ],
-    [
-     32.87823,
-     -117.23929
-    ],
-    [
-     32.87821,
-     -117.23925
-    ],
-    [
-     32.87818,
-     -117.2392
-    ],
-    [
-     32.87817,
-     -117.23913
-    ],
-    [
-     32.87817,
-     -117.23906
-    ],
-    [
-     32.87817,
-     -117.239
-    ],
-    [
-     32.87817,
-     -117.23893
-    ],
-    [
-     32.87818,
-     -117.23879
-    ],
-    [
-     32.87814,
-     -117.23876
-    ],
-    [
-     32.87799,
-     -117.2387
-    ],
-    [
-     32.8775,
-     -117.23856
-    ],
-    [
-     32.87707,
-     -117.23838
-    ],
-    [
-     32.87705,
-     -117.23838
-    ],
-    [
-     32.877,
-     -117.23835
-    ],
-    [
-     32.87696,
-     -117.23846
-    ],
-    [
-     32.87689,
-     -117.23861
-    ],
-    [
-     32.8768,
-     -117.23875
-    ],
-    [
-     32.87671,
-     -117.23886
-    ],
-    [
-     32.8766,
-     -117.23897
-    ],
-    [
-     32.87646,
-     -117.23908
-    ],
-    [
-     32.87634,
-     -117.23913
-    ],
-    [
-     32.87621,
-     -117.23917
-    ],
-    [
-     32.87607,
-     -117.2392
-    ],
-    [
-     32.87601,
-     -117.23921
-    ],
-    [
-     32.87602,
-     -117.23927
-    ],
-    [
-     32.87603,
-     -117.23931
-    ],
-    [
-     32.87615,
-     -117.23955
-    ],
-    [
-     32.87621,
-     -117.2396
-    ],
-    [
-     32.87612,
-     -117.23998
-    ],
-    [
-     32.87594,
-     -117.23986
-    ],
-    [
-     32.87551,
-     -117.23953
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Galbraith Hall",
-   "building": "Galbraith Hall (Revelle)",
-   "lat": 32.87383,
-   "lon": -117.24093,
-   "arrive": "8:26 a.m.",
-   "ride_min": 5.3,
-   "ride_m": 327,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Theatre and Dance",
-     "room": "202",
-     "grad": 42,
-     "ugrad": 155,
-     "weight": 0.52,
-     "cards": {
-      "300": 4,
-      "350": 4,
-      "400": 4
-     },
-     "emails": [
-      "cpcaswell@ucsd.edu"
-     ],
-     "hours": "Mon–Fri 8 a.m.–noon and 1–4:30 p.m. (2022–23 handbook; current hours unverified)",
-     "note": "Main department office. No separately listed general department inbox located.",
-     "blast": [
-      "cpcaswell@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87383,-117.24093&travelmode=bicycling",
-   "path": [
-    [
-     32.87551,
-     -117.23953
-    ],
-    [
-     32.87544,
-     -117.23948
-    ],
-    [
-     32.87534,
-     -117.23942
-    ],
-    [
-     32.87523,
-     -117.23937
-    ],
-    [
-     32.87503,
-     -117.23927
-    ],
-    [
-     32.87503,
-     -117.23938
-    ],
-    [
-     32.87502,
-     -117.23952
-    ],
-    [
-     32.87504,
-     -117.23961
-    ],
-    [
-     32.87504,
-     -117.23978
-    ],
-    [
-     32.87505,
-     -117.23988
-    ],
-    [
-     32.87505,
-     -117.24007
-    ],
-    [
-     32.87505,
-     -117.24025
-    ],
-    [
-     32.87506,
-     -117.24038
-    ],
-    [
-     32.87506,
-     -117.24043
-    ],
-    [
-     32.87504,
-     -117.24046
-    ],
-    [
-     32.87494,
-     -117.24054
-    ],
-    [
-     32.87476,
-     -117.24054
-    ],
-    [
-     32.87476,
-     -117.24062
-    ],
-    [
-     32.87476,
-     -117.24065
-    ],
-    [
-     32.87457,
-     -117.24065
-    ],
-    [
-     32.87457,
-     -117.24061
-    ],
-    [
-     32.87441,
-     -117.24061
-    ],
-    [
-     32.87441,
-     -117.24064
-    ],
-    [
-     32.87438,
-     -117.24064
-    ],
-    [
-     32.87429,
-     -117.24064
-    ],
-    [
-     32.87415,
-     -117.24064
-    ],
-    [
-     32.87412,
-     -117.24061
-    ],
-    [
-     32.87409,
-     -117.24061
-    ],
-    [
-     32.87383,
-     -117.2406
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "York Hall",
-   "building": "York Hall",
-   "lat": 32.87451,
-   "lon": -117.24,
-   "arrive": "8:35 a.m.",
-   "ride_min": 2.8,
-   "ride_m": 200,
-   "inside_min": 8,
-   "offices": [
-    {
-     "unit": "Chemistry & Biochemistry / BMB",
-     "room": "4010",
-     "grad": 296,
-     "ugrad": 1443,
-     "weight": 4.21,
-     "cards": {
-      "300": 9,
-      "350": 11,
-      "400": 13
-     },
-     "emails": [
-      "acresap@ucsd.edu",
-      "jrances@ucsd.edu",
-      "bmb-gradadvising@ucsd.edu",
-      "jrware@ucsd.edu"
-     ],
-     "hours": "Cresap's published fall on-campus schedule Mon/Wed/Thu 7:30am–4pm",
-     "note": "Biochemistry and Molecular Biophysics is a separate department with its own advising inbox. Chemistry's current Student Affairs directory assigns both PhD programs to the same manager in 4010D. A separate public drop-off could not be confirmed.",
-     "blast": [
-      "acresap@ucsd.edu",
-      "jrware@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87451,-117.24&travelmode=bicycling",
-   "path": [
-    [
-     32.87383,
-     -117.2406
-    ],
-    [
-     32.87372,
-     -117.2406
-    ],
-    [
-     32.87371,
-     -117.24041
-    ],
-    [
-     32.87371,
-     -117.24026
-    ],
-    [
-     32.87395,
-     -117.24024
-    ],
-    [
-     32.874,
-     -117.24021
-    ],
-    [
-     32.87402,
-     -117.24015
-    ],
-    [
-     32.87402,
-     -117.23978
-    ],
-    [
-     32.87399,
-     -117.23971
-    ],
-    [
-     32.87395,
-     -117.23964
-    ],
-    [
-     32.87401,
-     -117.23961
-    ],
-    [
-     32.87406,
-     -117.23957
-    ],
-    [
-     32.87422,
-     -117.23963
-    ],
-    [
-     32.87443,
-     -117.23969
-    ],
-    [
-     32.87452,
-     -117.23969
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Center for Neural Circuits & Behavior",
-   "building": "CNCB",
-   "lat": 32.87553,
-   "lon": -117.23837,
-   "arrive": "8:48 a.m.",
-   "ride_min": 5.7,
-   "ride_m": 605,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Neurosciences Graduate Program",
-     "room": "1st floor",
-     "grad": 89,
-     "ugrad": 0,
-     "weight": 0.59,
-     "cards": {
-      "300": 4,
-      "350": 4,
-      "400": 4
-     },
-     "emails": [
-      "neurograd@health.ucsd.edu"
-     ],
-     "hours": "In person Tue–Thu; business hours Mon–Fri 9am–5:30pm",
-     "note": "Program invites drop-ins on in-person days. Room and separate department inbox unverified.",
-     "blast": [
-      "neurograd@health.ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87553,-117.23837&travelmode=bicycling",
-   "path": [
-    [
-     32.87452,
-     -117.23969
-    ],
-    [
-     32.87443,
-     -117.23969
-    ],
-    [
-     32.87422,
-     -117.23963
-    ],
-    [
-     32.87406,
-     -117.23957
-    ],
-    [
-     32.87401,
-     -117.23961
-    ],
-    [
-     32.87395,
-     -117.23964
-    ],
-    [
-     32.87376,
-     -117.23964
-    ],
-    [
-     32.87325,
-     -117.23964
-    ],
-    [
-     32.87313,
-     -117.23963
-    ],
-    [
-     32.87303,
-     -117.23958
-    ],
-    [
-     32.87303,
-     -117.23957
-    ],
-    [
-     32.87298,
-     -117.23952
-    ],
-    [
-     32.87302,
-     -117.23946
-    ],
-    [
-     32.87303,
-     -117.23946
-    ],
-    [
-     32.87311,
-     -117.23929
-    ],
-    [
-     32.87312,
-     -117.23926
-    ],
-    [
-     32.87313,
-     -117.23924
-    ],
-    [
-     32.87321,
-     -117.23912
-    ],
-    [
-     32.8733,
-     -117.23901
-    ],
-    [
-     32.87339,
-     -117.23892
-    ],
-    [
-     32.8735,
-     -117.23883
-    ],
-    [
-     32.87365,
-     -117.23875
-    ],
-    [
-     32.87376,
-     -117.23869
-    ],
-    [
-     32.87388,
-     -117.23859
-    ],
-    [
-     32.87395,
-     -117.23851
-    ],
-    [
-     32.87405,
-     -117.23837
-    ],
-    [
-     32.87407,
-     -117.23834
-    ],
-    [
-     32.87411,
-     -117.23828
-    ],
-    [
-     32.87418,
-     -117.23818
-    ],
-    [
-     32.87422,
-     -117.23812
-    ],
-    [
-     32.87424,
-     -117.23809
-    ],
-    [
-     32.87457,
-     -117.23759
-    ],
-    [
-     32.87463,
-     -117.23765
-    ],
-    [
-     32.87472,
-     -117.23775
-    ],
-    [
-     32.87467,
-     -117.23795
-    ],
-    [
-     32.87517,
-     -117.23816
-    ],
-    [
-     32.87521,
-     -117.23822
-    ],
-    [
-     32.87525,
-     -117.23825
-    ],
-    [
-     32.87525,
-     -117.23822
-    ],
-    [
-     32.87527,
-     -117.23818
-    ],
-    [
-     32.87533,
-     -117.23812
-    ],
-    [
-     32.87536,
-     -117.23805
-    ],
-    [
-     32.87538,
-     -117.23798
-    ],
-    [
-     32.87542,
-     -117.23811
-    ],
-    [
-     32.87545,
-     -117.23815
-    ],
-    [
-     32.87549,
-     -117.23816
-    ],
-    [
-     32.87554,
-     -117.23817
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Skaggs Pharmacy",
-   "building": "Skaggs Pharmaceutical Sciences Bldg",
-   "lat": 32.87422,
-   "lon": -117.23571,
-   "arrive": "8:59 a.m.",
-   "ride_min": 4.4,
-   "ride_m": 359,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Skaggs School of Pharmacy",
-     "room": "1st floor",
-     "grad": 316,
-     "ugrad": 0,
-     "weight": 2.1,
-     "cards": {
-      "300": 6,
-      "350": 7,
-      "400": 8
-     },
-     "emails": [
-      "sspps-studentaffairs@health.ucsd.edu",
-      "pharmd@health.ucsd.edu",
-      "ddpm@ucsd.edu",
-      "pharmacy@ucsd.edu"
-     ],
-     "hours": "",
-     "note": "The Pharmacy school academically manages the Drug Development and Product Management MS. Extended Studies administers advising. A current separate physical program office and Student Affairs room number could not be confirmed. The joint PhD uses the Biomedical Sciences office.",
-     "blast": [
-      "sspps-studentaffairs@health.ucsd.edu",
-      "pharmacy@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87422,-117.23571&travelmode=bicycling",
-   "path": [
-    [
-     32.87554,
-     -117.23817
-    ],
-    [
-     32.87549,
-     -117.23816
-    ],
-    [
-     32.87545,
-     -117.23815
-    ],
-    [
-     32.87542,
-     -117.23811
-    ],
-    [
-     32.87538,
-     -117.23798
-    ],
-    [
-     32.87542,
-     -117.23781
-    ],
-    [
-     32.8754,
-     -117.23772
-    ],
-    [
-     32.87533,
-     -117.23756
-    ],
-    [
-     32.87525,
-     -117.23744
-    ],
-    [
-     32.87519,
-     -117.23735
-    ],
-    [
-     32.87514,
-     -117.23731
-    ],
-    [
-     32.87495,
-     -117.23726
-    ],
-    [
-     32.87488,
-     -117.23723
-    ],
-    [
-     32.87484,
-     -117.23721
-    ],
-    [
-     32.87483,
-     -117.2372
-    ],
-    [
-     32.87482,
-     -117.2372
-    ],
-    [
-     32.87476,
-     -117.23719
-    ],
-    [
-     32.87478,
-     -117.23706
-    ],
-    [
-     32.87478,
-     -117.2368
-    ],
-    [
-     32.87478,
-     -117.23674
-    ],
-    [
-     32.87478,
-     -117.2366
-    ],
-    [
-     32.87478,
-     -117.23653
-    ],
-    [
-     32.87478,
-     -117.23645
-    ],
-    [
-     32.87479,
-     -117.23613
-    ],
-    [
-     32.87479,
-     -117.23609
-    ],
-    [
-     32.87479,
-     -117.23603
-    ],
-    [
-     32.87479,
-     -117.2359
-    ],
-    [
-     32.87479,
-     -117.23586
-    ],
-    [
-     32.87479,
-     -117.23558
-    ],
-    [
-     32.87474,
-     -117.23558
-    ],
-    [
-     32.87422,
-     -117.23557
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Biomedical Sciences Building",
-   "building": "BSB",
-   "lat": 32.87565,
-   "lon": -117.23616,
-   "arrive": "9:09 a.m.",
-   "ride_min": 4.1,
-   "ride_m": 229,
-   "inside_min": 8,
-   "offices": [
-    {
-     "unit": "Biomedical Sciences Graduate Program",
-     "room": "5008",
-     "grad": 163,
-     "ugrad": 0,
-     "weight": 1.08,
-     "cards": {
-      "300": 5,
-      "350": 5,
-      "400": 6
-     },
-     "emails": [
-      "biomedsci@ucsd.edu"
-     ],
-     "hours": "",
-     "note": "Program inbox is the public general contact. Separate department inbox unverified.",
-     "blast": [
-      "biomedsci@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87565,-117.23616&travelmode=bicycling",
-   "path": [
-    [
-     32.87422,
-     -117.23557
-    ],
-    [
-     32.87474,
-     -117.23558
-    ],
-    [
-     32.87479,
-     -117.23558
-    ],
-    [
-     32.87484,
-     -117.23558
-    ],
-    [
-     32.87487,
-     -117.23558
-    ],
-    [
-     32.87496,
-     -117.23557
-    ],
-    [
-     32.87503,
-     -117.23555
-    ],
-    [
-     32.87514,
-     -117.23549
-    ],
-    [
-     32.8752,
-     -117.23544
-    ],
-    [
-     32.87525,
-     -117.23538
-    ],
-    [
-     32.87528,
-     -117.23533
-    ],
-    [
-     32.87543,
-     -117.2354
-    ],
-    [
-     32.87544,
-     -117.23549
-    ],
-    [
-     32.87544,
-     -117.23568
-    ],
-    [
-     32.87544,
-     -117.23569
-    ],
-    [
-     32.87545,
-     -117.2357
-    ],
-    [
-     32.87546,
-     -117.23571
-    ],
-    [
-     32.87546,
-     -117.23572
-    ],
-    [
-     32.87546,
-     -117.23573
-    ],
-    [
-     32.87545,
-     -117.23574
-    ],
-    [
-     32.87549,
-     -117.23578
-    ],
-    [
-     32.87554,
-     -117.2358
-    ],
-    [
-     32.87562,
-     -117.23579
-    ],
-    [
-     32.8757,
-     -117.23579
-    ],
-    [
-     32.87575,
-     -117.23581
-    ],
-    [
-     32.8758,
-     -117.23582
-    ],
-    [
-     32.8758,
-     -117.23594
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Medical Teaching Facility",
-   "building": "MTF",
-   "lat": 32.87594,
-   "lon": -117.23543,
-   "arrive": "9:18 a.m.",
-   "ride_min": 1.0,
-   "ride_m": 48,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Medical Scientist Training Program",
-     "room": "182",
-     "grad": 0,
-     "ugrad": 0,
-     "weight": 0.0,
-     "cards": {
-      "300": 3,
-      "350": 3,
-      "400": 3
-     },
-     "emails": [
-      "mstp@health.ucsd.edu"
-     ],
-     "hours": "",
-     "note": "Distinct doctoral research program office serving the dual-degree track. Standalone Medicine MD excluded.",
-     "blast": [
-      "mstp@health.ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87594,-117.23543&travelmode=bicycling",
-   "path": [
-    [
-     32.8758,
-     -117.23594
-    ],
-    [
-     32.8758,
-     -117.23582
-    ],
-    [
-     32.87581,
-     -117.23549
-    ],
-    [
-     32.87581,
-     -117.23543
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Medical Education & Telemedicine",
-   "building": "MET",
-   "lat": 32.87532,
-   "lon": -117.23474,
-   "arrive": "9:27 a.m.",
-   "ride_min": 3.4,
-   "ride_m": 177,
-   "inside_min": 8,
-   "offices": [
-    {
-     "unit": "Physician Assistant Program",
-     "room": "330.04",
-     "grad": 59,
-     "ugrad": 0,
-     "weight": 0.39,
-     "cards": {
-      "300": 4,
-      "350": 4,
-      "400": 4
-     },
-     "emails": [
-      "paeducation@ucsd.edu"
-     ],
-     "hours": "",
-     "note": "Catalog lists the program suite and specifies advising is for enrolled learners. Walk-in drop-off access and staff coordinator unverified.",
-     "blast": [
-      "paeducation@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87532,-117.23474&travelmode=bicycling",
-   "path": [
-    [
-     32.87581,
-     -117.23543
-    ],
-    [
-     32.87581,
-     -117.23539
-    ],
-    [
-     32.87581,
-     -117.23507
-    ],
-    [
-     32.87583,
-     -117.23429
-    ],
-    [
-     32.8758,
-     -117.23429
-    ],
-    [
-     32.87563,
-     -117.23429
-    ],
-    [
-     32.87562,
-     -117.23445
-    ],
-    [
-     32.87532,
-     -117.23445
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Conrad Prebys Music Center",
-   "building": "Prebys Music Center",
-   "lat": 32.87804,
-   "lon": -117.23467,
-   "arrive": "9:41 a.m.",
-   "ride_min": 5.9,
-   "ride_m": 387,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Music",
-     "room": "197 (main office 192)",
-     "grad": 36,
-     "ugrad": 105,
-     "weight": 0.4,
-     "cards": {
-      "300": 4,
-      "350": 4,
-      "400": 4
-     },
-     "emails": [
-      "mus-grad@ucsd.edu",
-      "garellano@ucsd.edu"
-     ],
-     "hours": "Mon–Fri 7:30 a.m.–3:30 p.m. (graduate office)",
-     "note": "Main department office is room 192. The catalog lists Comparative Studies in Language, Society, and Culture under Music at an older Mandeville address and directs applicants to their home departments. A current separate staffed office could not be verified.",
-     "blast": [
-      "mus-grad@ucsd.edu",
-      "garellano@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87804,-117.23467&travelmode=bicycling",
-   "path": [
-    [
-     32.87532,
-     -117.23445
-    ],
-    [
-     32.87562,
-     -117.23445
-    ],
-    [
-     32.87563,
-     -117.23429
-    ],
-    [
-     32.8758,
-     -117.23429
-    ],
-    [
-     32.87583,
-     -117.23429
-    ],
-    [
-     32.8759,
-     -117.23431
-    ],
-    [
-     32.87599,
-     -117.23435
-    ],
-    [
-     32.87608,
-     -117.23441
-    ],
-    [
-     32.87614,
-     -117.23448
-    ],
-    [
-     32.87621,
-     -117.23458
-    ],
-    [
-     32.87628,
-     -117.23447
-    ],
-    [
-     32.87636,
-     -117.2344
-    ],
-    [
-     32.87639,
-     -117.23438
-    ],
-    [
-     32.8764,
-     -117.23435
-    ],
-    [
-     32.87643,
-     -117.23431
-    ],
-    [
-     32.87645,
-     -117.23427
-    ],
-    [
-     32.87647,
-     -117.23423
-    ],
-    [
-     32.8765,
-     -117.23425
-    ],
-    [
-     32.87656,
-     -117.23425
-    ],
-    [
-     32.87674,
-     -117.23422
-    ],
-    [
-     32.87673,
-     -117.23408
-    ],
-    [
-     32.87681,
-     -117.23407
-    ],
-    [
-     32.87688,
-     -117.23406
-    ],
-    [
-     32.87691,
-     -117.23405
-    ],
-    [
-     32.87696,
-     -117.23405
-    ],
-    [
-     32.87706,
-     -117.23405
-    ],
-    [
-     32.87707,
-     -117.23417
-    ],
-    [
-     32.87714,
-     -117.23418
-    ],
-    [
-     32.87745,
-     -117.23424
-    ],
-    [
-     32.87759,
-     -117.23426
-    ],
-    [
-     32.87763,
-     -117.23427
-    ],
-    [
-     32.87766,
-     -117.23427
-    ],
-    [
-     32.87769,
-     -117.23427
-    ],
-    [
-     32.878,
-     -117.23433
-    ],
-    [
-     32.87797,
-     -117.2346
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Pepper Canyon Hall",
-   "building": "Pepper Canyon Hall",
-   "lat": 32.87835,
-   "lon": -117.23374,
-   "arrive": "9:51 a.m.",
-   "ride_min": 3.7,
-   "ride_m": 176,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Public Health",
-     "room": "2nd floor",
-     "grad": 174,
-     "ugrad": 0,
-     "weight": 1.16,
-     "cards": {
-      "300": 5,
-      "350": 5,
-      "400": 6
-     },
-     "emails": [
-      "mphinfo@health.ucsd.edu",
-      "hsris@health.ucsd.edu",
-      "publichealthjdp@health.ucsd.edu",
-      "biostatistics@health.ucsd.edu",
-      "vsegall@health.ucsd.edu"
-     ],
-     "hours": "",
-     "note": "Verified public location is specifically the UCSD joint doctoral coordinator's office on floor 2. A separate public MPH, Biostatistics, or Public Health PhD office could not be confirmed. General contact is the dean's executive assistant. Room number unverified.",
-     "blast": [
-      "mphinfo@health.ucsd.edu",
-      "vsegall@health.ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87835,-117.23374&travelmode=bicycling",
-   "path": [
-    [
-     32.87797,
-     -117.2346
-    ],
-    [
-     32.878,
-     -117.23433
-    ],
-    [
-     32.87821,
-     -117.23438
-    ],
-    [
-     32.87825,
-     -117.23444
-    ],
-    [
-     32.87835,
-     -117.23445
-    ],
-    [
-     32.87845,
-     -117.23442
-    ],
-    [
-     32.8785,
-     -117.23443
-    ],
-    [
-     32.87851,
-     -117.23441
-    ],
-    [
-     32.87854,
-     -117.23434
-    ],
-    [
-     32.87859,
-     -117.23434
-    ],
-    [
-     32.87861,
-     -117.23424
-    ],
-    [
-     32.87861,
-     -117.23422
-    ],
-    [
-     32.87864,
-     -117.23399
-    ],
-    [
-     32.87857,
-     -117.23398
-    ],
-    [
-     32.87857,
-     -117.23398
-    ],
-    [
-     32.87841,
-     -117.23394
-    ],
-    [
-     32.87842,
-     -117.23387
-    ],
-    [
-     32.87833,
-     -117.23386
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Structural & Materials Engineering",
-   "building": "SME",
-   "lat": 32.87982,
-   "lon": -117.23303,
-   "arrive": "10:00 a.m.",
-   "ride_min": 3.5,
-   "ride_m": 314,
-   "inside_min": 12,
-   "offices": [
-    {
-     "unit": "Chemical and Nano Engineering",
-     "room": "240",
-     "grad": 154,
-     "ugrad": 828,
-     "weight": 2.31,
-     "cards": {
-      "300": 6,
-      "350": 8,
-      "400": 8
-     },
-     "emails": [
-      "ne-gradinfo@ucsd.edu",
-      "tbongiovanne@ucsd.edu"
-     ],
-     "hours": "Graduate advising drop-in Mon 1–2pm, Tue 10am–noon by appointment",
-     "note": "Use main office 240 or Graduate Affairs 240A. Teal Bongiovanne is the listed business office assistant.",
-     "blast": [
-      "ne-gradinfo@ucsd.edu",
-      "tbongiovanne@ucsd.edu"
-     ]
-    },
-    {
-     "unit": "Structural Engineering",
-     "room": "340",
-     "grad": 209,
-     "ugrad": 930,
-     "weight": 2.83,
-     "cards": {
-      "300": 7,
-      "350": 9,
-      "400": 10
-     },
-     "emails": [
-      "se-sa-grad@ucsd.edu",
-      "lverfaillie@ucsd.edu",
-      "se-sa@ucsd.edu"
-     ],
-     "hours": "In-person graduate advising by appointment Wed/Thu",
-     "note": "Third-floor Student Affairs Suite 340. Business Office is Suite 341. General email in CSV is the Student Affairs inbox.",
-     "blast": [
-      "se-sa-grad@ucsd.edu",
-      "se-sa@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87982,-117.23303&travelmode=bicycling",
-   "path": [
-    [
-     32.87833,
-     -117.23386
-    ],
-    [
-     32.87842,
-     -117.23387
-    ],
-    [
-     32.87841,
-     -117.23394
-    ],
-    [
-     32.87857,
-     -117.23398
-    ],
-    [
-     32.87857,
-     -117.23398
-    ],
-    [
-     32.87864,
-     -117.23399
-    ],
-    [
-     32.87861,
-     -117.23422
-    ],
-    [
-     32.87861,
-     -117.23424
-    ],
-    [
-     32.87865,
-     -117.23435
-    ],
-    [
-     32.87871,
-     -117.23435
-    ],
-    [
-     32.87878,
-     -117.23437
-    ],
-    [
-     32.87938,
-     -117.23449
-    ],
-    [
-     32.87942,
-     -117.2345
-    ],
-    [
-     32.87949,
-     -117.23451
-    ],
-    [
-     32.8795,
-     -117.23444
-    ],
-    [
-     32.87958,
-     -117.23389
-    ],
-    [
-     32.8796,
-     -117.23379
-    ],
-    [
-     32.87961,
-     -117.23371
-    ],
-    [
-     32.87962,
-     -117.23362
-    ],
-    [
-     32.8797,
-     -117.23301
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "SERF",
-   "building": "Science & Engineering Research Facility",
-   "lat": 32.87961,
-   "lon": -117.23503,
-   "arrive": "10:15 a.m.",
-   "ride_min": 2.6,
-   "ride_m": 191,
-   "inside_min": 8,
-   "offices": [
-    {
-     "unit": "Astronomy and Astrophysics",
-     "room": "322",
-     "grad": 29,
-     "ugrad": 152,
-     "weight": 0.43,
-     "cards": {
-      "300": 4,
-      "350": 4,
-      "400": 4
-     },
-     "emails": [
-      "astrophd-inquiry@ucsd.edu",
-      "AstroAdmin@ucsd.edu"
-     ],
-     "hours": "Business office Mon–Fri 10am–3:30pm; Student Affairs in person Mon/Tue/Thu/Fri",
-     "note": "Separate department and Student Affairs office on floor 3. Staff graduate coordinator unverified. Pat Diamond is the faculty point of contact.",
-     "blast": [
-      "astrophd-inquiry@ucsd.edu",
-      "AstroAdmin@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87961,-117.23503&travelmode=bicycling",
-   "path": [
-    [
-     32.8797,
-     -117.23301
-    ],
-    [
-     32.87962,
-     -117.23362
-    ],
-    [
-     32.87961,
-     -117.23371
-    ],
-    [
-     32.8796,
-     -117.23379
-    ],
-    [
-     32.87958,
-     -117.23389
-    ],
-    [
-     32.8795,
-     -117.23444
-    ],
-    [
-     32.87954,
-     -117.23449
-    ],
-    [
-     32.87953,
-     -117.23462
-    ],
-    [
-     32.87948,
-     -117.23501
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Halıcıoğlu Data Science Institute",
-   "building": "HDSI",
-   "lat": 32.88056,
-   "lon": -117.23381,
-   "arrive": "10:27 a.m.",
-   "ride_min": 4.3,
-   "ride_m": 394,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Data Science (HDSI)",
-     "room": "110",
-     "grad": 463,
-     "ugrad": 1301,
-     "weight": 5.09,
-     "cards": {
-      "300": 11,
-      "350": 13,
-      "400": 15
-     },
-     "emails": [
-      "dscgradinfo@ucsd.edu",
-      "mas-dse@ucsd.edu",
-      "yvwu@ucsd.edu",
-      "hsdsc@ucsd.edu"
-     ],
-     "hours": "",
-     "note": "Graduate advising room 110. Yvonne Wu's staff listing gives HDSI 212 for the Data Science and Engineering MAS. Live school profile identifies the new host, while some catalog/engineering pages still list the former engineering relationship.",
-     "blast": [
-      "dscgradinfo@ucsd.edu",
-      "hsdsc@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88056,-117.23381&travelmode=bicycling",
-   "path": [
-    [
-     32.87948,
-     -117.23501
-    ],
-    [
-     32.87942,
-     -117.23539
-    ],
-    [
-     32.87944,
-     -117.23539
-    ],
-    [
-     32.87944,
-     -117.23541
-    ],
-    [
-     32.88008,
-     -117.23553
-    ],
-    [
-     32.88015,
-     -117.23553
-    ],
-    [
-     32.88015,
-     -117.23535
-    ],
-    [
-     32.88014,
-     -117.23525
-    ],
-    [
-     32.88013,
-     -117.23498
-    ],
-    [
-     32.88013,
-     -117.23481
-    ],
-    [
-     32.88012,
-     -117.23475
-    ],
-    [
-     32.88012,
-     -117.23471
-    ],
-    [
-     32.88009,
-     -117.23394
-    ],
-    [
-     32.88009,
-     -117.23362
-    ],
-    [
-     32.88014,
-     -117.23362
-    ],
-    [
-     32.88014,
-     -117.23372
-    ],
-    [
-     32.88015,
-     -117.23388
-    ],
-    [
-     32.88016,
-     -117.23397
-    ],
-    [
-     32.88045,
-     -117.23397
-    ],
-    [
-     32.88046,
-     -117.23401
-    ],
-    [
-     32.88062,
-     -117.234
-    ],
-    [
-     32.88063,
-     -117.23398
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Engineering Building Unit II",
-   "building": "EBU II",
-   "lat": 32.88116,
-   "lon": -117.23302,
-   "arrive": "10:36 a.m.",
-   "ride_min": 3.2,
-   "ride_m": 152,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Mechanical & Aerospace Eng. / Materials Science",
-     "room": "1st floor Student Affairs",
-     "grad": 523,
-     "ugrad": 1162,
-     "weight": 5.28,
-     "cards": {
-      "300": 11,
-      "350": 13,
-      "400": 16
-     },
-     "emails": [
-      "mae-gradadvising@ucsd.edu",
-      "mats-advising@ucsd.edu",
-      "coseadvising@ucsd.edu",
-      "aalpaslan@ucsd.edu"
-     ],
-     "hours": "Student Affairs Mon–Fri 8am–noon and 1–4pm; graduate advising by appointment in person",
-     "note": "Materials Science and Engineering explicitly uses shared MAE/MATS Student Affairs. Convergent Systems Engineering is housed in MAE in partnership with Rady and Engineering Executive Education. MAE general contact is the Student Affairs director. Suite number unverified.",
-     "blast": [
-      "mae-gradadvising@ucsd.edu",
-      "aalpaslan@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88116,-117.23302&travelmode=bicycling",
-   "path": [
-    [
-     32.88063,
-     -117.23398
-    ],
-    [
-     32.88063,
-     -117.23398
-    ],
-    [
-     32.88066,
-     -117.23397
-    ],
-    [
-     32.88068,
-     -117.23394
-    ],
-    [
-     32.8809,
-     -117.23394
-    ],
-    [
-     32.88091,
-     -117.23393
-    ],
-    [
-     32.881,
-     -117.23393
-    ],
-    [
-     32.88102,
-     -117.23394
-    ],
-    [
-     32.88102,
-     -117.23382
-    ],
-    [
-     32.881,
-     -117.23378
-    ],
-    [
-     32.8808,
-     -117.23352
-    ],
-    [
-     32.88095,
-     -117.23334
-    ],
-    [
-     32.88096,
-     -117.23333
-    ],
-    [
-     32.881,
-     -117.23333
-    ],
-    [
-     32.881,
-     -117.23333
-    ],
-    [
-     32.88118,
-     -117.23311
-    ],
-    [
-     32.88118,
-     -117.23311
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "CSE Building",
-   "building": "CSE Building",
-   "lat": 32.88187,
-   "lon": -117.23348,
-   "arrive": "10:44 a.m.",
-   "ride_min": 2.1,
-   "ride_m": 92,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Computer Science and Engineering",
-     "room": "1200",
-     "grad": 1126,
-     "ugrad": 1791,
-     "weight": 10.26,
-     "cards": {
-      "300": 18,
-      "350": 23,
-      "400": 28
-     },
-     "emails": [
-      "cse-phd-advisors@ucsd.edu",
-      "cse-ms-advisors@ucsd.edu",
-      "cse-grad-wes@ucsd.edu"
-     ],
-     "hours": "Advising hours vary by published calendar",
-     "note": "Use first-floor west-wing Student Affairs. Wireless Embedded Systems uses the CSE master's advising office. The CSE site has a renovation notice, and the active advising page still lists room 1200. General department inbox unverified.",
-     "blast": [
-      "cse-phd-advisors@ucsd.edu",
-      "cse-ms-advisors@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88187,-117.23348&travelmode=bicycling",
-   "path": [
-    [
-     32.88118,
-     -117.23311
-    ],
-    [
-     32.88136,
-     -117.23332
-    ],
-    [
-     32.88138,
-     -117.23333
-    ],
-    [
-     32.88142,
-     -117.23334
-    ],
-    [
-     32.88143,
-     -117.23335
-    ],
-    [
-     32.88148,
-     -117.23341
-    ],
-    [
-     32.88156,
-     -117.23341
-    ],
-    [
-     32.88162,
-     -117.23345
-    ],
-    [
-     32.88171,
-     -117.23335
-    ],
-    [
-     32.88176,
-     -117.23341
-    ],
-    [
-     32.88179,
-     -117.23346
-    ],
-    [
-     32.88182,
-     -117.23349
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Jacobs Hall",
-   "building": "Jacobs Hall (EBU I)",
-   "lat": 32.88166,
-   "lon": -117.23528,
-   "arrive": "10:56 a.m.",
-   "ride_min": 5.5,
-   "ride_m": 250,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Electrical and Computer Engineering",
-     "room": "2700",
-     "grad": 871,
-     "ugrad": 1321,
-     "weight": 7.83,
-     "cards": {
-      "300": 15,
-      "350": 18,
-      "400": 22
-     },
-     "emails": [
-      "ecemsadvising@ucsd.edu"
-     ],
-     "hours": "Walk-ins welcome; see Student Affairs calendars for hours",
-     "note": "Graduate Student Affairs suite on floor 2. General department email unverified.",
-     "blast": [
-      "ecemsadvising@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88166,-117.23528&travelmode=bicycling",
-   "path": [
-    [
-     32.88182,
-     -117.23349
-    ],
-    [
-     32.88179,
-     -117.23346
-    ],
-    [
-     32.88176,
-     -117.23341
-    ],
-    [
-     32.88171,
-     -117.23335
-    ],
-    [
-     32.88162,
-     -117.23345
-    ],
-    [
-     32.88155,
-     -117.23354
-    ],
-    [
-     32.8815,
-     -117.2336
-    ],
-    [
-     32.88142,
-     -117.2337
-    ],
-    [
-     32.88134,
-     -117.23379
-    ],
-    [
-     32.88132,
-     -117.23381
-    ],
-    [
-     32.88132,
-     -117.23385
-    ],
-    [
-     32.88129,
-     -117.23389
-    ],
-    [
-     32.88129,
-     -117.2341
-    ],
-    [
-     32.88129,
-     -117.23418
-    ],
-    [
-     32.88129,
-     -117.23462
-    ],
-    [
-     32.88129,
-     -117.23494
-    ],
-    [
-     32.88128,
-     -117.23517
-    ],
-    [
-     32.88132,
-     -117.23517
-    ],
-    [
-     32.88136,
-     -117.23517
-    ],
-    [
-     32.88136,
-     -117.23518
-    ],
-    [
-     32.88136,
-     -117.23522
-    ],
-    [
-     32.88137,
-     -117.23522
-    ],
-    [
-     32.88137,
-     -117.23516
-    ],
-    [
-     32.88139,
-     -117.23516
-    ],
-    [
-     32.88139,
-     -117.23521
-    ],
-    [
-     32.88139,
-     -117.23522
-    ],
-    [
-     32.8814,
-     -117.23522
-    ],
-    [
-     32.8814,
-     -117.23519
-    ],
-    [
-     32.8815,
-     -117.23519
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Powell-Focht Bioengineering Hall",
-   "building": "Powell-Focht Hall",
-   "lat": 32.88162,
-   "lon": -117.23436,
-   "arrive": "11:06 a.m.",
-   "ride_min": 4.2,
-   "ride_m": 155,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Bioengineering + Bioinformatics (BISB)",
-     "room": "Suite 141",
-     "grad": 488,
-     "ugrad": 581,
-     "weight": 4.14,
-     "cards": {
-      "300": 9,
-      "350": 11,
-      "400": 13
-     },
-     "emails": [
-      "be-gradinfo@ucsd.edu",
-      "svn001@ucsd.edu"
-     ],
-     "hours": "Graduate open advising via Zoom only, dates shared by email",
-     "note": "Use the Student Affairs entrance in Suite 141. General email is the Director of Student Affairs.",
-     "blast": [
-      "be-gradinfo@ucsd.edu",
-      "svn001@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88162,-117.23436&travelmode=bicycling",
-   "path": [
-    [
-     32.8815,
-     -117.23519
-    ],
-    [
-     32.8814,
-     -117.23519
-    ],
-    [
-     32.8814,
-     -117.23522
-    ],
-    [
-     32.88139,
-     -117.23522
-    ],
-    [
-     32.88139,
-     -117.23521
-    ],
-    [
-     32.88139,
-     -117.23516
-    ],
-    [
-     32.88137,
-     -117.23516
-    ],
-    [
-     32.88137,
-     -117.23522
-    ],
-    [
-     32.88136,
-     -117.23522
-    ],
-    [
-     32.88136,
-     -117.23518
-    ],
-    [
-     32.88136,
-     -117.23517
-    ],
-    [
-     32.88132,
-     -117.23517
-    ],
-    [
-     32.88128,
-     -117.23517
-    ],
-    [
-     32.88129,
-     -117.23494
-    ],
-    [
-     32.88129,
-     -117.23462
-    ],
-    [
-     32.88133,
-     -117.23462
-    ],
-    [
-     32.88154,
-     -117.23462
-    ],
-    [
-     32.88171,
-     -117.23463
-    ],
-    [
-     32.88171,
-     -117.23447
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Media Center & Communication",
-   "building": "MCC",
-   "lat": 32.88149,
-   "lon": -117.24026,
-   "arrive": "11:18 a.m.",
-   "ride_min": 5.7,
-   "ride_m": 810,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Communication",
-     "room": "124C",
-     "grad": 41,
-     "ugrad": 638,
-     "weight": 1.26,
-     "cards": {
-      "300": 5,
-      "350": 5,
-      "400": 6
-     },
-     "emails": [
-      "commgradadvising@ucsd.edu",
-      "acelada@ucsd.edu",
-      "communication@ucsd.edu"
-     ],
-     "hours": "",
-     "note": "MCC 124C is the verified undergraduate advising office and a fallback for routing cards. Graduate coordinator room and main reception room are unverified. Department email is the published feedback contact. Science Studies uses the home department. Current office hours unpublished.",
-     "blast": [
-      "commgradadvising@ucsd.edu",
-      "communication@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88149,-117.24026&travelmode=bicycling",
-   "path": [
-    [
-     32.88171,
-     -117.23447
-    ],
-    [
-     32.88171,
-     -117.23463
-    ],
-    [
-     32.88178,
-     -117.23474
-    ],
-    [
-     32.88196,
-     -117.23496
-    ],
-    [
-     32.88204,
-     -117.23506
-    ],
-    [
-     32.88231,
-     -117.23537
-    ],
-    [
-     32.88259,
-     -117.23571
-    ],
-    [
-     32.88265,
-     -117.23575
-    ],
-    [
-     32.88271,
-     -117.23578
-    ],
-    [
-     32.88276,
-     -117.23579
-    ],
-    [
-     32.88282,
-     -117.2358
-    ],
-    [
-     32.88282,
-     -117.23593
-    ],
-    [
-     32.88282,
-     -117.23606
-    ],
-    [
-     32.88284,
-     -117.2362
-    ],
-    [
-     32.88287,
-     -117.23633
-    ],
-    [
-     32.88329,
-     -117.2376
-    ],
-    [
-     32.88333,
-     -117.2377
-    ],
-    [
-     32.88336,
-     -117.23786
-    ],
-    [
-     32.88341,
-     -117.23808
-    ],
-    [
-     32.88343,
-     -117.23832
-    ],
-    [
-     32.88343,
-     -117.23839
-    ],
-    [
-     32.88343,
-     -117.23849
-    ],
-    [
-     32.88343,
-     -117.23852
-    ],
-    [
-     32.88343,
-     -117.23856
-    ],
-    [
-     32.88343,
-     -117.23862
-    ],
-    [
-     32.88343,
-     -117.23871
-    ],
-    [
-     32.88343,
-     -117.23875
-    ],
-    [
-     32.88343,
-     -117.23905
-    ],
-    [
-     32.88339,
-     -117.23906
-    ],
-    [
-     32.88334,
-     -117.23909
-    ],
-    [
-     32.8833,
-     -117.2391
-    ],
-    [
-     32.88326,
-     -117.2391
-    ],
-    [
-     32.88321,
-     -117.23908
-    ],
-    [
-     32.88308,
-     -117.23904
-    ],
-    [
-     32.88305,
-     -117.23904
-    ],
-    [
-     32.88301,
-     -117.23904
-    ],
-    [
-     32.88297,
-     -117.23905
-    ],
-    [
-     32.88294,
-     -117.23908
-    ],
-    [
-     32.88284,
-     -117.23915
-    ],
-    [
-     32.8828,
-     -117.23917
-    ],
-    [
-     32.88276,
-     -117.23918
-    ],
-    [
-     32.88269,
-     -117.23919
-    ],
-    [
-     32.8824,
-     -117.23922
-    ],
-    [
-     32.88233,
-     -117.23923
-    ],
-    [
-     32.88224,
-     -117.23924
-    ],
-    [
-     32.88218,
-     -117.23925
-    ],
-    [
-     32.88213,
-     -117.23925
-    ],
-    [
-     32.88209,
-     -117.23924
-    ],
-    [
-     32.88203,
-     -117.23923
-    ],
-    [
-     32.88199,
-     -117.23921
-    ],
-    [
-     32.88195,
-     -117.2392
-    ],
-    [
-     32.88192,
-     -117.23919
-    ],
-    [
-     32.88189,
-     -117.23918
-    ],
-    [
-     32.88187,
-     -117.23919
-    ],
-    [
-     32.88184,
-     -117.23919
-    ],
-    [
-     32.88161,
-     -117.23936
-    ],
-    [
-     32.88158,
-     -117.23938
-    ],
-    [
-     32.88156,
-     -117.23941
-    ],
-    [
-     32.88155,
-     -117.23945
-    ],
-    [
-     32.88155,
-     -117.23949
-    ],
-    [
-     32.88155,
-     -117.23953
-    ],
-    [
-     32.88157,
-     -117.23957
-    ],
-    [
-     32.88159,
-     -117.23964
-    ],
-    [
-     32.88136,
-     -117.23987
-    ],
-    [
-     32.88122,
-     -117.23999
-    ],
-    [
-     32.88121,
-     -117.24016
-    ],
-    [
-     32.88121,
-     -117.24016
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Cognitive Science Building",
-   "building": "Cognitive Science Bldg",
-   "lat": 32.88048,
-   "lon": -117.23961,
-   "arrive": "11:27 a.m.",
-   "ride_min": 3.4,
-   "ride_m": 165,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Cognitive Science (incl. Lang. & Comm. Disorders)",
-     "room": "145",
-     "grad": 82,
-     "ugrad": 1610,
-     "weight": 3.04,
-     "cards": {
-      "300": 7,
-      "350": 9,
-      "400": 10
-     },
-     "emails": [
-      "cogsphd@ucsd.edu"
-     ],
-     "hours": "",
-     "note": "Host stop for Language and Communicative Disorders. Merge with the standard Cognitive Science stop if it is already in the master route. The graduate advisor inbox serves both programs. Coordinator and general department inbox unverified for the joint program.",
-     "blast": [
-      "cogsphd@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88048,-117.23961&travelmode=bicycling",
-   "path": [
-    [
-     32.88121,
-     -117.24016
-    ],
-    [
-     32.88121,
-     -117.24016
-    ],
-    [
-     32.88122,
-     -117.23999
-    ],
-    [
-     32.8809,
-     -117.24
-    ],
-    [
-     32.88077,
-     -117.23995
-    ],
-    [
-     32.88029,
-     -117.23995
-    ],
-    [
-     32.88023,
-     -117.23995
-    ],
-    [
-     32.88022,
-     -117.23975
-    ],
-    [
-     32.88021,
-     -117.23969
-    ],
-    [
-     32.88021,
-     -117.23964
-    ],
-    [
-     32.88022,
-     -117.23956
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Mandler Hall",
-   "building": "Mandler Hall",
-   "lat": 32.8793,
-   "lon": -117.24214,
-   "arrive": "11:37 a.m.",
-   "ride_min": 4.2,
-   "ride_m": 341,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Psychology",
-     "room": "1533 student services",
-     "grad": 70,
-     "ugrad": 3056,
-     "weight": 5.21,
-     "cards": {
-      "300": 11,
-      "350": 13,
-      "400": 15
-     },
-     "emails": [
-      "jhelfond@ucsd.edu",
-      "cnunez@ucsd.edu"
-     ],
-     "hours": "",
-     "note": "Administrative office is McGill Hall 5217. Clinical Psychology is a separate joint doctorate through UC San Diego Psychiatry and San Diego State University, with its published program office at San Diego State University. Department email is the chief administrative officer. Current office hours unpublished.",
-     "blast": [
-      "jhelfond@ucsd.edu",
-      "cnunez@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8793,-117.24214&travelmode=bicycling",
-   "path": [
-    [
-     32.88022,
-     -117.23956
-    ],
-    [
-     32.88021,
-     -117.23964
-    ],
-    [
-     32.88021,
-     -117.23969
-    ],
-    [
-     32.88022,
-     -117.23975
-    ],
-    [
-     32.88023,
-     -117.23995
-    ],
-    [
-     32.88017,
-     -117.23995
-    ],
-    [
-     32.88009,
-     -117.23994
-    ],
-    [
-     32.88002,
-     -117.23991
-    ],
-    [
-     32.87997,
-     -117.2399
-    ],
-    [
-     32.87989,
-     -117.2399
-    ],
-    [
-     32.87985,
-     -117.23988
-    ],
-    [
-     32.8798,
-     -117.23994
-    ],
-    [
-     32.87979,
-     -117.23995
-    ],
-    [
-     32.87977,
-     -117.23995
-    ],
-    [
-     32.87973,
-     -117.23995
-    ],
-    [
-     32.87972,
-     -117.24016
-    ],
-    [
-     32.87972,
-     -117.24026
-    ],
-    [
-     32.87972,
-     -117.24052
-    ],
-    [
-     32.87972,
-     -117.24058
-    ],
-    [
-     32.87973,
-     -117.24062
-    ],
-    [
-     32.87974,
-     -117.24071
-    ],
-    [
-     32.87976,
-     -117.24083
-    ],
-    [
-     32.87976,
-     -117.24093
-    ],
-    [
-     32.87976,
-     -117.24096
-    ],
-    [
-     32.87975,
-     -117.24105
-    ],
-    [
-     32.87974,
-     -117.24112
-    ],
-    [
-     32.8797,
-     -117.24127
-    ],
-    [
-     32.87969,
-     -117.24132
-    ],
-    [
-     32.87968,
-     -117.24138
-    ],
-    [
-     32.87968,
-     -117.24146
-    ],
-    [
-     32.87968,
-     -117.24151
-    ],
-    [
-     32.87967,
-     -117.24192
-    ],
-    [
-     32.87967,
-     -117.24221
-    ],
-    [
-     32.87964,
-     -117.24221
-    ],
-    [
-     32.87964,
-     -117.24221
-    ],
-    [
-     32.87964,
-     -117.24216
-    ],
-    [
-     32.87955,
-     -117.24216
-    ],
-    [
-     32.87954,
-     -117.24216
-    ],
-    [
-     32.87945,
-     -117.24216
-    ],
-    [
-     32.87944,
-     -117.24216
-    ],
-    [
-     32.87943,
-     -117.24216
-    ],
-    [
-     32.87943,
-     -117.24216
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "School of Global Policy and Strategy",
-   "building": "Robinson Building Complex",
-   "lat": 32.88461,
-   "lon": -117.24111,
-   "arrive": "11:50 a.m.",
-   "ride_min": 6.3,
-   "ride_m": 776,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "School of Global Policy and Strategy",
-     "room": "1st floor Student Affairs",
-     "grad": 251,
-     "ugrad": 0,
-     "weight": 1.67,
-     "cards": {
-      "300": 5,
-      "350": 6,
-      "400": 7
-     },
-     "emails": [
-      "gps-studentaffairs@ucsd.edu"
-     ],
-     "hours": "Normal business hours; exact hours unpublished",
-     "note": "The exact room is unpublished. Map point is Robinson 1 (Administration) within the complex. Joint PhD also covered by the Political Science stop.",
-     "blast": [
-      "gps-studentaffairs@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88461,-117.24111&travelmode=bicycling",
-   "note": "Drop the GPS cards at Student Affairs on the way in to lunch.",
-   "path": [
-    [
-     32.87943,
-     -117.24216
-    ],
-    [
-     32.87943,
-     -117.24216
-    ],
-    [
-     32.87944,
-     -117.24216
-    ],
-    [
-     32.87945,
-     -117.24216
-    ],
-    [
-     32.87954,
-     -117.24216
-    ],
-    [
-     32.87955,
-     -117.24216
-    ],
-    [
-     32.87964,
-     -117.24216
-    ],
-    [
-     32.87964,
-     -117.24221
-    ],
-    [
-     32.87964,
-     -117.24221
-    ],
-    [
-     32.87967,
-     -117.24221
-    ],
-    [
-     32.87967,
-     -117.2424
-    ],
-    [
-     32.87975,
-     -117.2424
-    ],
-    [
-     32.87977,
-     -117.2424
-    ],
-    [
-     32.88035,
-     -117.2424
-    ],
-    [
-     32.88088,
-     -117.2424
-    ],
-    [
-     32.88092,
-     -117.2424
-    ],
-    [
-     32.88098,
-     -117.2424
-    ],
-    [
-     32.88108,
-     -117.2424
-    ],
-    [
-     32.88114,
-     -117.2424
-    ],
-    [
-     32.88117,
-     -117.2424
-    ],
-    [
-     32.88144,
-     -117.24241
-    ],
-    [
-     32.8815,
-     -117.2424
-    ],
-    [
-     32.88163,
-     -117.24237
-    ],
-    [
-     32.88165,
-     -117.24237
-    ],
-    [
-     32.88179,
-     -117.24237
-    ],
-    [
-     32.88203,
-     -117.24237
-    ],
-    [
-     32.88275,
-     -117.24238
-    ],
-    [
-     32.88318,
-     -117.24238
-    ],
-    [
-     32.8834,
-     -117.24239
-    ],
-    [
-     32.88367,
-     -117.24239
-    ],
-    [
-     32.8837,
-     -117.24239
-    ],
-    [
-     32.88379,
-     -117.2424
-    ],
-    [
-     32.88375,
-     -117.24231
-    ],
-    [
-     32.88375,
-     -117.24228
-    ],
-    [
-     32.88376,
-     -117.24159
-    ],
-    [
-     32.88376,
-     -117.24123
-    ],
-    [
-     32.88376,
-     -117.24083
-    ],
-    [
-     32.88376,
-     -117.24067
-    ],
-    [
-     32.8838,
-     -117.24067
-    ],
-    [
-     32.88388,
-     -117.24067
-    ],
-    [
-     32.88388,
-     -117.24072
-    ],
-    [
-     32.8841,
-     -117.24092
-    ],
-    [
-     32.88417,
-     -117.24099
-    ],
-    [
-     32.88427,
-     -117.24109
-    ],
-    [
-     32.88434,
-     -117.24107
-    ],
-    [
-     32.88436,
-     -117.24107
-    ],
-    [
-     32.8844,
-     -117.24106
-    ],
-    [
-     32.88451,
-     -117.24103
-    ],
-    [
-     32.88451,
-     -117.24111
-    ]
-   ]
-  },
-  {
-   "type": "break",
-   "name": "Finals Week Lunch, then GO GPS",
-   "building": "Robinson Building Complex: Conference Room 3106 (lunch, noon to 1), Room 1301 (GO GPS, 1 to 2)",
-   "when": "Noon to 2 p.m.",
-   "lat": 32.88461,
-   "lon": -117.24111,
-   "arrive": "12:00 p.m.",
-   "note": "Lunch noon to 1 p.m. in 3106, GO GPS meeting 1 to 2 p.m. in 1301. Leave by 2:00 p.m.",
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88461,-117.24111&travelmode=bicycling"
-  },
-  {
-   "type": "stop",
-   "name": "Gildred Latin American Studies",
-   "building": "Gildred LAS Building",
-   "lat": 32.88557,
-   "lon": -117.24135,
-   "arrive": "2:02 p.m.",
-   "ride_min": 0,
-   "ride_m": 109,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Latin American Studies",
-     "room": "Room 1",
-     "grad": 12,
-     "ugrad": 8,
-     "weight": 0.09,
-     "cards": {
-      "300": 3,
-      "350": 3,
-      "400": 3
-     },
-     "emails": [
-      "clherrer@ucsd.edu",
-      "las@ucsd.edu"
-     ],
-     "hours": "Appointments offered; recurring hours unpublished",
-     "note": "The program coordinator is in the Gildred building. Sociology administration also supports the program from SSB 401.",
-     "blast": [
-      "clherrer@ucsd.edu",
-      "las@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88557,-117.24135&travelmode=walking",
-   "lunch_side": true,
-   "note": "Walk 2 minutes from Robinson right after GO GPS. Then get your bike.",
-   "path": [
-    [
-     32.88451,
-     -117.24111
-    ],
-    [
-     32.88451,
-     -117.24103
-    ],
-    [
-     32.8844,
-     -117.24106
-    ],
-    [
-     32.88451,
-     -117.24066
-    ],
-    [
-     32.88457,
-     -117.24066
-    ],
-    [
-     32.88487,
-     -117.24066
-    ],
-    [
-     32.88491,
-     -117.24066
-    ],
-    [
-     32.88494,
-     -117.24066
-    ],
-    [
-     32.88494,
-     -117.24079
-    ],
-    [
-     32.88495,
-     -117.24092
-    ],
-    [
-     32.88495,
-     -117.24108
-    ],
-    [
-     32.88492,
-     -117.24112
-    ],
-    [
-     32.88489,
-     -117.24114
-    ],
-    [
-     32.88487,
-     -117.2412
-    ],
-    [
-     32.88487,
-     -117.24125
-    ],
-    [
-     32.88487,
-     -117.2413
-    ],
-    [
-     32.88487,
-     -117.24146
-    ],
-    [
-     32.88487,
-     -117.2416
-    ],
-    [
-     32.88516,
-     -117.24161
-    ],
-    [
-     32.88522,
-     -117.24161
-    ],
-    [
-     32.88539,
-     -117.24161
-    ],
-    [
-     32.88544,
-     -117.24165
-    ],
-    [
-     32.88546,
-     -117.24165
-    ],
-    [
-     32.88572,
-     -117.24165
-    ],
-    [
-     32.88572,
-     -117.24147
-    ],
-    [
-     32.88569,
-     -117.24147
-    ]
-   ]
-  },
   {
    "type": "stop",
    "name": "Social Sciences Building",
    "building": "Social Sciences Building",
    "lat": 32.88404,
    "lon": -117.24047,
-   "arrive": "2:12 p.m.",
-   "ride_min": 2.2,
-   "ride_m": 126,
-   "inside_min": 28,
+   "arrive": "3:04 p.m.",
+   "ride_min": 4.3,
+   "ride_m": 379,
+   "inside_min": 24,
    "offices": [
     {
      "unit": "Anthropology",
@@ -3930,125 +340,104 @@
      "blast": [
       "css-advising-g@ucsd.edu"
      ]
-    },
-    {
-     "unit": "Sociology",
-     "room": "401",
-     "grad": 48,
-     "ugrad": 571,
-     "weight": 1.21,
-     "cards": {
-      "300": 5,
-      "350": 5,
-      "400": 6
-     },
-     "emails": [
-      "crecke@ucsd.edu",
-      "shanley@ucsd.edu"
-     ],
-     "hours": "Current walk-in schedule unpublished",
-     "note": "Main office and graduate coordinator share the same room. Department email is the management services officer. Science Studies and Interdisciplinary Environmental Research use the home department.",
-     "blast": [
-      "crecke@ucsd.edu",
-      "shanley@ucsd.edu"
-     ]
     }
    ],
    "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88404,-117.24047&travelmode=bicycling",
    "path": [
     [
-     32.88569,
-     -117.24147
+     32.885695,
+     -117.241466
     ],
     [
-     32.88572,
-     -117.24147
+     32.885722,
+     -117.241467
     ],
     [
-     32.88572,
-     -117.24165
+     32.885718,
+     -117.241655
     ],
     [
-     32.88546,
-     -117.24165
+     32.885461,
+     -117.241653
     ],
     [
-     32.88544,
-     -117.24165
+     32.885435,
+     -117.241652
     ],
     [
-     32.88539,
+     32.885388,
+     -117.241612
+    ],
+    [
+     32.885219,
      -117.24161
     ],
     [
-     32.88522,
-     -117.24161
+     32.885161,
+     -117.241609
     ],
     [
-     32.88516,
-     -117.24161
+     32.884873,
+     -117.241603
     ],
     [
-     32.88487,
-     -117.2416
+     32.884817,
+     -117.241604
     ],
     [
-     32.88482,
-     -117.2416
-    ],
-    [
-     32.88448,
-     -117.2416
+     32.884481,
+     -117.241599
     ],
     [
      32.88394,
-     -117.24159
+     -117.241591
     ],
     [
-     32.88381,
-     -117.24159
+     32.883812,
+     -117.241589
     ],
     [
-     32.8838,
-     -117.24159
+     32.883802,
+     -117.241589
     ],
     [
-     32.88376,
-     -117.24159
+     32.883756,
+     -117.241591
     ],
     [
-     32.88376,
-     -117.24123
+     32.883759,
+     -117.241234
     ],
     [
-     32.88376,
-     -117.24083
+     32.883759,
+     -117.240825
     ],
     [
-     32.88376,
-     -117.24067
+     32.883759,
+     -117.240669
     ],
     [
-     32.8838,
-     -117.24067
+     32.883803,
+     -117.240668
     ],
     [
-     32.88381,
-     -117.24053
+     32.883805,
+     -117.240528
     ],
     [
-     32.88381,
-     -117.24043
+     32.883806,
+     -117.240428
     ],
     [
-     32.88383,
-     -117.24043
+     32.883833,
+     -117.240429
     ],
     [
-     32.88404,
-     -117.24044
+     32.884041,
+     -117.240435
     ]
-   ]
+   ],
+   "note": "Sociology is closed today; it moves to Tuesday."
   },
   {
    "type": "stop",
@@ -4056,7 +445,7 @@
    "building": "Brian C. Malk Hall",
    "lat": 32.88311,
    "lon": -117.24034,
-   "arrive": "2:42 p.m.",
+   "arrive": "3:30 p.m.",
    "ride_min": 1.9,
    "ride_m": 126,
    "inside_min": 6,
@@ -4087,358 +476,48 @@
    "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88311,-117.24034&travelmode=bicycling",
    "path": [
     [
-     32.88404,
-     -117.24044
+     32.884041,
+     -117.240435
     ],
     [
-     32.88383,
-     -117.24043
+     32.883833,
+     -117.240429
     ],
     [
-     32.88381,
-     -117.24043
+     32.883806,
+     -117.240428
     ],
     [
-     32.8837,
-     -117.24043
+     32.883699,
+     -117.240425
     ],
     [
-     32.88356,
-     -117.24042
+     32.883556,
+     -117.240421
     ],
     [
-     32.88343,
-     -117.24042
+     32.883427,
+     -117.240422
     ],
     [
-     32.88343,
+     32.883426,
      -117.24036
     ],
     [
-     32.88343,
+     32.883426,
      -117.24032
     ],
     [
-     32.88342,
-     -117.24017
+     32.883424,
+     -117.240169
     ],
     [
-     32.88338,
-     -117.24017
+     32.883384,
+     -117.240166
     ],
     [
-     32.88312,
-     -117.24014
-    ]
-   ]
-  },
-  {
-   "type": "stop",
-   "name": "Rady School of Management",
-   "building": "Wells Fargo Hall",
-   "lat": 32.88696,
-   "lon": -117.24175,
-   "arrive": "2:54 p.m.",
-   "ride_min": 6.5,
-   "ride_m": 599,
-   "inside_min": 6,
-   "offices": [
-    {
-     "unit": "Rady School of Management",
-     "room": "2N116 (2nd floor front desk)",
-     "grad": 759,
-     "ugrad": 0,
-     "weight": 5.04,
-     "cards": {
-      "300": 10,
-      "350": 13,
-      "400": 15
-     },
-     "emails": [
-      "gradstudentaffairs@rady.ucsd.edu",
-      "radyphd@ucsd.edu"
-     ],
-     "hours": "Mon–Fri 8 a.m.–4:30 p.m. (published student handbook)",
-     "note": "Graduate Student Affairs front desk, second floor. Handbook publishes the front-desk schedule. Dean's office email is the general school administration contact.",
-     "blast": [
-      "gradstudentaffairs@rady.ucsd.edu",
-      "radyphd@ucsd.edu"
-     ]
-    }
-   ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88696,-117.24175&travelmode=bicycling",
-   "path": [
-    [
-     32.88312,
-     -117.24014
-    ],
-    [
-     32.88338,
-     -117.24017
-    ],
-    [
-     32.88342,
-     -117.24017
-    ],
-    [
-     32.88343,
-     -117.24032
-    ],
-    [
-     32.88343,
-     -117.24036
-    ],
-    [
-     32.88343,
-     -117.24042
-    ],
-    [
-     32.88343,
-     -117.24069
-    ],
-    [
-     32.8835,
-     -117.24068
-    ],
-    [
-     32.88366,
-     -117.24067
-    ],
-    [
-     32.88372,
-     -117.24067
-    ],
-    [
-     32.88376,
-     -117.24067
-    ],
-    [
-     32.88376,
-     -117.24083
-    ],
-    [
-     32.88376,
-     -117.24123
-    ],
-    [
-     32.88376,
-     -117.24159
-    ],
-    [
-     32.8838,
-     -117.24159
-    ],
-    [
-     32.88381,
-     -117.24159
-    ],
-    [
-     32.88394,
-     -117.24159
-    ],
-    [
-     32.88448,
-     -117.2416
-    ],
-    [
-     32.88482,
-     -117.2416
-    ],
-    [
-     32.88487,
-     -117.2416
-    ],
-    [
-     32.88516,
-     -117.24161
-    ],
-    [
-     32.88522,
-     -117.24161
-    ],
-    [
-     32.88539,
-     -117.24161
-    ],
-    [
-     32.88544,
-     -117.24165
-    ],
-    [
-     32.88546,
-     -117.24165
-    ],
-    [
-     32.88572,
-     -117.24165
-    ],
-    [
-     32.88581,
-     -117.24166
-    ],
-    [
-     32.88587,
-     -117.24166
-    ],
-    [
-     32.88592,
-     -117.24166
-    ],
-    [
-     32.88598,
-     -117.24166
-    ],
-    [
-     32.88605,
-     -117.24166
-    ],
-    [
-     32.88615,
-     -117.24166
-    ],
-    [
-     32.88626,
-     -117.24166
-    ],
-    [
-     32.88628,
-     -117.24166
-    ],
-    [
-     32.88637,
-     -117.24166
-    ],
-    [
-     32.88638,
-     -117.24166
-    ],
-    [
-     32.88643,
-     -117.24166
-    ],
-    [
-     32.88644,
-     -117.24166
-    ],
-    [
-     32.88649,
-     -117.24166
-    ],
-    [
-     32.88652,
-     -117.24168
-    ],
-    [
-     32.88656,
-     -117.24172
-    ],
-    [
-     32.88659,
-     -117.24175
-    ],
-    [
-     32.88661,
-     -117.24175
-    ],
-    [
-     32.8867,
-     -117.24176
-    ],
-    [
-     32.88674,
-     -117.24176
-    ],
-    [
-     32.88673,
-     -117.24179
-    ],
-    [
-     32.88675,
-     -117.24183
-    ],
-    [
-     32.88675,
-     -117.24182
-    ],
-    [
-     32.88675,
-     -117.24181
-    ],
-    [
-     32.88675,
-     -117.2418
-    ],
-    [
-     32.88676,
-     -117.2418
-    ],
-    [
-     32.88677,
-     -117.2418
-    ],
-    [
-     32.88678,
-     -117.2418
-    ],
-    [
-     32.88678,
-     -117.2418
-    ],
-    [
-     32.88679,
-     -117.24181
-    ],
-    [
-     32.88679,
-     -117.24181
-    ],
-    [
-     32.88679,
-     -117.24182
-    ],
-    [
-     32.88679,
-     -117.24183
-    ],
-    [
-     32.88679,
-     -117.24184
-    ],
-    [
-     32.88678,
-     -117.24185
-    ],
-    [
-     32.88678,
-     -117.24185
-    ],
-    [
-     32.88677,
-     -117.24185
-    ],
-    [
-     32.88676,
-     -117.24185
-    ],
-    [
-     32.88676,
-     -117.24185
-    ],
-    [
-     32.8868,
-     -117.24193
-    ],
-    [
-     32.88681,
-     -117.24189
-    ],
-    [
-     32.88688,
-     -117.24191
-    ],
-    [
-     32.88688,
-     -117.24175
+     32.883121,
+     -117.240144
     ]
    ]
   },
@@ -4448,10 +527,10 @@
    "building": "Arts & Humanities Bldg + Social Sciences Public Engagement Bldg",
    "lat": 32.8804,
    "lon": -117.2413,
-   "arrive": "3:09 p.m.",
-   "ride_min": 8.5,
-   "ride_m": 961,
-   "inside_min": 26,
+   "arrive": "3:42 p.m.",
+   "ride_min": 6.0,
+   "ride_m": 615,
+   "inside_min": 22,
    "offices": [
     {
      "unit": "Literature",
@@ -4543,390 +622,565 @@
       "arieder@ucsd.edu",
       "edsinfo@ucsd.edu"
      ]
-    },
-    {
-     "unit": "Urban Studies and Planning",
-     "room": "SSPEB 0322 (3rd floor)",
-     "grad": 0,
-     "ugrad": 0,
-     "weight": 0.0,
-     "cards": {
-      "300": 3,
-      "350": 3,
-      "400": 3
-     },
-     "emails": [
-      "dusp-murp@ucsd.edu",
-      "dusp-phd@ucsd.edu",
-      "usp@ucsd.edu"
-     ],
-     "hours": "Coordinator Mon–Fri 7:30 a.m.–4 p.m.; walk-in hours unpublished",
-     "note": "Department spans floors 2–4. University directory places the department on the third floor and lists 0322 as the advising contact. A separate graduate reception room was unverified. Coordinator direct address is m3read@ucsd.edu. Approximate point from the UC San Diego program location map for this wing.",
-     "blast": [
-      "dusp-murp@ucsd.edu",
-      "usp@ucsd.edu"
-     ]
     }
    ],
    "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8804,-117.2413&travelmode=bicycling",
    "path": [
     [
-     32.88688,
-     -117.24175
+     32.883121,
+     -117.240144
     ],
     [
-     32.88688,
-     -117.24191
+     32.883384,
+     -117.240166
     ],
     [
-     32.88681,
-     -117.24189
+     32.883424,
+     -117.240169
     ],
     [
-     32.8868,
-     -117.24193
+     32.883425,
+     -117.24004
     ],
     [
-     32.88676,
-     -117.24185
+     32.883427,
+     -117.239806
     ],
     [
-     32.88676,
-     -117.24185
+     32.883429,
+     -117.239052
     ],
     [
-     32.88677,
-     -117.24185
+     32.883389,
+     -117.239065
     ],
     [
-     32.88678,
-     -117.24185
+     32.883336,
+     -117.239086
     ],
     [
-     32.88678,
-     -117.24185
+     32.883297,
+     -117.239099
     ],
     [
-     32.88679,
-     -117.24184
+     32.883262,
+     -117.239098
     ],
     [
-     32.88679,
-     -117.24183
+     32.883207,
+     -117.239084
     ],
     [
-     32.88679,
-     -117.24182
+     32.883083,
+     -117.239044
     ],
     [
-     32.88679,
-     -117.24181
+     32.883049,
+     -117.239037
     ],
     [
-     32.88679,
-     -117.24181
+     32.88301,
+     -117.239041
     ],
     [
-     32.88678,
-     -117.2418
+     32.882969,
+     -117.239055
     ],
     [
-     32.88678,
-     -117.2418
+     32.882936,
+     -117.239078
     ],
     [
-     32.88677,
-     -117.2418
+     32.88284,
+     -117.239155
     ],
     [
-     32.88676,
-     -117.2418
+     32.882805,
+     -117.239174
     ],
     [
-     32.88675,
-     -117.2418
+     32.882763,
+     -117.239183
     ],
     [
-     32.88675,
-     -117.24181
+     32.882689,
+     -117.239188
     ],
     [
-     32.88675,
-     -117.24182
+     32.882396,
+     -117.239215
     ],
     [
-     32.88675,
-     -117.24183
+     32.882326,
+     -117.239228
     ],
     [
-     32.88673,
-     -117.24179
+     32.882241,
+     -117.239245
     ],
     [
-     32.88674,
-     -117.24176
+     32.882179,
+     -117.239255
     ],
     [
-     32.8867,
-     -117.24176
+     32.882134,
+     -117.239252
     ],
     [
-     32.88661,
-     -117.24175
+     32.882086,
+     -117.239245
     ],
     [
-     32.88659,
-     -117.24175
+     32.882027,
+     -117.23923
     ],
     [
-     32.88656,
-     -117.24172
+     32.881985,
+     -117.239212
     ],
     [
-     32.88652,
-     -117.24168
+     32.881947,
+     -117.239196
     ],
     [
-     32.88649,
-     -117.24166
+     32.881924,
+     -117.239188
     ],
     [
-     32.88644,
-     -117.24166
+     32.881894,
+     -117.239181
     ],
     [
-     32.88643,
-     -117.24166
+     32.881866,
+     -117.239186
     ],
     [
-     32.88638,
-     -117.24166
+     32.881842,
+     -117.239195
     ],
     [
-     32.88637,
-     -117.24166
+     32.881611,
+     -117.239358
     ],
     [
-     32.88637,
-     -117.2417
+     32.881583,
+     -117.239379
     ],
     [
-     32.88636,
-     -117.24178
+     32.881563,
+     -117.239405
     ],
     [
-     32.88636,
-     -117.24181
+     32.881552,
+     -117.239447
     ],
     [
-     32.88636,
-     -117.24185
+     32.881548,
+     -117.239489
     ],
     [
-     32.88632,
-     -117.24192
+     32.881555,
+     -117.239525
     ],
     [
-     32.88632,
-     -117.24193
+     32.881572,
+     -117.239571
     ],
     [
-     32.88632,
-     -117.24196
+     32.881594,
+     -117.239636
     ],
     [
-     32.88634,
-     -117.24204
+     32.881359,
+     -117.239866
     ],
     [
-     32.88634,
-     -117.24208
+     32.881224,
+     -117.239985
     ],
     [
-     32.88632,
-     -117.24214
+     32.881206,
+     -117.240163
     ],
     [
-     32.88632,
-     -117.24219
+     32.881156,
+     -117.240321
     ],
     [
-     32.88635,
-     -117.24232
+     32.881161,
+     -117.240442
     ],
     [
-     32.88635,
-     -117.24236
+     32.881069,
+     -117.240701
     ],
     [
-     32.88635,
-     -117.24242
-    ],
-    [
-     32.88602,
-     -117.24242
-    ],
-    [
-     32.88529,
-     -117.24241
-    ],
-    [
-     32.88459,
-     -117.2424
-    ],
-    [
-     32.88449,
-     -117.2424
-    ],
-    [
-     32.88443,
-     -117.2424
-    ],
-    [
-     32.88395,
-     -117.2424
-    ],
-    [
-     32.88392,
-     -117.2424
-    ],
-    [
-     32.88379,
-     -117.2424
-    ],
-    [
-     32.8837,
-     -117.24239
-    ],
-    [
-     32.88367,
-     -117.24239
-    ],
-    [
-     32.8834,
-     -117.24239
-    ],
-    [
-     32.88318,
-     -117.24238
-    ],
-    [
-     32.88275,
-     -117.24238
-    ],
-    [
-     32.88203,
-     -117.24237
-    ],
-    [
-     32.88179,
-     -117.24237
-    ],
-    [
-     32.88165,
-     -117.24237
-    ],
-    [
-     32.88163,
-     -117.24237
-    ],
-    [
-     32.8815,
-     -117.2424
-    ],
-    [
-     32.88144,
-     -117.24241
-    ],
-    [
-     32.88117,
-     -117.2424
-    ],
-    [
-     32.88114,
-     -117.2424
-    ],
-    [
-     32.88108,
-     -117.2424
+     32.881015,
+     -117.240701
     ],
     [
      32.88098,
-     -117.2424
+     -117.240817
     ],
     [
-     32.88092,
-     -117.2424
+     32.880913,
+     -117.241042
     ],
     [
-     32.88088,
-     -117.2424
+     32.880838,
+     -117.24121
     ],
     [
-     32.88035,
-     -117.2424
+     32.880777,
+     -117.241326
     ],
     [
-     32.88035,
-     -117.24234
+     32.880568,
+     -117.241324
     ],
     [
-     32.88035,
-     -117.24232
+     32.880531,
+     -117.241323
     ],
     [
-     32.88035,
-     -117.2423
-    ],
-    [
-     32.88038,
-     -117.24226
-    ],
-    [
-     32.88039,
-     -117.24223
+     32.880431,
+     -117.241334
     ],
     [
      32.8804,
-     -117.24219
-    ],
-    [
-     32.88041,
-     -117.24215
-    ],
-    [
-     32.88041,
-     -117.24211
-    ],
-    [
-     32.88042,
-     -117.24207
-    ],
-    [
-     32.88042,
-     -117.24203
-    ],
-    [
-     32.88042,
-     -117.24197
-    ],
-    [
-     32.88044,
-     -117.24187
-    ],
-    [
-     32.88053,
-     -117.24132
-    ],
-    [
-     32.88043,
-     -117.24133
-    ],
-    [
-     32.8804,
-     -117.24133
+     -117.241334
     ]
-   ]
+   ],
+   "note": "Philosophy first: they are down to their last card. Urban Studies moves to Tuesday (room 325)."
+  },
+  {
+   "type": "stop",
+   "name": "Urey Hall",
+   "building": "Urey Hall",
+   "lat": 32.87555,
+   "lon": -117.24128,
+   "arrive": "4:10 p.m.",
+   "ride_min": 6.1,
+   "ride_m": 654,
+   "inside_min": 10,
+   "offices": [
+    {
+     "unit": "Physics",
+     "room": "Physics Business Office, Urey Hall Addition (before 4:30 p.m.)",
+     "grad": 115,
+     "ugrad": 368,
+     "weight": 1.33,
+     "cards": {
+      "300": 5,
+      "350": 6,
+      "400": 6
+     },
+     "emails": [
+      "spoddar@physics.ucsd.edu",
+      "nordesmet@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Campus directory lists 2551 for Graduate Programs and Urey Hall Addition 112 as the Business Office. The graduate office and general admin contacts are in different buildings.",
+     "blast": [
+      "spoddar@physics.ucsd.edu",
+      "nordesmet@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Biological Sciences",
+     "room": "1510",
+     "grad": 370,
+     "ugrad": 7005,
+     "weight": 13.33,
+     "cards": {
+      "300": 23,
+      "350": 29,
+      "400": 35
+     },
+     "emails": [
+      "biogradprog@ucsd.edu",
+      "biousis@ucsd.edu"
+     ],
+     "hours": "Published handbook walk-in hours Mon–Thu 9am–noon and 1–3pm",
+     "note": "School-wide office for Cell and Developmental Biology, Ecology, Behavior and Evolution, Molecular Biology, and Neurobiology. No separate graduate drop-off confirmed for those departments. General email is the Student and Instructional Services intake.",
+     "blast": [
+      "biogradprog@ucsd.edu",
+      "biousis@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87555,-117.24128&travelmode=bicycling",
+   "path": [
+    [
+     32.8804,
+     -117.241334
+    ],
+    [
+     32.880169,
+     -117.241334
+    ],
+    [
+     32.880154,
+     -117.241293
+    ],
+    [
+     32.880111,
+     -117.241179
+    ],
+    [
+     32.880089,
+     -117.24112
+    ],
+    [
+     32.880065,
+     -117.241054
+    ],
+    [
+     32.88006,
+     -117.241041
+    ],
+    [
+     32.879897,
+     -117.240974
+    ],
+    [
+     32.879861,
+     -117.24096
+    ],
+    [
+     32.879818,
+     -117.240945
+    ],
+    [
+     32.879803,
+     -117.240943
+    ],
+    [
+     32.879763,
+     -117.240932
+    ],
+    [
+     32.879762,
+     -117.240826
+    ],
+    [
+     32.879736,
+     -117.240715
+    ],
+    [
+     32.879725,
+     -117.240619
+    ],
+    [
+     32.879688,
+     -117.240619
+    ],
+    [
+     32.879467,
+     -117.240614
+    ],
+    [
+     32.879393,
+     -117.240607
+    ],
+    [
+     32.879343,
+     -117.240593
+    ],
+    [
+     32.879292,
+     -117.240569
+    ],
+    [
+     32.879247,
+     -117.240543
+    ],
+    [
+     32.879161,
+     -117.24052
+    ],
+    [
+     32.879132,
+     -117.240519
+    ],
+    [
+     32.879083,
+     -117.240511
+    ],
+    [
+     32.879072,
+     -117.240511
+    ],
+    [
+     32.878965,
+     -117.24051
+    ],
+    [
+     32.878905,
+     -117.240519
+    ],
+    [
+     32.878844,
+     -117.240544
+    ],
+    [
+     32.878789,
+     -117.240573
+    ],
+    [
+     32.878754,
+     -117.240601
+    ],
+    [
+     32.878698,
+     -117.240663
+    ],
+    [
+     32.878656,
+     -117.240695
+    ],
+    [
+     32.878619,
+     -117.240713
+    ],
+    [
+     32.878572,
+     -117.240719
+    ],
+    [
+     32.878363,
+     -117.240719
+    ],
+    [
+     32.878281,
+     -117.240727
+    ],
+    [
+     32.878226,
+     -117.24074
+    ],
+    [
+     32.878123,
+     -117.24076
+    ],
+    [
+     32.878074,
+     -117.240766
+    ],
+    [
+     32.878028,
+     -117.24078
+    ],
+    [
+     32.877994,
+     -117.240809
+    ],
+    [
+     32.877938,
+     -117.240887
+    ],
+    [
+     32.877905,
+     -117.240999
+    ],
+    [
+     32.877829,
+     -117.241056
+    ],
+    [
+     32.877779,
+     -117.241071
+    ],
+    [
+     32.877732,
+     -117.241064
+    ],
+    [
+     32.877695,
+     -117.241051
+    ],
+    [
+     32.877525,
+     -117.24094
+    ],
+    [
+     32.877427,
+     -117.240916
+    ],
+    [
+     32.877375,
+     -117.240904
+    ],
+    [
+     32.877022,
+     -117.2409
+    ],
+    [
+     32.876959,
+     -117.240876
+    ],
+    [
+     32.876902,
+     -117.240839
+    ],
+    [
+     32.876781,
+     -117.240736
+    ],
+    [
+     32.876537,
+     -117.240736
+    ],
+    [
+     32.876439,
+     -117.240734
+    ],
+    [
+     32.876022,
+     -117.240736
+    ],
+    [
+     32.875907,
+     -117.240717
+    ],
+    [
+     32.875821,
+     -117.24072
+    ],
+    [
+     32.875783,
+     -117.24072
+    ],
+    [
+     32.875749,
+     -117.240717
+    ],
+    [
+     32.875719,
+     -117.240706
+    ],
+    [
+     32.875703,
+     -117.240701
+    ],
+    [
+     32.875503,
+     -117.240702
+    ],
+    [
+     32.875504,
+     -117.240799
+    ],
+    [
+     32.875497,
+     -117.240947
+    ],
+    [
+     32.875395,
+     -117.241041
+    ]
+   ],
+   "note": "Physics cannot slip: Norka's staff need the cards before 4:30 p.m."
   },
   {
    "type": "stop",
@@ -4934,9 +1188,9 @@
    "building": "AP&M",
    "lat": 32.87901,
    "lon": -117.24135,
-   "arrive": "3:39 p.m.",
-   "ride_min": 4.2,
-   "ride_m": 276,
+   "arrive": "4:25 p.m.",
+   "ride_min": 5.2,
+   "ride_m": 598,
    "inside_min": 14,
    "offices": [
     {
@@ -4988,386 +1242,4012 @@
    "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87901,-117.24135&travelmode=bicycling",
    "path": [
     [
-     32.8804,
-     -117.24133
+     32.875395,
+     -117.241041
     ],
     [
-     32.88017,
-     -117.24133
+     32.875497,
+     -117.240947
     ],
     [
-     32.88015,
-     -117.24129
+     32.875504,
+     -117.240799
     ],
     [
-     32.88011,
-     -117.24118
+     32.875503,
+     -117.240702
     ],
     [
-     32.88009,
-     -117.24112
+     32.875703,
+     -117.240701
     ],
     [
-     32.88007,
-     -117.24105
+     32.875719,
+     -117.240706
     ],
     [
-     32.88006,
-     -117.24104
+     32.875749,
+     -117.240717
     ],
     [
-     32.8799,
-     -117.24097
+     32.875783,
+     -117.24072
     ],
     [
-     32.87986,
-     -117.24096
+     32.875821,
+     -117.24072
     ],
     [
-     32.87982,
+     32.875907,
+     -117.240717
+    ],
+    [
+     32.876022,
+     -117.240736
+    ],
+    [
+     32.876439,
+     -117.240734
+    ],
+    [
+     32.876537,
+     -117.240736
+    ],
+    [
+     32.876781,
+     -117.240736
+    ],
+    [
+     32.876902,
+     -117.240839
+    ],
+    [
+     32.876932,
+     -117.240673
+    ],
+    [
+     32.876981,
+     -117.240562
+    ],
+    [
+     32.877095,
+     -117.240383
+    ],
+    [
+     32.877168,
+     -117.240358
+    ],
+    [
+     32.877199,
+     -117.240365
+    ],
+    [
+     32.87728,
+     -117.240456
+    ],
+    [
+     32.877345,
+     -117.240655
+    ],
+    [
+     32.877374,
+     -117.240707
+    ],
+    [
+     32.877401,
+     -117.240739
+    ],
+    [
+     32.877465,
+     -117.240829
+    ],
+    [
+     32.877525,
      -117.24094
     ],
     [
-     32.8798,
-     -117.24094
+     32.877695,
+     -117.241051
     ],
     [
-     32.87976,
-     -117.24093
+     32.877732,
+     -117.241064
     ],
     [
-     32.87976,
-     -117.24083
+     32.877779,
+     -117.241071
     ],
     [
-     32.87974,
-     -117.24071
+     32.877829,
+     -117.241056
     ],
     [
-     32.87973,
-     -117.24062
+     32.877905,
+     -117.240999
     ],
     [
-     32.87969,
-     -117.24062
+     32.877938,
+     -117.240887
     ],
     [
-     32.87947,
-     -117.24061
+     32.877994,
+     -117.240809
     ],
     [
-     32.87939,
-     -117.24061
+     32.878028,
+     -117.24078
     ],
     [
-     32.87934,
-     -117.24059
+     32.878074,
+     -117.240766
     ],
     [
-     32.87929,
-     -117.24057
+     32.878123,
+     -117.24076
     ],
     [
-     32.87925,
-     -117.24054
+     32.878226,
+     -117.24074
     ],
     [
-     32.87916,
-     -117.24052
+     32.878281,
+     -117.240727
     ],
     [
-     32.87913,
-     -117.24052
+     32.878363,
+     -117.240719
     ],
     [
-     32.87908,
+     32.878572,
+     -117.240719
+    ],
+    [
+     32.878619,
+     -117.240713
+    ],
+    [
+     32.878656,
+     -117.240695
+    ],
+    [
+     32.878698,
+     -117.240663
+    ],
+    [
+     32.878754,
+     -117.240601
+    ],
+    [
+     32.878789,
+     -117.240573
+    ],
+    [
+     32.878844,
+     -117.240544
+    ],
+    [
+     32.878905,
+     -117.240519
+    ],
+    [
+     32.878965,
      -117.24051
     ],
     [
-     32.87907,
-     -117.24051
+     32.879072,
+     -117.240511
     ],
     [
-     32.8791,
-     -117.24059
+     32.879101,
+     -117.240588
     ],
     [
-     32.87915,
-     -117.24068
+     32.879152,
+     -117.240685
     ],
     [
-     32.87915,
-     -117.24086
-    ],
-    [
-     32.87915,
-     -117.24091
+     32.879151,
+     -117.240859
     ],
     [
      32.87915,
-     -117.241
+     -117.240909
     ],
     [
-     32.87915,
-     -117.24103
+     32.879148,
+     -117.241001
     ],
     [
-     32.87915,
-     -117.2411
+     32.879147,
+     -117.241027
     ],
     [
-     32.87917,
+     32.879148,
+     -117.241104
+    ],
+    [
+     32.879173,
      -117.24122
     ],
     [
-     32.87916,
-     -117.24137
+     32.879163,
+     -117.241365
+    ]
+   ],
+   "note": "Only if it is before 4:25 p.m. Otherwise skip it and it moves to Tuesday."
+  },
+  {
+   "type": "break",
+   "name": "Done for Monday",
+   "building": "Restart Tuesday, December 8, at 9:00 a.m. from Price Center",
+   "when": "Tuesday 9:00 a.m.",
+   "lat": 32.87986,
+   "lon": -117.23652,
+   "arrive": "9:00 a.m.",
+   "button": "Monday done, start Tuesday",
+   "check": "Monday done",
+   "note": "Electrical and Computer Engineering wants the drop between 9 a.m. and 3:30 p.m. Tuesday.",
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87986,-117.23652&travelmode=bicycling"
+  },
+  {
+   "type": "stop",
+   "name": "Cognitive Science Building",
+   "building": "Cognitive Science Bldg",
+   "lat": 32.88048,
+   "lon": -117.23961,
+   "arrive": "Tue 9:05 a.m.",
+   "ride_min": 5.8,
+   "ride_m": 462,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Cognitive Science (incl. Lang. & Comm. Disorders)",
+     "room": "145",
+     "grad": 82,
+     "ugrad": 1610,
+     "weight": 3.04,
+     "cards": {
+      "300": 7,
+      "350": 9,
+      "400": 10
+     },
+     "emails": [
+      "cogsphd@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Host stop for Language and Communicative Disorders. Merge with the standard Cognitive Science stop if it is already in the master route. The graduate advisor inbox serves both programs. Coordinator and general department inbox unverified for the joint program.",
+     "blast": [
+      "cogsphd@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88048,-117.23961&travelmode=bicycling",
+   "path": [
+    [
+     32.879861,
+     -117.236637
+    ],
+    [
+     32.87988,
+     -117.236637
+    ],
+    [
+     32.879942,
+     -117.236697
+    ],
+    [
+     32.879942,
+     -117.236786
+    ],
+    [
+     32.879941,
+     -117.237012
+    ],
+    [
+     32.879923,
+     -117.237086
+    ],
+    [
+     32.879905,
+     -117.237109
+    ],
+    [
+     32.87987,
+     -117.237141
+    ],
+    [
+     32.879835,
+     -117.237154
+    ],
+    [
+     32.879834,
+     -117.23722
+    ],
+    [
+     32.879865,
+     -117.23722
+    ],
+    [
+     32.879865,
+     -117.237261
+    ],
+    [
+     32.8799,
+     -117.237262
+    ],
+    [
+     32.879901,
+     -117.237322
+    ],
+    [
+     32.879942,
+     -117.237324
+    ],
+    [
+     32.879942,
+     -117.237371
+    ],
+    [
+     32.879982,
+     -117.237372
+    ],
+    [
+     32.879982,
+     -117.237432
+    ],
+    [
+     32.880018,
+     -117.237433
+    ],
+    [
+     32.880017,
+     -117.237517
+    ],
+    [
+     32.880134,
+     -117.237519
+    ],
+    [
+     32.880174,
+     -117.23752
+    ],
+    [
+     32.880232,
+     -117.237521
+    ],
+    [
+     32.880232,
+     -117.237568
+    ],
+    [
+     32.880246,
+     -117.237568
+    ],
+    [
+     32.880246,
+     -117.237649
+    ],
+    [
+     32.880232,
+     -117.237974
+    ],
+    [
+     32.880223,
+     -117.238232
+    ],
+    [
+     32.880228,
+     -117.23829
+    ],
+    [
+     32.880242,
+     -117.238338
+    ],
+    [
+     32.880187,
+     -117.238368
+    ],
+    [
+     32.880126,
+     -117.238389
+    ],
+    [
+     32.880102,
+     -117.238433
+    ],
+    [
+     32.880093,
+     -117.238508
+    ],
+    [
+     32.88009,
+     -117.23858
+    ],
+    [
+     32.88008,
+     -117.238633
+    ],
+    [
+     32.880063,
+     -117.238677
+    ],
+    [
+     32.880044,
+     -117.23871
+    ],
+    [
+     32.880021,
+     -117.238743
+    ],
+    [
+     32.879961,
+     -117.238818
+    ],
+    [
+     32.879932,
+     -117.238864
+    ],
+    [
+     32.879905,
+     -117.238932
+    ],
+    [
+     32.879894,
+     -117.238994
+    ],
+    [
+     32.879892,
+     -117.23906
+    ],
+    [
+     32.879896,
+     -117.239127
+    ],
+    [
+     32.879912,
+     -117.23921
+    ],
+    [
+     32.879919,
+     -117.239272
+    ],
+    [
+     32.879918,
+     -117.239341
+    ],
+    [
+     32.879911,
+     -117.239395
+    ],
+    [
+     32.879889,
+     -117.239484
+    ],
+    [
+     32.879832,
+     -117.239682
+    ],
+    [
+     32.879827,
+     -117.239695
+    ],
+    [
+     32.879813,
+     -117.239745
+    ],
+    [
+     32.879832,
+     -117.23975
+    ],
+    [
+     32.879847,
+     -117.239762
+    ],
+    [
+     32.879863,
+     -117.239782
+    ],
+    [
+     32.879871,
+     -117.239809
+    ],
+    [
+     32.87987,
+     -117.239834
+    ],
+    [
+     32.879867,
+     -117.239855
+    ],
+    [
+     32.879852,
+     -117.239883
+    ],
+    [
+     32.879894,
+     -117.239903
+    ],
+    [
+     32.879967,
+     -117.239903
+    ],
+    [
+     32.880015,
+     -117.239907
+    ],
+    [
+     32.880093,
+     -117.23994
+    ],
+    [
+     32.880169,
+     -117.23995
+    ],
+    [
+     32.880225,
+     -117.23995
+    ],
+    [
+     32.880223,
+     -117.239746
+    ],
+    [
+     32.880211,
+     -117.239688
+    ],
+    [
+     32.880212,
+     -117.239637
+    ],
+    [
+     32.880223,
+     -117.23956
     ]
    ]
   },
   {
    "type": "stop",
-   "name": "Urey Hall",
-   "building": "Urey Hall",
-   "lat": 32.87555,
-   "lon": -117.24128,
-   "arrive": "3:58 p.m.",
-   "ride_min": 5.2,
-   "ride_m": 543,
+   "name": "Media Center & Communication",
+   "building": "MCC",
+   "lat": 32.88149,
+   "lon": -117.24026,
+   "arrive": "Tue 9:15 a.m.",
+   "ride_min": 3.4,
+   "ride_m": 165,
    "inside_min": 6,
    "offices": [
     {
-     "unit": "Biological Sciences",
-     "room": "1510",
-     "grad": 370,
-     "ugrad": 7005,
-     "weight": 13.33,
+     "unit": "Communication",
+     "room": "124C",
+     "grad": 41,
+     "ugrad": 638,
+     "weight": 1.26,
      "cards": {
-      "300": 23,
-      "350": 29,
-      "400": 35
+      "300": 5,
+      "350": 5,
+      "400": 6
      },
      "emails": [
-      "biogradprog@ucsd.edu",
-      "biousis@ucsd.edu"
+      "commgradadvising@ucsd.edu",
+      "acelada@ucsd.edu",
+      "communication@ucsd.edu"
      ],
-     "hours": "Published handbook walk-in hours Mon–Thu 9am–noon and 1–3pm",
-     "note": "School-wide office for Cell and Developmental Biology, Ecology, Behavior and Evolution, Molecular Biology, and Neurobiology. No separate graduate drop-off confirmed for those departments. General email is the Student and Instructional Services intake.",
+     "hours": "",
+     "note": "MCC 124C is the verified undergraduate advising office and a fallback for routing cards. Graduate coordinator room and main reception room are unverified. Department email is the published feedback contact. Science Studies uses the home department. Current office hours unpublished.",
      "blast": [
-      "biogradprog@ucsd.edu",
-      "biousis@ucsd.edu"
+      "commgradadvising@ucsd.edu",
+      "communication@ucsd.edu"
      ]
     }
    ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87555,-117.24128&travelmode=bicycling",
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88149,-117.24026&travelmode=bicycling",
    "path": [
     [
-     32.87916,
-     -117.24137
+     32.880223,
+     -117.23956
     ],
     [
-     32.87917,
-     -117.24122
+     32.880212,
+     -117.239637
     ],
     [
-     32.87915,
-     -117.2411
+     32.880211,
+     -117.239688
     ],
     [
-     32.87915,
-     -117.24103
+     32.880223,
+     -117.239746
     ],
     [
-     32.87915,
-     -117.241
+     32.880225,
+     -117.23995
     ],
     [
-     32.87915,
-     -117.24091
+     32.880292,
+     -117.239946
     ],
     [
-     32.87915,
-     -117.24086
+     32.880766,
+     -117.239953
     ],
     [
-     32.87915,
-     -117.24068
+     32.880898,
+     -117.239997
     ],
     [
-     32.8791,
-     -117.24059
+     32.881224,
+     -117.239985
     ],
     [
-     32.87907,
-     -117.24051
+     32.881206,
+     -117.240163
     ],
     [
-     32.87897,
-     -117.24051
+     32.881206,
+     -117.240163
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Ridge Walk Academic Complex",
+   "building": "Arts & Humanities Bldg + Social Sciences Public Engagement Bldg",
+   "lat": 32.8804,
+   "lon": -117.2413,
+   "arrive": "Tue 9:24 a.m.",
+   "ride_min": 3.4,
+   "ride_m": 166,
+   "inside_min": 10,
+   "offices": [
+    {
+     "unit": "Urban Studies and Planning",
+     "room": "SSPEB 325 (Makenzie Rose Read)",
+     "grad": 0,
+     "ugrad": 0,
+     "weight": 0.0,
+     "cards": {
+      "300": 3,
+      "350": 3,
+      "400": 3
+     },
+     "emails": [
+      "dusp-murp@ucsd.edu",
+      "dusp-phd@ucsd.edu",
+      "usp@ucsd.edu"
+     ],
+     "hours": "Coordinator Mon–Fri 7:30 a.m.–4 p.m.; walk-in hours unpublished",
+     "note": "Department spans floors 2–4. University directory places the department on the third floor and lists 0322 as the advising contact. A separate graduate reception room was unverified. Coordinator direct address is m3read@ucsd.edu. Approximate point from the UC San Diego program location map for this wing.",
+     "blast": [
+      "dusp-murp@ucsd.edu",
+      "usp@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8804,-117.2413&travelmode=bicycling",
+   "path": [
+    [
+     32.881206,
+     -117.240163
     ],
     [
-     32.87891,
-     -117.24052
+     32.881156,
+     -117.240321
     ],
     [
-     32.87884,
-     -117.24054
+     32.881161,
+     -117.240442
     ],
     [
-     32.87879,
-     -117.24057
+     32.881069,
+     -117.240701
     ],
     [
-     32.87875,
-     -117.2406
+     32.881015,
+     -117.240701
     ],
     [
-     32.8787,
-     -117.24066
+     32.88098,
+     -117.240817
     ],
     [
-     32.87866,
-     -117.2407
+     32.880913,
+     -117.241042
     ],
     [
-     32.87862,
-     -117.24071
+     32.880838,
+     -117.24121
+    ],
+    [
+     32.880777,
+     -117.241326
+    ],
+    [
+     32.880568,
+     -117.241324
+    ],
+    [
+     32.880531,
+     -117.241323
+    ],
+    [
+     32.880431,
+     -117.241334
+    ],
+    [
+     32.8804,
+     -117.241334
+    ]
+   ],
+   "note": "Only Urban Studies is left here."
+  },
+  {
+   "type": "stop",
+   "name": "Mandler Hall",
+   "building": "Mandler Hall",
+   "lat": 32.8793,
+   "lon": -117.24214,
+   "arrive": "Tue 9:38 a.m.",
+   "ride_min": 4.1,
+   "ride_m": 243,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Psychology",
+     "room": "1533 student services",
+     "grad": 70,
+     "ugrad": 3056,
+     "weight": 5.21,
+     "cards": {
+      "300": 11,
+      "350": 13,
+      "400": 15
+     },
+     "emails": [
+      "jhelfond@ucsd.edu",
+      "cnunez@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Administrative office is McGill Hall 5217. Clinical Psychology is a separate joint doctorate through UC San Diego Psychiatry and San Diego State University, with its published program office at San Diego State University. Department email is the chief administrative officer. Current office hours unpublished.",
+     "blast": [
+      "jhelfond@ucsd.edu",
+      "cnunez@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8793,-117.24214&travelmode=bicycling",
+   "path": [
+    [
+     32.8804,
+     -117.241334
+    ],
+    [
+     32.880169,
+     -117.241334
+    ],
+    [
+     32.880154,
+     -117.241293
+    ],
+    [
+     32.880111,
+     -117.241179
+    ],
+    [
+     32.880089,
+     -117.24112
+    ],
+    [
+     32.880065,
+     -117.241054
+    ],
+    [
+     32.88006,
+     -117.241041
+    ],
+    [
+     32.879897,
+     -117.240974
+    ],
+    [
+     32.879861,
+     -117.24096
+    ],
+    [
+     32.879818,
+     -117.240945
+    ],
+    [
+     32.879803,
+     -117.240943
+    ],
+    [
+     32.879763,
+     -117.240932
+    ],
+    [
+     32.879762,
+     -117.240963
+    ],
+    [
+     32.879754,
+     -117.241053
+    ],
+    [
+     32.879738,
+     -117.241124
+    ],
+    [
+     32.879697,
+     -117.241268
+    ],
+    [
+     32.879685,
+     -117.241318
+    ],
+    [
+     32.879679,
+     -117.241376
+    ],
+    [
+     32.879678,
+     -117.241462
+    ],
+    [
+     32.879678,
+     -117.24151
+    ],
+    [
+     32.879675,
+     -117.241925
+    ],
+    [
+     32.879673,
+     -117.242211
+    ],
+    [
+     32.879642,
+     -117.24221
+    ],
+    [
+     32.879635,
+     -117.242209
+    ],
+    [
+     32.879636,
+     -117.24216
+    ],
+    [
+     32.879554,
+     -117.242159
+    ],
+    [
+     32.879539,
+     -117.242159
+    ],
+    [
+     32.879449,
+     -117.242156
+    ],
+    [
+     32.87944,
+     -117.242156
+    ],
+    [
+     32.879433,
+     -117.242157
+    ],
+    [
+     32.879426,
+     -117.242157
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Rady School of Management",
+   "building": "Wells Fargo Hall",
+   "lat": 32.88696,
+   "lon": -117.24175,
+   "arrive": "Tue 9:52 a.m.",
+   "ride_min": 7.5,
+   "ride_m": 1012,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Rady School of Management",
+     "room": "2N116 (2nd floor front desk)",
+     "grad": 759,
+     "ugrad": 0,
+     "weight": 5.04,
+     "cards": {
+      "300": 10,
+      "350": 13,
+      "400": 15
+     },
+     "emails": [
+      "gradstudentaffairs@rady.ucsd.edu",
+      "radyphd@ucsd.edu"
+     ],
+     "hours": "Mon–Fri 8 a.m.–4:30 p.m. (published student handbook)",
+     "note": "Graduate Student Affairs front desk, second floor. Handbook publishes the front-desk schedule. Dean's office email is the general school administration contact.",
+     "blast": [
+      "gradstudentaffairs@rady.ucsd.edu",
+      "radyphd@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88696,-117.24175&travelmode=bicycling",
+   "path": [
+    [
+     32.879426,
+     -117.242157
+    ],
+    [
+     32.879433,
+     -117.242157
+    ],
+    [
+     32.87944,
+     -117.242156
+    ],
+    [
+     32.879449,
+     -117.242156
+    ],
+    [
+     32.879539,
+     -117.242159
+    ],
+    [
+     32.879554,
+     -117.242159
+    ],
+    [
+     32.879636,
+     -117.24216
+    ],
+    [
+     32.879635,
+     -117.242209
+    ],
+    [
+     32.879642,
+     -117.24221
+    ],
+    [
+     32.879673,
+     -117.242211
+    ],
+    [
+     32.879671,
+     -117.242395
+    ],
+    [
+     32.879746,
+     -117.242395
+    ],
+    [
+     32.879769,
+     -117.242397
+    ],
+    [
+     32.880347,
+     -117.242397
+    ],
+    [
+     32.880881,
+     -117.242399
+    ],
+    [
+     32.880922,
+     -117.242399
+    ],
+    [
+     32.880983,
+     -117.2424
+    ],
+    [
+     32.881076,
+     -117.2424
+    ],
+    [
+     32.881136,
+     -117.242402
+    ],
+    [
+     32.881165,
+     -117.242403
+    ],
+    [
+     32.881437,
+     -117.242407
+    ],
+    [
+     32.881502,
+     -117.242401
+    ],
+    [
+     32.881631,
+     -117.242374
+    ],
+    [
+     32.881649,
+     -117.242374
+    ],
+    [
+     32.881792,
+     -117.242371
+    ],
+    [
+     32.882034,
+     -117.24237
+    ],
+    [
+     32.882752,
+     -117.242379
+    ],
+    [
+     32.883184,
+     -117.242385
+    ],
+    [
+     32.883397,
+     -117.242389
+    ],
+    [
+     32.883672,
+     -117.242394
+    ],
+    [
+     32.883697,
+     -117.24239
+    ],
+    [
+     32.883788,
+     -117.242399
+    ],
+    [
+     32.883924,
+     -117.242402
+    ],
+    [
+     32.88395,
+     -117.242401
+    ],
+    [
+     32.884425,
+     -117.242402
+    ],
+    [
+     32.88449,
+     -117.242402
+    ],
+    [
+     32.88459,
+     -117.242403
+    ],
+    [
+     32.885295,
+     -117.242409
+    ],
+    [
+     32.886018,
+     -117.242418
+    ],
+    [
+     32.88635,
+     -117.242422
+    ],
+    [
+     32.886397,
+     -117.242424
+    ],
+    [
+     32.886871,
+     -117.242428
+    ],
+    [
+     32.887016,
+     -117.242424
+    ],
+    [
+     32.887164,
+     -117.242411
+    ],
+    [
+     32.887159,
+     -117.24235
+    ],
+    [
+     32.887099,
+     -117.242354
+    ],
+    [
+     32.887111,
+     -117.242332
+    ],
+    [
+     32.887115,
+     -117.242307
+    ],
+    [
+     32.887122,
+     -117.241654
+    ],
+    [
+     32.887076,
+     -117.241646
+    ],
+    [
+     32.886993,
+     -117.241631
+    ],
+    [
+     32.886903,
+     -117.241609
+    ],
+    [
+     32.886903,
+     -117.241635
+    ],
+    [
+     32.886889,
+     -117.241632
+    ],
+    [
+     32.88687,
+     -117.241631
+    ],
+    [
+     32.88687,
+     -117.241612
+    ],
+    [
+     32.886852,
+     -117.241609
+    ],
+    [
+     32.886834,
+     -117.241728
+    ],
+    [
+     32.886863,
+     -117.241728
+    ],
+    [
+     32.886881,
+     -117.241728
+    ],
+    [
+     32.886881,
+     -117.241749
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "School of Global Policy and Strategy",
+   "building": "Robinson Building Complex",
+   "lat": 32.88461,
+   "lon": -117.24111,
+   "arrive": "Tue 10:04 a.m.",
+   "ride_min": 6.4,
+   "ride_m": 498,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "School of Global Policy and Strategy",
+     "room": "1st floor Student Affairs",
+     "grad": 251,
+     "ugrad": 0,
+     "weight": 1.67,
+     "cards": {
+      "300": 5,
+      "350": 6,
+      "400": 7
+     },
+     "emails": [
+      "gps-studentaffairs@ucsd.edu"
+     ],
+     "hours": "Normal business hours; exact hours unpublished",
+     "note": "The exact room is unpublished. Map point is Robinson 1 (Administration) within the complex. Joint PhD also covered by the Political Science stop.",
+     "blast": [
+      "gps-studentaffairs@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88461,-117.24111&travelmode=bicycling",
+   "path": [
+    [
+     32.886881,
+     -117.241749
+    ],
+    [
+     32.88688,
+     -117.241913
+    ],
+    [
+     32.886805,
+     -117.241895
+    ],
+    [
+     32.886799,
+     -117.241932
+    ],
+    [
+     32.886755,
+     -117.241847
+    ],
+    [
+     32.886762,
+     -117.241852
+    ],
+    [
+     32.88677,
+     -117.241853
+    ],
+    [
+     32.886777,
+     -117.241852
+    ],
+    [
+     32.886784,
+     -117.241848
+    ],
+    [
+     32.88679,
+     -117.241842
+    ],
+    [
+     32.886794,
+     -117.241833
+    ],
+    [
+     32.886795,
+     -117.241824
+    ],
+    [
+     32.886793,
+     -117.241814
+    ],
+    [
+     32.886789,
+     -117.241806
+    ],
+    [
+     32.886783,
+     -117.241799
+    ],
+    [
+     32.886775,
+     -117.241796
+    ],
+    [
+     32.886767,
+     -117.241796
+    ],
+    [
+     32.886759,
+     -117.241798
+    ],
+    [
+     32.886753,
+     -117.241804
+    ],
+    [
+     32.886748,
+     -117.241812
+    ],
+    [
+     32.886746,
+     -117.241822
+    ],
+    [
+     32.886747,
+     -117.241831
+    ],
+    [
+     32.88673,
+     -117.241794
+    ],
+    [
+     32.886738,
+     -117.24176
+    ],
+    [
+     32.886704,
+     -117.241759
+    ],
+    [
+     32.886605,
+     -117.241755
+    ],
+    [
+     32.886586,
+     -117.24175
+    ],
+    [
+     32.886559,
+     -117.241722
+    ],
+    [
+     32.886517,
+     -117.241678
+    ],
+    [
+     32.886491,
+     -117.241665
+    ],
+    [
+     32.886438,
+     -117.241658
+    ],
+    [
+     32.886428,
+     -117.241658
+    ],
+    [
+     32.886384,
+     -117.241657
+    ],
+    [
+     32.886374,
+     -117.241658
+    ],
+    [
+     32.88628,
+     -117.241659
+    ],
+    [
+     32.886261,
+     -117.241659
+    ],
+    [
+     32.886148,
+     -117.241662
+    ],
+    [
+     32.886055,
+     -117.241661
+    ],
+    [
+     32.885982,
+     -117.24166
+    ],
+    [
+     32.885923,
+     -117.241658
+    ],
+    [
+     32.885868,
+     -117.241658
+    ],
+    [
+     32.885806,
+     -117.241656
+    ],
+    [
+     32.885718,
+     -117.241655
+    ],
+    [
+     32.885461,
+     -117.241653
+    ],
+    [
+     32.885435,
+     -117.241652
+    ],
+    [
+     32.885388,
+     -117.241612
+    ],
+    [
+     32.885219,
+     -117.24161
+    ],
+    [
+     32.885161,
+     -117.241609
+    ],
+    [
+     32.884873,
+     -117.241603
+    ],
+    [
+     32.884817,
+     -117.241604
+    ],
+    [
+     32.884481,
+     -117.241599
+    ],
+    [
+     32.88394,
+     -117.241591
+    ],
+    [
+     32.88394,
+     -117.241542
+    ],
+    [
+     32.883981,
+     -117.241542
+    ],
+    [
+     32.884081,
+     -117.241541
+    ],
+    [
+     32.884305,
+     -117.241269
+    ],
+    [
+     32.884307,
+     -117.241265
+    ],
+    [
+     32.884319,
+     -117.241279
+    ],
+    [
+     32.88433,
+     -117.241285
+    ],
+    [
+     32.884345,
+     -117.241293
+    ],
+    [
+     32.884364,
+     -117.241295
+    ],
+    [
+     32.884374,
+     -117.241296
+    ],
+    [
+     32.884403,
+     -117.241286
+    ],
+    [
+     32.884407,
+     -117.241283
+    ],
+    [
+     32.884426,
+     -117.241266
+    ],
+    [
+     32.884436,
+     -117.241254
+    ],
+    [
+     32.884443,
+     -117.241235
+    ],
+    [
+     32.88445,
+     -117.2412
+    ],
+    [
+     32.884447,
+     -117.241166
+    ],
+    [
+     32.884436,
+     -117.241138
+    ],
+    [
+     32.884418,
+     -117.241114
+    ],
+    [
+     32.884397,
+     -117.241099
+    ],
+    [
+     32.884369,
+     -117.241091
+    ],
+    [
+     32.884346,
+     -117.241096
+    ],
+    [
+     32.884345,
+     -117.241092
+    ],
+    [
+     32.884361,
+     -117.24109
+    ],
+    [
+     32.88436,
+     -117.241077
+    ],
+    [
+     32.884358,
+     -117.241066
+    ],
+    [
+     32.884401,
+     -117.241058
+    ],
+    [
+     32.88451,
+     -117.241032
+    ],
+    [
+     32.884509,
+     -117.241107
+    ]
+   ],
+   "note": "Student Affairs was empty Monday. If you left the cards there, just check this off."
+  },
+  {
+   "type": "stop",
+   "name": "Social Sciences Building",
+   "building": "Social Sciences Building",
+   "lat": 32.88404,
+   "lon": -117.24047,
+   "arrive": "Tue 10:12 a.m.",
+   "ride_min": 2.2,
+   "ride_m": 126,
+   "inside_min": 8,
+   "offices": [
+    {
+     "unit": "Sociology",
+     "room": "401",
+     "grad": 48,
+     "ugrad": 571,
+     "weight": 1.21,
+     "cards": {
+      "300": 5,
+      "350": 5,
+      "400": 6
+     },
+     "emails": [
+      "crecke@ucsd.edu",
+      "shanley@ucsd.edu"
+     ],
+     "hours": "Current walk-in schedule unpublished",
+     "note": "Main office and graduate coordinator share the same room. Department email is the management services officer. Science Studies and Interdisciplinary Environmental Research use the home department.",
+     "blast": [
+      "crecke@ucsd.edu",
+      "shanley@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88404,-117.24047&travelmode=bicycling",
+   "path": [
+    [
+     32.884509,
+     -117.241107
+    ],
+    [
+     32.88451,
+     -117.241032
+    ],
+    [
+     32.884401,
+     -117.241058
+    ],
+    [
+     32.884358,
+     -117.241066
+    ],
+    [
+     32.884339,
+     -117.241071
+    ],
+    [
+     32.884269,
+     -117.241086
+    ],
+    [
+     32.884172,
+     -117.240992
+    ],
+    [
+     32.884095,
+     -117.240918
+    ],
+    [
+     32.884102,
+     -117.240855
+    ],
+    [
+     32.884113,
+     -117.240811
+    ],
+    [
+     32.884128,
+     -117.240781
+    ],
+    [
+     32.884228,
+     -117.240665
+    ],
+    [
+     32.884168,
+     -117.240665
+    ],
+    [
+     32.884167,
+     -117.240563
+    ],
+    [
+     32.884121,
+     -117.240437
+    ],
+    [
+     32.884041,
+     -117.240435
+    ]
+   ],
+   "note": "Only Sociology is left here."
+  },
+  {
+   "type": "stop",
+   "name": "Powell-Focht Bioengineering Hall",
+   "building": "Powell-Focht Hall",
+   "lat": 32.88162,
+   "lon": -117.23436,
+   "arrive": "Tue 10:25 a.m.",
+   "ride_min": 5.1,
+   "ride_m": 695,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Bioengineering + Bioinformatics (BISB)",
+     "room": "Suite 141",
+     "grad": 488,
+     "ugrad": 581,
+     "weight": 4.14,
+     "cards": {
+      "300": 9,
+      "350": 11,
+      "400": 13
+     },
+     "emails": [
+      "be-gradinfo@ucsd.edu",
+      "svn001@ucsd.edu"
+     ],
+     "hours": "Graduate open advising via Zoom only, dates shared by email",
+     "note": "Use the Student Affairs entrance in Suite 141. General email is the Director of Student Affairs.",
+     "blast": [
+      "be-gradinfo@ucsd.edu",
+      "svn001@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88162,-117.23436&travelmode=bicycling",
+   "path": [
+    [
+     32.884041,
+     -117.240435
+    ],
+    [
+     32.883833,
+     -117.240429
+    ],
+    [
+     32.883806,
+     -117.240428
+    ],
+    [
+     32.883699,
+     -117.240425
+    ],
+    [
+     32.883556,
+     -117.240421
+    ],
+    [
+     32.883427,
+     -117.240422
+    ],
+    [
+     32.883426,
+     -117.24036
+    ],
+    [
+     32.883426,
+     -117.24032
+    ],
+    [
+     32.883424,
+     -117.240169
+    ],
+    [
+     32.883425,
+     -117.24004
+    ],
+    [
+     32.883427,
+     -117.239806
+    ],
+    [
+     32.883429,
+     -117.239052
+    ],
+    [
+     32.883429,
+     -117.238746
+    ],
+    [
+     32.883429,
+     -117.238714
+    ],
+    [
+     32.883425,
+     -117.23862
+    ],
+    [
+     32.883427,
+     -117.238563
+    ],
+    [
+     32.883429,
+     -117.238518
+    ],
+    [
+     32.883428,
+     -117.238487
+    ],
+    [
+     32.883426,
+     -117.238392
+    ],
+    [
+     32.883425,
+     -117.238322
+    ],
+    [
+     32.883406,
+     -117.238082
+    ],
+    [
+     32.883364,
+     -117.237858
+    ],
+    [
+     32.883328,
+     -117.237702
+    ],
+    [
+     32.883295,
+     -117.237604
+    ],
+    [
+     32.882872,
+     -117.236332
+    ],
+    [
+     32.882842,
+     -117.2362
+    ],
+    [
+     32.882825,
+     -117.236061
+    ],
+    [
+     32.882816,
+     -117.235931
+    ],
+    [
+     32.882821,
+     -117.235802
+    ],
+    [
+     32.882757,
+     -117.235789
+    ],
+    [
+     32.882711,
+     -117.235778
+    ],
+    [
+     32.882648,
+     -117.235752
+    ],
+    [
+     32.88259,
+     -117.235707
+    ],
+    [
+     32.882307,
+     -117.235374
+    ],
+    [
+     32.882043,
+     -117.235059
+    ],
+    [
+     32.881964,
+     -117.234962
+    ],
+    [
+     32.881779,
+     -117.234735
+    ],
+    [
+     32.881712,
+     -117.234629
+    ],
+    [
+     32.881715,
+     -117.234468
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Jacobs Hall",
+   "building": "Jacobs Hall (EBU I)",
+   "lat": 32.88166,
+   "lon": -117.23528,
+   "arrive": "Tue 10:35 a.m.",
+   "ride_min": 4.2,
+   "ride_m": 155,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Electrical and Computer Engineering",
+     "room": "2700",
+     "grad": 871,
+     "ugrad": 1321,
+     "weight": 7.83,
+     "cards": {
+      "300": 15,
+      "350": 18,
+      "400": 22
+     },
+     "emails": [
+      "ecemsadvising@ucsd.edu"
+     ],
+     "hours": "Walk-ins welcome; see Student Affairs calendars for hours",
+     "note": "Graduate Student Affairs suite on floor 2. General department email unverified.",
+     "blast": [
+      "ecemsadvising@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88166,-117.23528&travelmode=bicycling",
+   "path": [
+    [
+     32.881715,
+     -117.234468
+    ],
+    [
+     32.881712,
+     -117.234629
+    ],
+    [
+     32.881537,
+     -117.234625
+    ],
+    [
+     32.881326,
+     -117.234621
+    ],
+    [
+     32.881291,
+     -117.23462
+    ],
+    [
+     32.881287,
+     -117.234945
+    ],
+    [
+     32.881285,
+     -117.23517
+    ],
+    [
+     32.881319,
+     -117.23517
+    ],
+    [
+     32.881358,
+     -117.235171
+    ],
+    [
+     32.881358,
+     -117.235176
+    ],
+    [
+     32.881357,
+     -117.235218
+    ],
+    [
+     32.881373,
+     -117.235218
+    ],
+    [
+     32.881374,
+     -117.235159
+    ],
+    [
+     32.881387,
+     -117.235159
+    ],
+    [
+     32.881387,
+     -117.235209
+    ],
+    [
+     32.881387,
+     -117.235219
+    ],
+    [
+     32.881404,
+     -117.235219
+    ],
+    [
+     32.881403,
+     -117.235192
+    ],
+    [
+     32.881501,
+     -117.235191
+    ]
+   ],
+   "note": "Stacey asked for the Student Affairs suite, 9 a.m. to 3:30 p.m."
+  },
+  {
+   "type": "stop",
+   "name": "CSE Building",
+   "building": "CSE Building",
+   "lat": 32.88187,
+   "lon": -117.23348,
+   "arrive": "Tue 10:47 a.m.",
+   "ride_min": 5.6,
+   "ride_m": 250,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Computer Science and Engineering",
+     "room": "1200",
+     "grad": 1126,
+     "ugrad": 1791,
+     "weight": 10.26,
+     "cards": {
+      "300": 18,
+      "350": 23,
+      "400": 28
+     },
+     "emails": [
+      "cse-phd-advisors@ucsd.edu",
+      "cse-ms-advisors@ucsd.edu",
+      "cse-grad-wes@ucsd.edu"
+     ],
+     "hours": "Advising hours vary by published calendar",
+     "note": "Use first-floor west-wing Student Affairs. Wireless Embedded Systems uses the CSE master's advising office. The CSE site has a renovation notice, and the active advising page still lists room 1200. General department inbox unverified.",
+     "blast": [
+      "cse-phd-advisors@ucsd.edu",
+      "cse-ms-advisors@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88187,-117.23348&travelmode=bicycling",
+   "path": [
+    [
+     32.881501,
+     -117.235191
+    ],
+    [
+     32.881403,
+     -117.235192
+    ],
+    [
+     32.881404,
+     -117.235219
+    ],
+    [
+     32.881387,
+     -117.235219
+    ],
+    [
+     32.881387,
+     -117.235209
+    ],
+    [
+     32.881387,
+     -117.235159
+    ],
+    [
+     32.881374,
+     -117.235159
+    ],
+    [
+     32.881373,
+     -117.235218
+    ],
+    [
+     32.881357,
+     -117.235218
+    ],
+    [
+     32.881358,
+     -117.235176
+    ],
+    [
+     32.881358,
+     -117.235171
+    ],
+    [
+     32.881319,
+     -117.23517
+    ],
+    [
+     32.881285,
+     -117.23517
+    ],
+    [
+     32.881287,
+     -117.234945
+    ],
+    [
+     32.881291,
+     -117.23462
+    ],
+    [
+     32.881293,
+     -117.234182
+    ],
+    [
+     32.881294,
+     -117.234099
+    ],
+    [
+     32.881293,
+     -117.233888
+    ],
+    [
+     32.881323,
+     -117.233849
+    ],
+    [
+     32.88132,
+     -117.233808
+    ],
+    [
+     32.881339,
+     -117.233788
+    ],
+    [
+     32.881416,
+     -117.233702
+    ],
+    [
+     32.881499,
+     -117.233598
+    ],
+    [
+     32.88155,
+     -117.233538
+    ],
+    [
+     32.881623,
+     -117.233446
+    ],
+    [
+     32.881708,
+     -117.233346
+    ],
+    [
+     32.881756,
+     -117.233414
+    ],
+    [
+     32.881787,
+     -117.233455
+    ],
+    [
+     32.881818,
+     -117.233493
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Engineering Building Unit II",
+   "building": "EBU II",
+   "lat": 32.88116,
+   "lon": -117.23302,
+   "arrive": "Tue 10:55 a.m.",
+   "ride_min": 2.1,
+   "ride_m": 92,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Mechanical & Aerospace Eng. / Materials Science",
+     "room": "1st floor Student Affairs",
+     "grad": 523,
+     "ugrad": 1162,
+     "weight": 5.28,
+     "cards": {
+      "300": 11,
+      "350": 13,
+      "400": 16
+     },
+     "emails": [
+      "mae-gradadvising@ucsd.edu",
+      "mats-advising@ucsd.edu",
+      "coseadvising@ucsd.edu",
+      "aalpaslan@ucsd.edu"
+     ],
+     "hours": "Student Affairs Mon–Fri 8am–noon and 1–4pm; graduate advising by appointment in person",
+     "note": "Materials Science and Engineering explicitly uses shared MAE/MATS Student Affairs. Convergent Systems Engineering is housed in MAE in partnership with Rady and Engineering Executive Education. MAE general contact is the Student Affairs director. Suite number unverified.",
+     "blast": [
+      "mae-gradadvising@ucsd.edu",
+      "aalpaslan@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88116,-117.23302&travelmode=bicycling",
+   "path": [
+    [
+     32.881818,
+     -117.233493
+    ],
+    [
+     32.881787,
+     -117.233455
+    ],
+    [
+     32.881756,
+     -117.233414
+    ],
+    [
+     32.881708,
+     -117.233346
+    ],
+    [
+     32.881623,
+     -117.233446
+    ],
+    [
+     32.881561,
+     -117.233415
+    ],
+    [
+     32.881477,
+     -117.233411
+    ],
+    [
+     32.881427,
+     -117.233346
+    ],
+    [
+     32.881418,
+     -117.233336
+    ],
+    [
+     32.881379,
+     -117.233328
+    ],
+    [
+     32.881359,
+     -117.233325
+    ],
+    [
+     32.881184,
+     -117.233115
+    ]
+   ],
+   "note": "Akemi Alpaslan plans to pick these up and share with staff."
+  },
+  {
+   "type": "stop",
+   "name": "Halıcıoğlu Data Science Institute",
+   "building": "HDSI",
+   "lat": 32.88056,
+   "lon": -117.23381,
+   "arrive": "Tue 11:05 a.m.",
+   "ride_min": 3.3,
+   "ride_m": 152,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Data Science (HDSI)",
+     "room": "110",
+     "grad": 463,
+     "ugrad": 1301,
+     "weight": 5.09,
+     "cards": {
+      "300": 11,
+      "350": 13,
+      "400": 15
+     },
+     "emails": [
+      "dscgradinfo@ucsd.edu",
+      "mas-dse@ucsd.edu",
+      "yvwu@ucsd.edu",
+      "hsdsc@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Graduate advising room 110. Yvonne Wu's staff listing gives HDSI 212 for the Data Science and Engineering MAS. Live school profile identifies the new host, while some catalog/engineering pages still list the former engineering relationship.",
+     "blast": [
+      "dscgradinfo@ucsd.edu",
+      "hsdsc@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.88056,-117.23381&travelmode=bicycling",
+   "path": [
+    [
+     32.881184,
+     -117.233115
+    ],
+    [
+     32.881184,
+     -117.233115
+    ],
+    [
+     32.881004,
+     -117.233329
+    ],
+    [
+     32.880999,
+     -117.233329
+    ],
+    [
+     32.880962,
+     -117.233326
+    ],
+    [
+     32.880948,
+     -117.233343
+    ],
+    [
+     32.880801,
+     -117.233521
+    ],
+    [
+     32.880998,
+     -117.233783
+    ],
+    [
+     32.881023,
+     -117.233817
+    ],
+    [
+     32.881022,
+     -117.233937
+    ],
+    [
+     32.880999,
+     -117.233934
+    ],
+    [
+     32.880913,
+     -117.233931
+    ],
+    [
+     32.880898,
+     -117.233944
+    ],
+    [
+     32.880677,
+     -117.233943
+    ],
+    [
+     32.880662,
+     -117.233971
+    ],
+    [
+     32.880634,
+     -117.233977
+    ],
+    [
+     32.880634,
+     -117.233977
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Structural & Materials Engineering",
+   "building": "SME",
+   "lat": 32.87982,
+   "lon": -117.23303,
+   "arrive": "Tue 11:15 a.m.",
+   "ride_min": 4.2,
+   "ride_m": 396,
+   "inside_min": 12,
+   "offices": [
+    {
+     "unit": "Chemical and Nano Engineering",
+     "room": "240",
+     "grad": 154,
+     "ugrad": 828,
+     "weight": 2.31,
+     "cards": {
+      "300": 6,
+      "350": 8,
+      "400": 8
+     },
+     "emails": [
+      "ne-gradinfo@ucsd.edu",
+      "tbongiovanne@ucsd.edu"
+     ],
+     "hours": "Graduate advising drop-in Mon 1–2pm, Tue 10am–noon by appointment",
+     "note": "Use main office 240 or Graduate Affairs 240A. Teal Bongiovanne is the listed business office assistant.",
+     "blast": [
+      "ne-gradinfo@ucsd.edu",
+      "tbongiovanne@ucsd.edu"
+     ]
+    },
+    {
+     "unit": "Structural Engineering",
+     "room": "340",
+     "grad": 209,
+     "ugrad": 930,
+     "weight": 2.83,
+     "cards": {
+      "300": 7,
+      "350": 9,
+      "400": 10
+     },
+     "emails": [
+      "se-sa-grad@ucsd.edu",
+      "lverfaillie@ucsd.edu",
+      "se-sa@ucsd.edu"
+     ],
+     "hours": "In-person graduate advising by appointment Wed/Thu",
+     "note": "Third-floor Student Affairs Suite 340. Business Office is Suite 341. General email in CSV is the Student Affairs inbox.",
+     "blast": [
+      "se-sa-grad@ucsd.edu",
+      "se-sa@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87982,-117.23303&travelmode=bicycling",
+   "path": [
+    [
+     32.880634,
+     -117.233977
+    ],
+    [
+     32.88062,
+     -117.234003
+    ],
+    [
+     32.880459,
+     -117.234009
+    ],
+    [
+     32.880446,
+     -117.233969
+    ],
+    [
+     32.880155,
+     -117.233973
+    ],
+    [
+     32.880151,
+     -117.233884
+    ],
+    [
+     32.880145,
+     -117.233721
+    ],
+    [
+     32.880144,
+     -117.233622
+    ],
+    [
+     32.880086,
+     -117.233621
+    ],
+    [
+     32.880088,
+     -117.233557
+    ],
+    [
+     32.880099,
+     -117.233503
+    ],
+    [
+     32.880108,
+     -117.233459
+    ],
+    [
+     32.880141,
+     -117.233352
+    ],
+    [
+     32.880196,
+     -117.233254
+    ],
+    [
+     32.880266,
+     -117.233164
+    ],
+    [
+     32.88032,
+     -117.233098
+    ],
+    [
+     32.88034,
+     -117.233073
+    ],
+    [
+     32.880395,
+     -117.233008
+    ],
+    [
+     32.880352,
+     -117.232948
+    ],
+    [
+     32.880319,
+     -117.232896
+    ],
+    [
+     32.880265,
+     -117.232811
+    ],
+    [
+     32.880204,
+     -117.23266
+    ],
+    [
+     32.880175,
+     -117.232559
+    ],
+    [
+     32.880135,
+     -117.23248
+    ],
+    [
+     32.88008,
+     -117.232253
+    ],
+    [
+     32.880061,
+     -117.232161
+    ],
+    [
+     32.880058,
+     -117.232116
+    ],
+    [
+     32.880044,
+     -117.232107
+    ],
+    [
+     32.880013,
+     -117.232078
+    ],
+    [
+     32.87999,
+     -117.232038
+    ],
+    [
+     32.8798,
+     -117.232008
+    ],
+    [
+     32.879785,
+     -117.232054
+    ],
+    [
+     32.87978,
+     -117.232071
+    ],
+    [
+     32.879583,
+     -117.232609
+    ],
+    [
+     32.879671,
+     -117.232669
+    ],
+    [
+     32.879716,
+     -117.232753
+    ],
+    [
+     32.87972,
+     -117.23287
+    ],
+    [
+     32.879701,
+     -117.233006
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "SERF",
+   "building": "Science & Engineering Research Facility",
+   "lat": 32.87961,
+   "lon": -117.23503,
+   "arrive": "Tue 11:29 a.m.",
+   "ride_min": 2.6,
+   "ride_m": 191,
+   "inside_min": 8,
+   "offices": [
+    {
+     "unit": "Astronomy and Astrophysics",
+     "room": "322",
+     "grad": 29,
+     "ugrad": 152,
+     "weight": 0.43,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 4
+     },
+     "emails": [
+      "astrophd-inquiry@ucsd.edu",
+      "AstroAdmin@ucsd.edu"
+     ],
+     "hours": "Business office Mon–Fri 10am–3:30pm; Student Affairs in person Mon/Tue/Thu/Fri",
+     "note": "Separate department and Student Affairs office on floor 3. Staff graduate coordinator unverified. Pat Diamond is the faculty point of contact.",
+     "blast": [
+      "astrophd-inquiry@ucsd.edu",
+      "AstroAdmin@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87961,-117.23503&travelmode=bicycling",
+   "path": [
+    [
+     32.879701,
+     -117.233006
+    ],
+    [
+     32.879615,
+     -117.233618
+    ],
+    [
+     32.879608,
+     -117.233706
+    ],
+    [
+     32.879595,
+     -117.233794
+    ],
+    [
+     32.879581,
+     -117.233891
+    ],
+    [
+     32.879497,
+     -117.234442
+    ],
+    [
+     32.879537,
+     -117.23449
+    ],
+    [
+     32.879527,
+     -117.234621
+    ],
+    [
+     32.879476,
+     -117.235005
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Pepper Canyon Hall",
+   "building": "Pepper Canyon Hall",
+   "lat": 32.87835,
+   "lon": -117.23374,
+   "arrive": "Tue 11:41 a.m.",
+   "ride_min": 3.6,
+   "ride_m": 224,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Public Health",
+     "room": "2nd floor",
+     "grad": 174,
+     "ugrad": 0,
+     "weight": 1.16,
+     "cards": {
+      "300": 5,
+      "350": 5,
+      "400": 6
+     },
+     "emails": [
+      "mphinfo@health.ucsd.edu",
+      "hsris@health.ucsd.edu",
+      "publichealthjdp@health.ucsd.edu",
+      "biostatistics@health.ucsd.edu",
+      "vsegall@health.ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Verified public location is specifically the UCSD joint doctoral coordinator's office on floor 2. A separate public MPH, Biostatistics, or Public Health PhD office could not be confirmed. General contact is the dean's executive assistant. Room number unverified.",
+     "blast": [
+      "mphinfo@health.ucsd.edu",
+      "vsegall@health.ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87835,-117.23374&travelmode=bicycling",
+   "path": [
+    [
+     32.879476,
+     -117.235005
+    ],
+    [
+     32.879527,
+     -117.234621
+    ],
+    [
+     32.879473,
+     -117.234611
+    ],
+    [
+     32.879488,
+     -117.234508
+    ],
+    [
+     32.879424,
+     -117.234496
+    ],
+    [
+     32.879379,
+     -117.234487
+    ],
+    [
+     32.878776,
+     -117.234369
+    ],
+    [
+     32.878709,
+     -117.234355
+    ],
+    [
+     32.878652,
+     -117.234347
+    ],
+    [
+     32.878608,
+     -117.234237
+    ],
+    [
+     32.878612,
+     -117.234221
+    ],
+    [
+     32.878645,
+     -117.233992
+    ],
+    [
+     32.878574,
+     -117.233976
     ],
     [
      32.87857,
-     -117.24072
+     -117.233975
     ],
     [
-     32.87836,
-     -117.24072
+     32.878407,
+     -117.233942
     ],
     [
-     32.87828,
-     -117.24073
+     32.878417,
+     -117.233875
     ],
     [
-     32.87823,
-     -117.24074
+     32.878332,
+     -117.233857
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Conrad Prebys Music Center",
+   "building": "Prebys Music Center",
+   "lat": 32.87804,
+   "lon": -117.23467,
+   "arrive": "Tue 11:51 a.m.",
+   "ride_min": 3.7,
+   "ride_m": 176,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Music",
+     "room": "197 (main office 192)",
+     "grad": 36,
+     "ugrad": 105,
+     "weight": 0.4,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 4
+     },
+     "emails": [
+      "mus-grad@ucsd.edu",
+      "garellano@ucsd.edu"
+     ],
+     "hours": "Mon–Fri 7:30 a.m.–3:30 p.m. (graduate office)",
+     "note": "Main department office is room 192. The catalog lists Comparative Studies in Language, Society, and Culture under Music at an older Mandeville address and directs applicants to their home departments. A current separate staffed office could not be verified.",
+     "blast": [
+      "mus-grad@ucsd.edu",
+      "garellano@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87804,-117.23467&travelmode=bicycling",
+   "path": [
+    [
+     32.878332,
+     -117.233857
     ],
     [
-     32.87812,
-     -117.24076
+     32.878417,
+     -117.233875
     ],
     [
-     32.87807,
-     -117.24077
+     32.878407,
+     -117.233942
     ],
     [
-     32.87803,
-     -117.24078
+     32.87857,
+     -117.233975
     ],
     [
-     32.87799,
-     -117.24081
+     32.878574,
+     -117.233976
     ],
     [
-     32.87794,
-     -117.24089
+     32.878645,
+     -117.233992
     ],
     [
-     32.8779,
-     -117.241
+     32.878612,
+     -117.234221
     ],
     [
-     32.87783,
-     -117.24106
+     32.878608,
+     -117.234237
     ],
     [
-     32.87778,
-     -117.24107
+     32.87859,
+     -117.234342
     ],
     [
-     32.87773,
-     -117.24106
+     32.878542,
+     -117.234338
     ],
     [
-     32.8777,
-     -117.24105
+     32.878512,
+     -117.23441
     ],
     [
-     32.87752,
-     -117.24094
+     32.8785,
+     -117.234432
     ],
     [
-     32.87743,
-     -117.24092
+     32.878453,
+     -117.234418
     ],
     [
-     32.87738,
-     -117.2409
+     32.87835,
+     -117.234453
     ],
     [
-     32.87702,
-     -117.2409
+     32.878254,
+     -117.234436
     ],
     [
-     32.87696,
-     -117.24088
+     32.87821,
+     -117.23438
     ],
     [
-     32.8769,
-     -117.24084
+     32.878001,
+     -117.234332
     ],
     [
-     32.87678,
-     -117.24074
+     32.877966,
+     -117.234603
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Medical Teaching Facility",
+   "building": "MTF",
+   "lat": 32.87594,
+   "lon": -117.23543,
+   "arrive": "Tue 12:03 p.m.",
+   "ride_min": 6.0,
+   "ride_m": 404,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Medical Scientist Training Program",
+     "room": "182",
+     "grad": 0,
+     "ugrad": 0,
+     "weight": 0.0,
+     "cards": {
+      "300": 3,
+      "350": 3,
+      "400": 3
+     },
+     "emails": [
+      "mstp@health.ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Distinct doctoral research program office serving the dual-degree track. Standalone Medicine MD excluded.",
+     "blast": [
+      "mstp@health.ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87594,-117.23543&travelmode=bicycling",
+   "path": [
+    [
+     32.877966,
+     -117.234603
     ],
     [
-     32.87654,
-     -117.24074
+     32.878001,
+     -117.234332
     ],
     [
-     32.87644,
-     -117.24073
+     32.877687,
+     -117.234271
     ],
     [
-     32.87602,
-     -117.24074
+     32.87766,
+     -117.23427
+    ],
+    [
+     32.877629,
+     -117.234269
+    ],
+    [
+     32.877585,
+     -117.234262
+    ],
+    [
+     32.877453,
+     -117.234243
+    ],
+    [
+     32.877139,
+     -117.234182
+    ],
+    [
+     32.877122,
+     -117.234055
+    ],
+    [
+     32.877057,
+     -117.234051
+    ],
+    [
+     32.876963,
+     -117.234052
+    ],
+    [
+     32.876907,
+     -117.234055
+    ],
+    [
+     32.876882,
+     -117.234058
+    ],
+    [
+     32.876814,
+     -117.234065
+    ],
+    [
+     32.876725,
+     -117.234078
+    ],
+    [
+     32.876737,
+     -117.234222
+    ],
+    [
+     32.876565,
+     -117.234245
+    ],
+    [
+     32.876503,
+     -117.23425
+    ],
+    [
+     32.876472,
+     -117.234233
+    ],
+    [
+     32.876452,
+     -117.234275
+    ],
+    [
+     32.876432,
+     -117.234312
+    ],
+    [
+     32.876405,
+     -117.234349
+    ],
+    [
+     32.876393,
+     -117.234378
+    ],
+    [
+     32.876362,
+     -117.234403
+    ],
+    [
+     32.876281,
+     -117.234466
+    ],
+    [
+     32.876208,
+     -117.234575
+    ],
+    [
+     32.876246,
+     -117.234661
+    ],
+    [
+     32.876287,
+     -117.23476
+    ],
+    [
+     32.876312,
+     -117.234853
+    ],
+    [
+     32.876322,
+     -117.234987
+    ],
+    [
+     32.876325,
+     -117.235051
+    ],
+    [
+     32.876283,
+     -117.235054
+    ],
+    [
+     32.875851,
+     -117.235053
+    ],
+    [
+     32.875814,
+     -117.235072
+    ],
+    [
+     32.875807,
+     -117.235386
+    ],
+    [
+     32.875807,
+     -117.235428
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Biomedical Sciences Building",
+   "building": "BSB",
+   "lat": 32.87565,
+   "lon": -117.23616,
+   "arrive": "Tue 12:10 p.m.",
+   "ride_min": 1.0,
+   "ride_m": 48,
+   "inside_min": 8,
+   "offices": [
+    {
+     "unit": "Biomedical Sciences Graduate Program",
+     "room": "5008",
+     "grad": 163,
+     "ugrad": 0,
+     "weight": 1.08,
+     "cards": {
+      "300": 5,
+      "350": 5,
+      "400": 6
+     },
+     "emails": [
+      "biomedsci@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Program inbox is the public general contact. Separate department inbox unverified.",
+     "blast": [
+      "biomedsci@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87565,-117.23616&travelmode=bicycling",
+   "path": [
+    [
+     32.875807,
+     -117.235428
+    ],
+    [
+     32.875806,
+     -117.235491
+    ],
+    [
+     32.875803,
+     -117.23582
+    ],
+    [
+     32.875802,
+     -117.235938
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Medical Education & Telemedicine",
+   "building": "MET",
+   "lat": 32.87532,
+   "lon": -117.23474,
+   "arrive": "Tue 12:21 p.m.",
+   "ride_min": 3.9,
+   "ride_m": 225,
+   "inside_min": 8,
+   "offices": [
+    {
+     "unit": "Physician Assistant Program",
+     "room": "330.04",
+     "grad": 59,
+     "ugrad": 0,
+     "weight": 0.39,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 4
+     },
+     "emails": [
+      "paeducation@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Catalog lists the program suite and specifies advising is for enrolled learners. Walk-in drop-off access and staff coordinator unverified.",
+     "blast": [
+      "paeducation@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87532,-117.23474&travelmode=bicycling",
+   "path": [
+    [
+     32.875802,
+     -117.235938
+    ],
+    [
+     32.875803,
+     -117.23582
+    ],
+    [
+     32.875806,
+     -117.235491
+    ],
+    [
+     32.875807,
+     -117.235386
+    ],
+    [
+     32.875814,
+     -117.235072
+    ],
+    [
+     32.87583,
+     -117.234293
+    ],
+    [
+     32.875804,
+     -117.234292
+    ],
+    [
+     32.87563,
+     -117.23429
+    ],
+    [
+     32.875625,
+     -117.234452
+    ],
+    [
+     32.875324,
+     -117.234446
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Skaggs Pharmacy",
+   "building": "Skaggs Pharmaceutical Sciences Bldg",
+   "lat": 32.87422,
+   "lon": -117.23571,
+   "arrive": "Tue 12:33 p.m.",
+   "ride_min": 3.4,
+   "ride_m": 236,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Skaggs School of Pharmacy",
+     "room": "1st floor",
+     "grad": 316,
+     "ugrad": 0,
+     "weight": 2.1,
+     "cards": {
+      "300": 6,
+      "350": 7,
+      "400": 8
+     },
+     "emails": [
+      "sspps-studentaffairs@health.ucsd.edu",
+      "pharmd@health.ucsd.edu",
+      "ddpm@ucsd.edu",
+      "pharmacy@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "The Pharmacy school academically manages the Drug Development and Product Management MS. Extended Studies administers advising. A current separate physical program office and Student Affairs room number could not be confirmed. The joint PhD uses the Biomedical Sciences office.",
+     "blast": [
+      "sspps-studentaffairs@health.ucsd.edu",
+      "pharmacy@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87422,-117.23571&travelmode=bicycling",
+   "path": [
+    [
+     32.875324,
+     -117.234446
+    ],
+    [
+     32.875148,
+     -117.234442
+    ],
+    [
+     32.87515,
+     -117.234374
+    ],
+    [
+     32.874978,
+     -117.234371
+    ],
+    [
+     32.874892,
+     -117.234377
+    ],
+    [
+     32.874836,
+     -117.234387
+    ],
+    [
+     32.874818,
+     -117.234451
+    ],
+    [
+     32.874815,
+     -117.23468
+    ],
+    [
+     32.874801,
+     -117.235256
+    ],
+    [
+     32.874795,
+     -117.235581
+    ],
+    [
+     32.874739,
+     -117.23558
+    ],
+    [
+     32.874222,
+     -117.235572
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Center for Neural Circuits & Behavior",
+   "building": "CNCB",
+   "lat": 32.87553,
+   "lon": -117.23837,
+   "arrive": "Tue 12:43 p.m.",
+   "ride_min": 4.4,
+   "ride_m": 359,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Neurosciences Graduate Program",
+     "room": "1st floor",
+     "grad": 89,
+     "ugrad": 0,
+     "weight": 0.59,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 4
+     },
+     "emails": [
+      "neurograd@health.ucsd.edu"
+     ],
+     "hours": "In person Tue–Thu; business hours Mon–Fri 9am–5:30pm",
+     "note": "Program invites drop-ins on in-person days. Room and separate department inbox unverified.",
+     "blast": [
+      "neurograd@health.ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87553,-117.23837&travelmode=bicycling",
+   "path": [
+    [
+     32.874222,
+     -117.235572
+    ],
+    [
+     32.874739,
+     -117.23558
+    ],
+    [
+     32.874795,
+     -117.235581
+    ],
+    [
+     32.874791,
+     -117.235864
+    ],
+    [
+     32.87479,
+     -117.235898
+    ],
+    [
+     32.874789,
+     -117.23603
+    ],
+    [
+     32.874788,
+     -117.236093
+    ],
+    [
+     32.874788,
+     -117.236132
+    ],
+    [
+     32.874783,
+     -117.236454
+    ],
+    [
+     32.874782,
+     -117.236527
+    ],
+    [
+     32.874781,
+     -117.236597
+    ],
+    [
+     32.874779,
+     -117.23674
+    ],
+    [
+     32.87478,
+     -117.236803
+    ],
+    [
+     32.874784,
+     -117.237062
+    ],
+    [
+     32.874764,
+     -117.23719
+    ],
+    [
+     32.874821,
+     -117.237201
+    ],
+    [
+     32.874828,
+     -117.237202
+    ],
+    [
+     32.874837,
+     -117.237206
+    ],
+    [
+     32.874882,
+     -117.237235
+    ],
+    [
+     32.874952,
+     -117.237263
+    ],
+    [
+     32.875137,
+     -117.237313
+    ],
+    [
+     32.875188,
+     -117.237351
+    ],
+    [
+     32.87525,
+     -117.23744
+    ],
+    [
+     32.87533,
+     -117.237564
+    ],
+    [
+     32.8754,
+     -117.237723
+    ],
+    [
+     32.875422,
+     -117.237811
+    ],
+    [
+     32.875383,
+     -117.237982
+    ],
+    [
+     32.875422,
+     -117.238108
+    ],
+    [
+     32.875452,
+     -117.238147
+    ],
+    [
+     32.875486,
+     -117.238164
+    ],
+    [
+     32.87554,
+     -117.238168
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "York Hall",
+   "building": "York Hall",
+   "lat": 32.87451,
+   "lon": -117.24,
+   "arrive": "Tue 12:55 p.m.",
+   "ride_min": 5.5,
+   "ride_m": 605,
+   "inside_min": 8,
+   "offices": [
+    {
+     "unit": "Chemistry & Biochemistry / BMB",
+     "room": "4010",
+     "grad": 296,
+     "ugrad": 1443,
+     "weight": 4.21,
+     "cards": {
+      "300": 9,
+      "350": 11,
+      "400": 13
+     },
+     "emails": [
+      "acresap@ucsd.edu",
+      "jrances@ucsd.edu",
+      "bmb-gradadvising@ucsd.edu",
+      "jrware@ucsd.edu"
+     ],
+     "hours": "Cresap's published fall on-campus schedule Mon/Wed/Thu 7:30am–4pm",
+     "note": "Biochemistry and Molecular Biophysics is a separate department with its own advising inbox. Chemistry's current Student Affairs directory assigns both PhD programs to the same manager in 4010D. A separate public drop-off could not be confirmed.",
+     "blast": [
+      "acresap@ucsd.edu",
+      "jrware@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87451,-117.24&travelmode=bicycling",
+   "path": [
+    [
+     32.87554,
+     -117.238168
+    ],
+    [
+     32.875486,
+     -117.238164
+    ],
+    [
+     32.875452,
+     -117.238147
+    ],
+    [
+     32.875422,
+     -117.238108
+    ],
+    [
+     32.875383,
+     -117.237982
+    ],
+    [
+     32.875358,
+     -117.238053
+    ],
+    [
+     32.875326,
+     -117.238119
+    ],
+    [
+     32.875274,
+     -117.238179
+    ],
+    [
+     32.875254,
+     -117.238219
+    ],
+    [
+     32.875246,
+     -117.23825
+    ],
+    [
+     32.875213,
+     -117.238223
+    ],
+    [
+     32.875167,
+     -117.238165
+    ],
+    [
+     32.874665,
+     -117.237955
+    ],
+    [
+     32.874722,
+     -117.237745
+    ],
+    [
+     32.874632,
+     -117.237646
+    ],
+    [
+     32.874566,
+     -117.23759
+    ],
+    [
+     32.874237,
+     -117.23809
+    ],
+    [
+     32.874217,
+     -117.23812
+    ],
+    [
+     32.874178,
+     -117.238182
+    ],
+    [
+     32.874105,
+     -117.238281
+    ],
+    [
+     32.874067,
+     -117.238338
+    ],
+    [
+     32.874049,
+     -117.238369
+    ],
+    [
+     32.873953,
+     -117.238511
+    ],
+    [
+     32.873883,
+     -117.23859
+    ],
+    [
+     32.873761,
+     -117.238689
+    ],
+    [
+     32.873646,
+     -117.238752
+    ],
+    [
+     32.873499,
+     -117.238826
+    ],
+    [
+     32.873393,
+     -117.238915
+    ],
+    [
+     32.873304,
+     -117.239005
+    ],
+    [
+     32.873214,
+     -117.23912
+    ],
+    [
+     32.873133,
+     -117.23924
+    ],
+    [
+     32.873122,
+     -117.239264
+    ],
+    [
+     32.873108,
+     -117.239292
+    ],
+    [
+     32.87303,
+     -117.239455
+    ],
+    [
+     32.873023,
+     -117.239464
+    ],
+    [
+     32.872985,
+     -117.23952
+    ],
+    [
+     32.873028,
+     -117.239569
+    ],
+    [
+     32.873034,
+     -117.239576
+    ],
+    [
+     32.873127,
+     -117.239632
+    ],
+    [
+     32.873253,
+     -117.239639
+    ],
+    [
+     32.873761,
+     -117.239641
+    ],
+    [
+     32.873952,
+     -117.239639
+    ],
+    [
+     32.87401,
+     -117.239614
+    ],
+    [
+     32.874063,
+     -117.239567
+    ],
+    [
+     32.874216,
+     -117.239625
+    ],
+    [
+     32.874428,
+     -117.239686
+    ],
+    [
+     32.874522,
+     -117.239691
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Galbraith Hall",
+   "building": "Galbraith Hall (Revelle)",
+   "lat": 32.87383,
+   "lon": -117.24093,
+   "arrive": "Tue 1:05 p.m.",
+   "ride_min": 2.7,
+   "ride_m": 200,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Theatre and Dance",
+     "room": "202",
+     "grad": 42,
+     "ugrad": 155,
+     "weight": 0.52,
+     "cards": {
+      "300": 4,
+      "350": 4,
+      "400": 4
+     },
+     "emails": [
+      "cpcaswell@ucsd.edu"
+     ],
+     "hours": "Mon–Fri 8 a.m.–noon and 1–4:30 p.m. (2022–23 handbook; current hours unverified)",
+     "note": "Main department office. No separately listed general department inbox located.",
+     "blast": [
+      "cpcaswell@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87383,-117.24093&travelmode=bicycling",
+   "path": [
+    [
+     32.874522,
+     -117.239691
+    ],
+    [
+     32.874428,
+     -117.239686
+    ],
+    [
+     32.874216,
+     -117.239625
+    ],
+    [
+     32.874063,
+     -117.239567
+    ],
+    [
+     32.87401,
+     -117.239614
+    ],
+    [
+     32.873952,
+     -117.239639
+    ],
+    [
+     32.873989,
+     -117.239708
+    ],
+    [
+     32.874018,
+     -117.239783
+    ],
+    [
+     32.874021,
+     -117.240147
+    ],
+    [
+     32.873996,
+     -117.240209
+    ],
+    [
+     32.873954,
+     -117.240243
+    ],
+    [
+     32.873709,
+     -117.240264
+    ],
+    [
+     32.873713,
+     -117.240406
+    ],
+    [
+     32.873721,
+     -117.240602
+    ],
+    [
+     32.873833,
+     -117.240603
+    ]
+   ]
+  },
+  {
+   "type": "stop",
+   "name": "Mandeville Center",
+   "building": "Mandeville Center",
+   "lat": 32.87779,
+   "lon": -117.23998,
+   "arrive": "Tue 1:18 p.m.",
+   "ride_min": 6.8,
+   "ride_m": 1088,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Visual Arts",
+     "room": "216",
+     "grad": 54,
+     "ugrad": 643,
+     "weight": 1.36,
+     "cards": {
+      "300": 5,
+      "350": 6,
+      "400": 6
+     },
+     "emails": [
+      "vis-grad@ucsd.edu",
+      "vis-ug@ucsd.edu"
+     ],
+     "hours": "Mon–Fri 8:30 a.m.–noon and 1–4 p.m. (main office)",
+     "note": "Use main office 216. The contact page lists graduate advising at 227 and the coordinator profile lists 228. Department email is the published student services contact at 216.",
+     "blast": [
+      "vis-grad@ucsd.edu",
+      "vis-ug@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87779,-117.23998&travelmode=bicycling",
+   "path": [
+    [
+     32.873833,
+     -117.240603
+    ],
+    [
+     32.873721,
+     -117.240602
+    ],
+    [
+     32.873713,
+     -117.240406
+    ],
+    [
+     32.873709,
+     -117.240264
+    ],
+    [
+     32.873954,
+     -117.240243
+    ],
+    [
+     32.873996,
+     -117.240209
+    ],
+    [
+     32.874021,
+     -117.240147
+    ],
+    [
+     32.874018,
+     -117.239783
+    ],
+    [
+     32.873989,
+     -117.239708
+    ],
+    [
+     32.873952,
+     -117.239639
+    ],
+    [
+     32.873761,
+     -117.239641
+    ],
+    [
+     32.873253,
+     -117.239639
+    ],
+    [
+     32.873127,
+     -117.239632
+    ],
+    [
+     32.873034,
+     -117.239576
+    ],
+    [
+     32.873028,
+     -117.239569
+    ],
+    [
+     32.872985,
+     -117.23952
+    ],
+    [
+     32.873023,
+     -117.239464
+    ],
+    [
+     32.87303,
+     -117.239455
+    ],
+    [
+     32.873108,
+     -117.239292
+    ],
+    [
+     32.873122,
+     -117.239264
+    ],
+    [
+     32.873133,
+     -117.23924
+    ],
+    [
+     32.873214,
+     -117.23912
+    ],
+    [
+     32.873304,
+     -117.239005
+    ],
+    [
+     32.873393,
+     -117.238915
+    ],
+    [
+     32.873499,
+     -117.238826
+    ],
+    [
+     32.873646,
+     -117.238752
+    ],
+    [
+     32.873761,
+     -117.238689
+    ],
+    [
+     32.873883,
+     -117.23859
+    ],
+    [
+     32.873953,
+     -117.238511
+    ],
+    [
+     32.874049,
+     -117.238369
+    ],
+    [
+     32.874067,
+     -117.238338
+    ],
+    [
+     32.874105,
+     -117.238281
+    ],
+    [
+     32.874178,
+     -117.238182
+    ],
+    [
+     32.874258,
+     -117.23822
+    ],
+    [
+     32.875503,
+     -117.239008
+    ],
+    [
+     32.875645,
+     -117.239069
+    ],
+    [
+     32.875761,
+     -117.239093
+    ],
+    [
+     32.875882,
+     -117.239103
     ],
     [
      32.87591,
-     -117.24072
+     -117.2391
     ],
     [
-     32.87582,
-     -117.24072
+     32.875988,
+     -117.239084
     ],
     [
-     32.87578,
-     -117.24072
+     32.876095,
+     -117.239059
     ],
     [
-     32.87575,
-     -117.24072
+     32.876241,
+     -117.239005
     ],
     [
-     32.87572,
-     -117.24071
+     32.876398,
+     -117.238928
     ],
     [
-     32.8757,
-     -117.2407
+     32.876522,
+     -117.238843
     ],
     [
-     32.8755,
-     -117.2407
+     32.87664,
+     -117.238731
     ],
     [
-     32.8755,
-     -117.2408
+     32.876725,
+     -117.238628
     ],
     [
-     32.8755,
-     -117.24095
+     32.876778,
+     -117.238542
     ],
     [
-     32.87539,
-     -117.24104
+     32.87681,
+     -117.238492
+    ],
+    [
+     32.876875,
+     -117.238361
+    ],
+    [
+     32.8769,
+     -117.238297
+    ],
+    [
+     32.877001,
+     -117.238351
+    ],
+    [
+     32.877047,
+     -117.238375
+    ],
+    [
+     32.877066,
+     -117.238383
+    ],
+    [
+     32.877503,
+     -117.238556
+    ],
+    [
+     32.877987,
+     -117.238705
+    ],
+    [
+     32.878135,
+     -117.238762
+    ],
+    [
+     32.878178,
+     -117.238787
+    ],
+    [
+     32.878233,
+     -117.238786
+    ],
+    [
+     32.878268,
+     -117.238809
+    ],
+    [
+     32.878319,
+     -117.238892
+    ],
+    [
+     32.878342,
+     -117.238955
+    ],
+    [
+     32.878359,
+     -117.239019
+    ],
+    [
+     32.878378,
+     -117.23911
+    ],
+    [
+     32.878382,
+     -117.239206
+    ],
+    [
+     32.878361,
+     -117.239284
+    ],
+    [
+     32.878355,
+     -117.239602
+    ],
+    [
+     32.878339,
+     -117.239761
+    ],
+    [
+     32.878314,
+     -117.239852
+    ],
+    [
+     32.878253,
+     -117.239893
+    ],
+    [
+     32.877914,
+     -117.239905
     ]
    ]
   }

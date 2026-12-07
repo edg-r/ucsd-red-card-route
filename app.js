@@ -3,8 +3,8 @@
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const store = {
-  get(k, d) { try { const v = localStorage.getItem("rcr-" + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("rcr-" + k, JSON.stringify(v)); } catch { /* private mode: keep in memory */ } }
+  get(k, d) { try { const v = localStorage.getItem("rcr2-" + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("rcr2-" + k, JSON.stringify(v)); } catch { /* private mode: keep in memory */ } }
 };
 
 let data, stops, breakStop, extra = [];
@@ -104,7 +104,7 @@ function renderNext() {
     box.innerHTML = `<div class="hero meeting"><p class="hero-when">Next: ${esc(s.when)}</p>
       <h1>${esc(s.name)}</h1><p class="hero-where">${esc(s.building)}</p>
       <div class="actions"><a class="btn go" href="${esc(mapsFor(s))}" target="_blank" rel="noopener">Directions</a>
-      <button type="button" class="btn" data-met>Lunch and GO GPS done, resume route</button></div></div>`;
+      <button type="button" class="btn" data-met>${esc(s.button || "Lunch and GO GPS done, resume route")}</button></div></div>`;
     return;
   }
   const left = s.offices.filter(o => !done.has(key(s, o))).reduce((a, o) => a + o.cards[size], 0);
@@ -132,7 +132,7 @@ function renderList() {
     if (s.type === "break") return `<li class="break"><h3>${esc(s.when)}: ${esc(s.name)}</h3>
       <p>${esc(s.building)}. ${esc(s.note)}</p>
       <a class="btn" href="${esc(mapsFor(s))}" target="_blank" rel="noopener">Directions</a>
-      <label><input type="checkbox" data-metbox ${meetingOver() ? "checked" : ""}>Lunch and GO GPS done</label></li>`;
+      <label><input type="checkbox" data-metbox ${meetingOver() ? "checked" : ""}>${esc(s.check || "Lunch and GO GPS done")}</label></li>`;
     const d = isDone(s);
     return `<li class="stop${d ? " done" : ""}${s === nxt ? " is-next" : ""}" id="stop-${s.n}">
       <div class="stop-head"><span class="num">${s.n}</span>
@@ -172,7 +172,7 @@ const hrs = m => m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m 
 const minutes = t => { const m = t.match(/(\d+):(\d+)\s*([ap])/); return (m[1] % 12 + (m[3] === "p" ? 12 : 0)) * 60 + +m[2]; };
 
 function renderStats() {
-  const m = data.summary, total = minutes(m.finish) - minutes(m.start), meet = 120, lunch = total - m.ride_min - m.inside_min - meet, buffer = 16 * 60 + 30 - minutes(m.finish);
+  const m = data.summary, total = minutes(m.finish) - minutes(m.start), meet = m.replanned ? 0 : 120, lunch = Math.max(0, total - m.ride_min - m.inside_min - meet), buffer = 16 * 60 + 30 - minutes(m.finish);
   const all = [...stops.flatMap(s => s.offices), ...extra.map(o => ({...o, grad: OVERFLOW_GRAD[o.unit] ?? 0}))];
   const planned = all.reduce((a, o) => a + o.cards[size], 0);
   const rows = all.map(o => ({o, g: o.grad / m.grad_total * 100, c: o.cards[size] / planned * 100}))
@@ -186,8 +186,8 @@ function renderStats() {
     "Graduate and Professional Student Association (GPSA)"
   ];
   $("#view-stats").innerHTML = `
-    <h2 class="page">Done by about ${esc(m.finish)}</h2>
-    <p class="warn">${hrs(buffer)} of buffer before offices close at 4:30 p.m. Leave Robinson by 2:00 p.m.</p>
+    <h2 class="page">${m.replanned ? `Monday done about ${esc(m.finish)}. Tuesday done about ${esc(m.tue_finish)}` : `Done by about ${esc(m.finish)}`}</h2>
+    <p class="warn">${m.replanned ? "Physics must get its cards before 4:30 p.m. Monday. Skip Applied Physics and Mathematics if it is past 4:25 p.m." : `${hrs(buffer)} of buffer before offices close at 4:30 p.m. Leave Robinson by 2:00 p.m.`}</p>
     <div class="timeline" role="img" aria-label="Of ${hrs(total)}: riding ${m.ride_min} minutes, inside buildings ${m.inside_min} minutes, lunch and GO GPS ${meet} minutes, slack ${lunch} minutes">
       <i class="k-ride" style="flex:${m.ride_min}"></i><i class="k-in" style="flex:${m.inside_min}"></i><i class="k-meet" style="flex:${meet}"></i><i class="k-lunch" style="flex:${lunch}"></i></div>
     <table class="times">
@@ -315,7 +315,7 @@ function renderGM() {
   const lunch = stops.find(s => s.lunch);
   const am = [data.start, ...rideStops.filter(s => !s.afternoon), breakStop];
   const pm = rideStops.filter(s => s.afternoon);
-  const legs = [...chunks(am).map((c, i) => [`Morning ${i + 1}`, c]), ...(lunch ? [["Meeting to lunch", [breakStop, lunch]]] : []), ...chunks(pm).map((c, i) => [`Afternoon ${i + 1}`, c])];
+  const legs = [...chunks(am).map((c, i) => [`${data.summary.replanned ? "Monday" : "Morning"} ${i + 1}`, c]), ...(lunch ? [["Meeting to lunch", [breakStop, lunch]]] : []), ...chunks(pm).map((c, i) => [`${data.summary.replanned ? "Tuesday" : "Afternoon"} ${i + 1}`, c])];
   // live path: from where you are through the next open stops in this half of the day
   const nx = nextUp();
   let live = [];
