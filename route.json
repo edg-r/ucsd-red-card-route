@@ -9,11 +9,11 @@
    "GO GPS meeting, Robinson 1301, 1 to 2 p.m."
   ],
   "am_end": "11:56 a.m.",
-  "ride_min": 120,
-  "ride_km": 10.4,
-  "inside_min": 222,
-  "n_stops": 27,
-  "n_offices": 36,
+  "ride_min": 123,
+  "ride_km": 10.6,
+  "inside_min": 232,
+  "n_stops": 28,
+  "n_offices": 37,
   "reserve": {
    "300": 30,
    "350": 35,
@@ -213,7 +213,7 @@
    ]
   ],
   "routing": "Travel times and lines follow real campus paths from OpenStreetMap bike routing (bike lanes and roads; footpaths at walking pace).",
-  "tue_finish": "1:19 p.m.",
+  "tue_finish": "1:31 p.m.",
   "replanned": true
  },
  "start": {
@@ -2285,39 +2285,39 @@
   },
   {
    "type": "stop",
-   "name": "Mandler Hall",
-   "building": "Mandler Hall",
-   "lat": 32.8793,
-   "lon": -117.24214,
+   "name": "Applied Physics & Mathematics",
+   "building": "AP&M",
+   "lat": 32.87901,
+   "lon": -117.24135,
    "arrive": "Tue 9:30 a.m.",
-   "ride_min": 4.1,
-   "ride_m": 243,
-   "inside_min": 6,
+   "ride_min": 4.2,
+   "ride_m": 276,
+   "inside_min": 10,
    "offices": [
     {
-     "unit": "Psychology",
-     "room": "1533 student services",
-     "grad": 70,
-     "ugrad": 3056,
-     "weight": 5.21,
+     "unit": "Linguistics",
+     "room": "3216",
+     "grad": 20,
+     "ugrad": 182,
+     "weight": 0.42,
      "cards": {
-      "300": 11,
-      "350": 13,
-      "400": 15
+      "300": 4,
+      "350": 4,
+      "400": 4
      },
      "emails": [
-      "jhelfond@ucsd.edu",
-      "cnunez@ucsd.edu"
+      "linginfo-g@ucsd.edu",
+      "cknerr@ucsd.edu"
      ],
-     "hours": "",
-     "note": "Administrative office is McGill Hall 5217. Clinical Psychology is a separate joint doctorate through UC San Diego Psychiatry and San Diego State University, with its published program office at San Diego State University. Department email is the chief administrative officer. Current office hours unpublished.",
+     "hours": "Advising by appointment via phone or Zoom",
+     "note": "Graduate and undergraduate advising share the listed coordinator room. The chief administrative officer is in 4161. Linguistics is in Social Sciences.",
      "blast": [
-      "jhelfond@ucsd.edu",
-      "cnunez@ucsd.edu"
+      "linginfo-g@ucsd.edu",
+      "cknerr@ucsd.edu"
      ]
     }
    ],
-   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8793,-117.24214&travelmode=bicycling",
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.87901,-117.24135&travelmode=bicycling",
    "path": [
     [
      32.8804,
@@ -2369,71 +2369,162 @@
     ],
     [
      32.879762,
-     -117.240963
+     -117.240826
     ],
     [
-     32.879754,
-     -117.241053
+     32.879736,
+     -117.240715
     ],
     [
-     32.879738,
-     -117.241124
+     32.879725,
+     -117.240619
     ],
     [
-     32.879697,
-     -117.241268
+     32.879688,
+     -117.240619
     ],
     [
-     32.879685,
-     -117.241318
+     32.879467,
+     -117.240614
     ],
     [
-     32.879679,
-     -117.241376
+     32.879393,
+     -117.240607
     ],
     [
-     32.879678,
-     -117.241462
+     32.879343,
+     -117.240593
     ],
     [
-     32.879678,
-     -117.24151
+     32.879292,
+     -117.240569
     ],
     [
-     32.879675,
-     -117.241925
+     32.879247,
+     -117.240543
     ],
     [
-     32.879673,
-     -117.242211
+     32.879161,
+     -117.24052
     ],
     [
-     32.879642,
-     -117.24221
+     32.879132,
+     -117.240519
     ],
     [
-     32.879635,
-     -117.242209
+     32.879083,
+     -117.240511
     ],
     [
-     32.879636,
-     -117.24216
+     32.879072,
+     -117.240511
     ],
     [
-     32.879554,
-     -117.242159
+     32.879101,
+     -117.240588
     ],
     [
-     32.879539,
-     -117.242159
+     32.879152,
+     -117.240685
     ],
     [
-     32.879449,
-     -117.242156
+     32.879151,
+     -117.240859
     ],
     [
-     32.87944,
-     -117.242156
+     32.87915,
+     -117.240909
+    ],
+    [
+     32.879148,
+     -117.241001
+    ],
+    [
+     32.879147,
+     -117.241027
+    ],
+    [
+     32.879148,
+     -117.241104
+    ],
+    [
+     32.879173,
+     -117.24122
+    ],
+    [
+     32.879163,
+     -117.241365
+    ]
+   ],
+   "note": "Linguistics was closed Monday. Math got its cards Monday."
+  },
+  {
+   "type": "stop",
+   "name": "Mandler Hall",
+   "building": "Mandler Hall",
+   "lat": 32.8793,
+   "lon": -117.24214,
+   "arrive": "Tue 9:42 a.m.",
+   "ride_min": 2.5,
+   "ride_m": 143,
+   "inside_min": 6,
+   "offices": [
+    {
+     "unit": "Psychology",
+     "room": "1533 student services",
+     "grad": 70,
+     "ugrad": 3056,
+     "weight": 5.21,
+     "cards": {
+      "300": 11,
+      "350": 13,
+      "400": 15
+     },
+     "emails": [
+      "jhelfond@ucsd.edu",
+      "cnunez@ucsd.edu"
+     ],
+     "hours": "",
+     "note": "Administrative office is McGill Hall 5217. Clinical Psychology is a separate joint doctorate through UC San Diego Psychiatry and San Diego State University, with its published program office at San Diego State University. Department email is the chief administrative officer. Current office hours unpublished.",
+     "blast": [
+      "jhelfond@ucsd.edu",
+      "cnunez@ucsd.edu"
+     ]
+    }
+   ],
+   "gmaps": "https://www.google.com/maps/dir/?api=1&destination=32.8793,-117.24214&travelmode=bicycling",
+   "path": [
+    [
+     32.879163,
+     -117.241365
+    ],
+    [
+     32.87915,
+     -117.241556
+    ],
+    [
+     32.879113,
+     -117.24163
+    ],
+    [
+     32.879112,
+     -117.241781
+    ],
+    [
+     32.879112,
+     -117.241797
+    ],
+    [
+     32.879112,
+     -117.241916
+    ],
+    [
+     32.879115,
+     -117.242323
+    ],
+    [
+     32.879431,
+     -117.242328
     ],
     [
      32.879433,
@@ -2451,7 +2542,7 @@
    "building": "Robinson Building Complex",
    "lat": 32.88461,
    "lon": -117.24111,
-   "arrive": "Tue 9:42 a.m.",
+   "arrive": "Tue 9:54 a.m.",
    "ride_min": 6.3,
    "ride_m": 776,
    "inside_min": 6,
@@ -2684,7 +2775,7 @@
    "building": "Social Sciences Building",
    "lat": 32.88404,
    "lon": -117.24047,
-   "arrive": "Tue 9:50 a.m.",
+   "arrive": "Tue 10:03 a.m.",
    "ride_min": 2.2,
    "ride_m": 126,
    "inside_min": 20,
@@ -2851,7 +2942,7 @@
    "building": "Powell-Focht Hall",
    "lat": 32.88162,
    "lon": -117.23436,
-   "arrive": "Tue 10:15 a.m.",
+   "arrive": "Tue 10:28 a.m.",
    "ride_min": 5.1,
    "ride_m": 695,
    "inside_min": 6,
@@ -3045,7 +3136,7 @@
    "building": "Jacobs Hall (EBU I)",
    "lat": 32.88166,
    "lon": -117.23528,
-   "arrive": "Tue 10:25 a.m.",
+   "arrive": "Tue 10:38 a.m.",
    "ride_min": 4.2,
    "ride_m": 155,
    "inside_min": 6,
@@ -3158,7 +3249,7 @@
    "building": "CSE Building",
    "lat": 32.88187,
    "lon": -117.23348,
-   "arrive": "Tue 10:37 a.m.",
+   "arrive": "Tue 10:50 a.m.",
    "ride_min": 5.6,
    "ride_m": 250,
    "inside_min": 6,
@@ -3313,7 +3404,7 @@
    "building": "EBU II",
    "lat": 32.88116,
    "lon": -117.23302,
-   "arrive": "Tue 10:45 a.m.",
+   "arrive": "Tue 10:58 a.m.",
    "ride_min": 2.1,
    "ride_m": 92,
    "inside_min": 6,
@@ -3402,7 +3493,7 @@
    "building": "HDSI",
    "lat": 32.88056,
    "lon": -117.23381,
-   "arrive": "Tue 10:54 a.m.",
+   "arrive": "Tue 11:07 a.m.",
    "ride_min": 3.3,
    "ride_m": 152,
    "inside_min": 6,
@@ -3510,7 +3601,7 @@
    "building": "SME",
    "lat": 32.87982,
    "lon": -117.23303,
-   "arrive": "Tue 11:05 a.m.",
+   "arrive": "Tue 11:17 a.m.",
    "ride_min": 4.2,
    "ride_m": 396,
    "inside_min": 12,
@@ -3723,7 +3814,7 @@
    "building": "Science & Engineering Research Facility",
    "lat": 32.87961,
    "lon": -117.23503,
-   "arrive": "Tue 11:19 a.m.",
+   "arrive": "Tue 11:32 a.m.",
    "ride_min": 2.6,
    "ride_m": 191,
    "inside_min": 8,
@@ -3797,7 +3888,7 @@
    "building": "Pepper Canyon Hall",
    "lat": 32.87835,
    "lon": -117.23374,
-   "arrive": "Tue 11:31 a.m.",
+   "arrive": "Tue 11:43 a.m.",
    "ride_min": 3.6,
    "ride_m": 224,
    "inside_min": 6,
@@ -3906,7 +3997,7 @@
    "building": "Prebys Music Center",
    "lat": 32.87804,
    "lon": -117.23467,
-   "arrive": "Tue 11:40 a.m.",
+   "arrive": "Tue 11:53 a.m.",
    "ride_min": 3.7,
    "ride_m": 176,
    "inside_min": 6,
@@ -4016,7 +4107,7 @@
    "building": "MTF",
    "lat": 32.87594,
    "lon": -117.23543,
-   "arrive": "Tue 11:52 a.m.",
+   "arrive": "Tue 12:05 p.m.",
    "ride_min": 6.0,
    "ride_m": 404,
    "inside_min": 6,
@@ -4196,7 +4287,7 @@
    "building": "BSB",
    "lat": 32.87565,
    "lon": -117.23616,
-   "arrive": "Tue 11:59 a.m.",
+   "arrive": "Tue 12:12 p.m.",
    "ride_min": 1.0,
    "ride_m": 48,
    "inside_min": 8,
@@ -4248,7 +4339,7 @@
    "building": "MET",
    "lat": 32.87532,
    "lon": -117.23474,
-   "arrive": "Tue 12:11 p.m.",
+   "arrive": "Tue 12:24 p.m.",
    "ride_min": 3.9,
    "ride_m": 225,
    "inside_min": 8,
@@ -4324,7 +4415,7 @@
    "building": "Skaggs Pharmaceutical Sciences Bldg",
    "lat": 32.87422,
    "lon": -117.23571,
-   "arrive": "Tue 12:23 p.m.",
+   "arrive": "Tue 12:35 p.m.",
    "ride_min": 3.4,
    "ride_m": 236,
    "inside_min": 6,
@@ -4412,7 +4503,7 @@
    "building": "CNCB",
    "lat": 32.87553,
    "lon": -117.23837,
-   "arrive": "Tue 12:33 p.m.",
+   "arrive": "Tue 12:46 p.m.",
    "ride_min": 4.4,
    "ride_m": 359,
    "inside_min": 6,
@@ -4572,7 +4663,7 @@
    "building": "York Hall",
    "lat": 32.87451,
    "lon": -117.24,
-   "arrive": "Tue 12:45 p.m.",
+   "arrive": "Tue 12:57 p.m.",
    "ride_min": 5.5,
    "ride_m": 605,
    "inside_min": 8,
@@ -4800,7 +4891,7 @@
    "building": "Galbraith Hall (Revelle)",
    "lat": 32.87383,
    "lon": -117.24093,
-   "arrive": "Tue 12:55 p.m.",
+   "arrive": "Tue 1:08 p.m.",
    "ride_min": 2.7,
    "ride_m": 200,
    "inside_min": 6,
@@ -4896,7 +4987,7 @@
    "building": "Mandeville Center",
    "lat": 32.87779,
    "lon": -117.23998,
-   "arrive": "Tue 1:08 p.m.",
+   "arrive": "Tue 1:21 p.m.",
    "ride_min": 6.8,
    "ride_m": 1088,
    "inside_min": 6,
