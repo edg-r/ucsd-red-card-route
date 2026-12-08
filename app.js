@@ -3,8 +3,8 @@
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const store = {
-  get(k, d) { try { const v = localStorage.getItem("rcr2-" + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
-  set(k, v) { try { localStorage.setItem("rcr2-" + k, JSON.stringify(v)); } catch { /* private mode: keep in memory */ } }
+  get(k, d) { try { const v = localStorage.getItem("rcr3-" + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("rcr3-" + k, JSON.stringify(v)); } catch { /* private mode: keep in memory */ } }
 };
 
 let data, stops, breakStop, extra = [];
@@ -152,19 +152,27 @@ function renderList() {
         <span class="chip" aria-label="${o.cards[size]} cards">${o.cards[size]}</span></label></li></ul>
       <a class="btn" href="${mapsTo(o)}" target="_blank" rel="noopener">Directions</a></li>`).join("");
   open.forEach(n => { const el = $(`#list details[data-info="${n}"]`); if (el) el.open = true; });
+  const d1 = data.summary.day1 || [];
+  $("#day1-wrap").hidden = !d1.length;
+  $("#extra-wrap").hidden = !extra.length;
+  if (d1.length) {
+    $("#day1-note").textContent = `${data.summary.day1_date}: ${d1.reduce((a, o) => a + o.cards[size], 0)} cards to ${d1.length} offices.`;
+    $("#day1").innerHTML = d1.map(o => `<li class="d1"><span class="who"><span class="room">${esc(buildingName(o.building))}, ${esc(roomName(o))}</span><span class="unit">${esc(unitName(o))}</span></span><span class="chip">${o.cards[size]}</span></li>`).join("");
+  }
 }
 
 function renderBag() {
   const dropped = stops.reduce((a, s) => a + s.offices.reduce((b, o) => b + (done.has(key(s, o)) ? o.cards[size] : 0), 0), 0) + extra.reduce((a, o) => a + (done.has(xkey(o)) ? o.cards[size] : 0), 0);
   const n = stops.filter(isDone).length;
-  $("#bag-left").textContent = size - dropped;
+  const day1 = (data.summary.day1 || []).reduce((a, o) => a + o.cards[size], 0);
+  $("#bag-left").textContent = size - day1 - dropped;
   $("#bag-stops").textContent = `${n} of ${stops.length}`;
   const p = $("#progress");
   p.setAttribute("aria-valuemax", stops.length); p.setAttribute("aria-valuenow", n);
   p.firstElementChild.style.width = (n / stops.length * 100) + "%";
   const planned = stops.reduce((a, s) => a + cardsAt(s), 0);
   const later = extra.reduce((a, o) => a + o.cards[size], 0);
-  $("#reserve").textContent = `${planned} cards for ${data.summary.n_offices} offices on the route, ${extra.length ? `${later} for ${extra.length} offices that did not fit, ` : ""}${data.summary.reserve[size]} in reserve.`;
+  $("#reserve").textContent = `${day1 ? `${day1} cards went out Monday. ` : ""}${planned} cards for ${data.summary.n_offices} offices on the route, ${extra.length ? `${later} for ${extra.length} offices that did not fit, ` : ""}${data.summary.reserve[size]} in reserve.`;
 }
 
 /* ---------- Stats ---------- */
@@ -186,8 +194,8 @@ function renderStats() {
     "Graduate and Professional Student Association (GPSA)"
   ];
   $("#view-stats").innerHTML = `
-    <h2 class="page">${m.replanned ? `Monday done about ${esc(m.finish)}. Tuesday done about ${esc(m.tue_finish)}` : `Done by about ${esc(m.finish)}`}</h2>
-    <p class="warn">${m.replanned ? "Physics must get its cards before 4:30 p.m. Monday. Skip Applied Physics and Mathematics if it is past 4:25 p.m." : `${hrs(buffer)} of buffer before offices close at 4:30 p.m. Leave Robinson by 2:00 p.m.`}</p>
+    <h2 class="page">${m.replanned === "day2" ? `Done by about ${esc(m.finish)}` : m.replanned ? `Monday done about ${esc(m.finish)}. Tuesday done about ${esc(m.tue_finish)}` : `Done by about ${esc(m.finish)}`}</h2>
+    <p class="warn">${m.replanned === "day2" ? `${hrs(buffer)} of buffer before offices close at 4:30 p.m. Electrical and Computer Engineering wants its cards by 3:30 p.m.` : m.replanned ? "Physics must get its cards before 4:30 p.m. Monday. Skip Applied Physics and Mathematics if it is past 4:25 p.m." : `${hrs(buffer)} of buffer before offices close at 4:30 p.m. Leave Robinson by 2:00 p.m.`}</p>
     <div class="timeline" role="img" aria-label="Of ${hrs(total)}: riding ${m.ride_min} minutes, inside buildings ${m.inside_min} minutes, lunch and GO GPS ${meet} minutes, slack ${lunch} minutes">
       <i class="k-ride" style="flex:${m.ride_min}"></i><i class="k-in" style="flex:${m.inside_min}"></i><i class="k-meet" style="flex:${meet}"></i><i class="k-lunch" style="flex:${lunch}"></i></div>
     <table class="times">
@@ -313,7 +321,7 @@ function renderGM() {
   if (!el || !data) return;
   const rideStops = stops.filter(s => !s.lunch_side);
   const lunch = stops.find(s => s.lunch);
-  const am = [data.start, ...rideStops.filter(s => !s.afternoon), breakStop];
+  const am = [data.start, ...rideStops.filter(s => !s.afternoon), breakStop || data.start];
   const pm = rideStops.filter(s => s.afternoon);
   const legs = [...chunks(am).map((c, i) => [`${data.summary.replanned ? "Monday" : "Morning"} ${i + 1}`, c]), ...(lunch ? [["Meeting to lunch", [breakStop, lunch]]] : []), ...chunks(pm).map((c, i) => [`${data.summary.replanned ? "Tuesday" : "Afternoon"} ${i + 1}`, c])];
   // live path: from where you are through the next open stops in this half of the day

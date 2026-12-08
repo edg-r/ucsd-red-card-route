@@ -37,11 +37,18 @@
     </fieldset>
     <p class="reserve" id="reserve"></p>
     <div id="next" aria-live="polite"><p class="loading">Loading the route.</p></div>
-    <h2 class="list-title">All stops in order</h2>
+    <h2 class="list-title">Day 2: all stops in order</h2>
     <ol id="list"></ol>
+    <div id="extra-wrap" hidden>
     <h2 class="list-title">Did not fit today</h2>
     <p class="reserve" id="extra-note"></p>
     <ul id="extra"></ul>
+    </div>
+    <div id="day1-wrap" hidden>
+    <h2 class="list-title">Day 1, delivered</h2>
+    <p class="reserve" id="day1-note"></p>
+    <ul id="day1"></ul>
+    </div>
     <button type="button" class="text-btn" id="reset">Clear all checkmarks</button>
   </section>
 
@@ -52,7 +59,7 @@
       <button type="button" id="fit" class="btn">Whole route</button>
     </div>
     <div class="gm" id="gm"></div>
-    <p class="map-key" id="map-key">Numbers are stops. A plus sign did not fit today. Lines follow real campus paths: gold is the rest of Monday, red is Tuesday from Price Center, dashed gray is the ride back. The square marks the overnight stop.</p>
+    <p class="map-key" id="map-key">Numbers are stops. A plus sign did not fit today. Lines follow real campus paths: gold is the route from Price Center, dashed gray is the ride back.</p>
   </section>
 
   <section id="view-stats" class="view" hidden></section>

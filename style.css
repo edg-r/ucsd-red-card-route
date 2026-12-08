@@ -172,3 +172,9 @@ nav a[aria-current=page]{background:var(--ink);color:var(--paper)}
 .gm .legs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}
 .gm .legs .btn{min-height:44px;font-size:15px}
 .gm p{margin:0;font-size:14px;color:var(--soft)}
+
+.d1{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid var(--rule);padding:10px 0}
+.d1 .who{flex:1;min-width:0}
+.d1 .room{display:block;font:700 19px/1.1 var(--display)}
+.d1 .unit{display:block;color:var(--soft);font-size:15px}
+.d1 .chip{background:var(--done);color:var(--paper);flex:none}
