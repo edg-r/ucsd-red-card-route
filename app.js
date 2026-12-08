@@ -180,8 +180,8 @@ const hrs = m => m < 60 ? `${m} min` : `${Math.floor(m / 60)} h${m % 60 ? ` ${m 
 const minutes = t => { const m = t.match(/(\d+):(\d+)\s*([ap])/); return (m[1] % 12 + (m[3] === "p" ? 12 : 0)) * 60 + +m[2]; };
 
 function renderStats() {
-  const m = data.summary, total = minutes(m.finish) - minutes(m.start), meet = m.replanned ? 0 : 120, lunch = Math.max(0, total - m.ride_min - m.inside_min - meet), buffer = 16 * 60 + 30 - minutes(m.finish);
-  const all = [...stops.flatMap(s => s.offices), ...extra.map(o => ({...o, grad: OVERFLOW_GRAD[o.unit] ?? 0}))];
+  const m = data.summary, total = minutes(m.finish) - minutes(m.start), meet = m.replanned ? 0 : 120, lunch = Math.max(0, total - m.ride_min - m.inside_min - meet), last = stops[stops.length - 1], buffer = 16 * 60 + 30 - (m.replanned === "day2" && last ? minutes(last.arrive) + last.inside_min : minutes(m.finish));
+  const all = [...stops.flatMap(s => s.offices), ...extra.map(o => ({...o, grad: OVERFLOW_GRAD[o.unit] ?? o.grad ?? 0}))];
   const planned = all.reduce((a, o) => a + o.cards[size], 0);
   const rows = all.map(o => ({o, g: o.grad / m.grad_total * 100, c: o.cards[size] / planned * 100}))
     .sort((a, b) => b.c - a.c || b.g - a.g);
@@ -205,7 +205,7 @@ function renderStats() {
       <tr><th><span class="swatch k-lunch"></span>Slack (waiting before lunch)</th><td>${hrs(lunch)}</td></tr>
       <tr><th>Total, from ${esc(m.start)}</th><td>${hrs(total)}</td></tr>
       <tr><th>Finish, including the ride back</th><td>${esc(m.finish)}</td></tr>
-      <tr><th>Buffer before 4:30 p.m.</th><td>${hrs(buffer)}</td></tr>
+      <tr><th>Buffer before 4:30 p.m. (last office)</th><td>${hrs(buffer)}</td></tr>
     </table>
 
     <h2 class="sec">Share by department</h2>
